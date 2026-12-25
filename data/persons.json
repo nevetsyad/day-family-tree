@@ -1093,7 +1093,8 @@
       ],
       "sources": [
         "src-union-obit-wesley-2004",
-        "src-census-1950-hancock"
+        "src-census-1950-hancock",
+        "src-escalon-times-wesley-2004"
       ]
     },
     {
@@ -1101,7 +1102,11 @@
       "name": {
         "given": "George",
         "surname": "Day",
-        "display": "George Day (Wesley's father)"
+        "display": "George Day (link unknown)",
+        "aliases": [
+          "George Day",
+          "George Day (Wesley's father)"
+        ]
       },
       "sex": "M",
       "confidence": "CONFIRMED",
@@ -1110,7 +1115,8 @@
         "unreconciled-root"
       ],
       "sources": [
-        "src-union-obit-wesley-2004"
+        "src-union-obit-wesley-2004",
+        "src-escalon-times-wesley-2004"
       ]
     },
     {

@@ -46,7 +46,7 @@
     { id: "nancy", anchor: "nancy-joyce-martin", label: "Martin & Zink line", connected: true },
     { id: "leonard", anchor: "leonard-kent-stjohn", label: "St. John line", connected: true },
     { id: "elizabeth", anchor: "elizabeth-freebairn", label: "Freebairn line", connected: true },
-    { id: "wesley", anchor: "wesley-n-day", label: "Wesley line", connected: false },
+    { id: "wesley", anchor: "wesley-n-day", label: "Wesley line (unproven)", connected: false },
     { id: "unlinked", anchor: null, label: "Not yet linked", connected: false },
   ];
 
@@ -626,7 +626,11 @@
       branches.push(entry);
       if (isOpen || !meta.connected) {
         if (!isOpen) {
-          const box = measureLabel(meta.label + "\n" + people.length + " people · click");
+          // Closed Wesley chip states the missing bridge. It is not a parent edge.
+          const chipLabel = meta.id === "wesley"
+            ? "Unproven connection\nGeorge Day unknown\n" + people.length + " people · click"
+            : meta.label + "\n" + people.length + " people · click";
+          const box = measureLabel(chipLabel);
           const chip = {
             id: "chip:" + meta.id,
             kind: "chip",
@@ -691,12 +695,18 @@
     }
     const components = [];
     const footer = [];
+    const wesleyAside = [];
     const loners = [];
     for (const comp of compBuckets.values()) {
-      if (comp.every((h) => h.kind === "chip" && !h.anchorId)) footer.push(...comp);
-      else if (comp.every(isLone)) loners.push(...comp);
+      if (comp.every((h) => h.kind === "chip" && !h.anchorId)) {
+        for (const h of comp) {
+          if (h.branch === "wesley") wesleyAside.push(h);
+          else footer.push(h);
+        }
+      } else if (comp.every(isLone)) loners.push(...comp);
       else components.push(comp);
     }
+    if (wesleyAside.length) components.push(wesleyAside);
     components.sort((a, b) => {
       const score = (list) => list.some((h) => h.members.some((m) => m.id === "steven-patrick-day")) ? 0 : 1;
       return score(a) - score(b) || b.length - a.length;
@@ -708,6 +718,13 @@
     const edges = [];
     const genealogical = { spouses: [], parents: [] };
     let rankBase = 0;
+    // Wesley is not joined. Closed: sit the chip one rank above the Day-line chip.
+    // Open: same generation rows as Leo's line, to the right, with no parent edge.
+    let mainRight = null;
+    let dayChipX = null;
+    function componentIsWesley(comp) {
+      return comp.some((h) => h.branch === "wesley" || h.members.some((m) => m.id === "wesley-n-day" || m.id === "george-day-wesley-father"));
+    }
 
     for (const comp of components) {
       const unlinkedGrid = comp.length > 0 && comp.every(isLone);
@@ -785,8 +802,30 @@
 
       let maxLocal = 0;
       for (const h of comp) maxLocal = Math.max(maxLocal, localRank.get(h.id));
-      for (const h of comp) h.finalRank = localRank.get(h.id) + rankBase;
-      rankBase += maxLocal + 2;
+      const isWesley = componentIsWesley(comp);
+      let useBase = rankBase;
+      if (isWesley && mainRight != null) {
+        const chipOnly = comp.every((h) => h.kind === "chip");
+        if (chipOnly && dayChipX != null) {
+          for (const h of comp) h.x = dayChipX;
+          useBase = -1;
+        } else {
+          let minX = Infinity;
+          for (const h of comp) minX = Math.min(minX, h.x - h.w / 2);
+          const shift = mainRight + HOUSE_SEP - minX;
+          for (const h of comp) h.x += shift;
+          useBase = 0;
+        }
+      }
+      for (const h of comp) h.finalRank = localRank.get(h.id) + useBase;
+      if (!(isWesley && mainRight != null)) rankBase += maxLocal + 2;
+      if (!isWesley && comp.some((h) => h.members.some((m) => m.id === "steven-patrick-day"))) {
+        mainRight = -Infinity;
+        for (const h of comp) mainRight = Math.max(mainRight, h.x + h.w / 2);
+        for (const h of comp) {
+          if (h.kind === "chip" && h.branch === "larry") dayChipX = h.x;
+        }
+      }
 
       for (const h of comp) {
         if (h.kind === "people") {

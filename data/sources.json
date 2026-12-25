@@ -364,9 +364,9 @@
     {
       "id": "src-union-obit-wesley-2004",
       "kind": "obituary",
-      "citation": "The Union (Grass Valley), 'Wesley Day', 29 Jan 2004",
+      "citation": "The Union (Grass Valley), 'Wesley Day', 29 Jan 2004. Re-read 2026-12-25: George Day is named only as the father who preceded Wesley in death. No death year, place, or occupation.",
       "url": "https://www.theunion.com/news/wesley-day/article_ebaec9e1-4ccb-5505-98af-cf8ae030a043.html",
-      "accessed": "2026-12-24",
+      "accessed": "2026-12-25",
       "reliability": "primary-document"
     },
     {
@@ -556,6 +556,14 @@
       "citation": "Steven Day memory note (MEMORY.md): Atascadero-area family includes brother Nathan, mother Nancy (Martin) Day in Atascadero, an aunt in Morro Bay (not named), plus another aunt/uncle and nephews. Not a new interview.",
       "accessed": "2026-12-25",
       "reliability": "interview"
+    },
+    {
+      "id": "src-escalon-times-wesley-2004",
+      "kind": "obituary",
+      "citation": "Escalon Times, 'Wesley Day', 4 Feb 2004. Same facts as The Union. Father George Day preceded him in death; one sister and one brother unnamed here. No death date for George.",
+      "url": "https://www.escalontimes.com/obituaries/wesley-day-2/",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
     }
   ]
 }
