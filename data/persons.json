@@ -1833,7 +1833,8 @@
         "src-mcmikle-obit-sandy-2026",
         "src-interview-steven-2026-12-22",
         "src-petmedicus-elizabeth",
-        "src-elocallink-tricounty-vet"
+        "src-elocallink-tricounty-vet",
+        "src-interview-steven-2026-12-25"
       ]
     },
     {
@@ -2004,6 +2005,47 @@
       ],
       "sources": [
         "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "darwin-freebairn",
+      "name": {
+        "given": "Darwin",
+        "surname": "Freebairn",
+        "display": "Dr. Darwin Freebairn Jr., M.D.",
+        "aliases": [
+          "Darwin Freebairn Jr",
+          "Dr. Darwin Freebairn, M.D.",
+          "Darwin Freebairn"
+        ]
+      },
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1926-10-23",
+        "precision": "day",
+        "place": "NOT-FOUND (sister Jacqueline was born in Salt Lake City; this birthplace is not stated)",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2013-06-03",
+        "precision": "day",
+        "place": "Orange, California (obituary place; city of death not separately stated)",
+        "confidence": "CONFIRMED",
+        "disposition": "Holy Sepulcher Cemetery, Orange, California, is named on the obituary header as the funeral provider. Whether he is interred there is not confirmed; the obituary body is walled."
+      },
+      "confidence": "PROBABLE",
+      "lifeSpan": "1926-2013",
+      "occupation": "Physician, M.D., Orange County, California (sister's 2001 obituary). OBGYN specialty is Steven's identification plus a Healthgrades listing that is no longer online. No Missouri practice found.",
+      "tags": [
+        "line:stjohn"
+      ],
+      "sources": [
+        "src-interview-steven-2026-12-25",
+        "src-tributes-darwin-freebairn-2013",
+        "src-valdosta-pelstring-2001",
+        "src-findagrave-penne-conrad",
+        "src-healthgrades-darwin-freebairn"
       ]
     }
   ]

@@ -1394,6 +1394,21 @@
         "src-census-1940-napa"
       ],
       "conflict": null
+    },
+    {
+      "id": "rel-darwin-elizabeth-pc",
+      "type": "parent-child",
+      "from": "darwin-freebairn",
+      "to": "elizabeth-freebairn",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-interview-steven-2026-12-25",
+        "src-tributes-darwin-freebairn-2013",
+        "src-valdosta-pelstring-2001"
+      ],
+      "conflict": null
     }
   ]
 }

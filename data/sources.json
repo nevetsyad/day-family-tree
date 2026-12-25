@@ -448,6 +448,44 @@
       "url": "http://www.elocallink.tv/profiles/mo/sikeston/19/",
       "accessed": "2026-12-25",
       "reliability": "directory"
+    },
+    {
+      "id": "src-interview-steven-2026-12-25",
+      "kind": "interview",
+      "citation": "Steven Patrick Day, oral, 2026-12-25: Bel's mother's father — Dr. Elizabeth (Freebairn) St. John's father — is Darwin Freebairn, a physician (OBGYN) who lived in the Los Angeles area of California.",
+      "reliability": "interview"
+    },
+    {
+      "id": "src-tributes-darwin-freebairn-2013",
+      "kind": "obituary",
+      "citation": "Tributes.com obituary header for Darwin Freebairn, Orange, California: October 23, 1926 – June 3, 2013; funeral services by Holy Sepulcher Cemetery. The obituary body (survivor list) was not retrievable: Cloudflare on the page, no Wayback snapshot, archive.ph captcha.",
+      "url": "http://www.tributes.com/show/Darwin-Freebairn-95933870",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-valdosta-pelstring-2001",
+      "kind": "obituary",
+      "citation": "Valdosta Daily Times obituary, Jacqueline Lee (Jackee) Pelstring, d. 21 Dec 2001, Lake Park GA. Born 5 Jan 1925, Salt Lake City, to the late Darwin L. and Josie Johnson Freebairn; lived in 'Masa, Ariz.' (printed spelling; likely Mesa). Survivors include sister Penne Conrad of Long Beach CA and brothers Dr. Darwin Freebairn, M.D., of Orange County, Calif., and Gary Freebairn of Glendale, Calif. Does not name nieces or nephews.",
+      "url": "https://www.valdostadailytimes.com/news/local_news/obituaries/article_55b4e2f1-1003-55ad-81e5-8bfa88822e7f.html",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-findagrave-penne-conrad",
+      "kind": "other",
+      "citation": "Find a Grave memorial 114747235, Penne Dianne Freebairn Conrad (1942–2010). Search snippet lists family members Jacquelyn Lee Freebairn Pelstring (1925–2001) and Darwin Freebairn (1926–2013). The memorial page itself is Cloudflare-blocked; children of Darwin are not in the snippet.",
+      "url": "https://www.findagrave.com/memorial/114747235/penne-dianne-conrad",
+      "accessed": "2026-12-25",
+      "reliability": "index-snippet"
+    },
+    {
+      "id": "src-healthgrades-darwin-freebairn",
+      "kind": "other",
+      "citation": "Healthgrades profile 'Dr. Darwin Freebairn Jr, MD', obstetrics & gynecology, Orange, CA (slug dr-darwin-freebairn-wdkg5). A prior search snippet said he had practiced 50 years and graduated from Washington University School of Medicine in 1965. On 2026-12-25 the URL returned HTTP 410 and the education sentence was no longer in the search index. Not used as a confirmed date.",
+      "url": "https://www.healthgrades.com/physician/dr-darwin-freebairn-wdkg5",
+      "accessed": "2026-12-25",
+      "reliability": "directory"
     }
   ]
 }

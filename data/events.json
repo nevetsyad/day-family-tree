@@ -358,6 +358,23 @@
       "sources": [
         "src-interview-steven-2026-12-22"
       ]
+    },
+    {
+      "id": "evt-burial-darwin-freebairn",
+      "type": "burial",
+      "date": null,
+      "precision": "unknown",
+      "place": "Holy Sepulcher Cemetery, 7845 Santiago Canyon Rd, Orange, California",
+      "participants": [
+        {
+          "person": "darwin-freebairn",
+          "role": "decedent; cemetery named on the obituary header, interment not confirmed"
+        }
+      ],
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-tributes-darwin-freebairn-2013"
+      ]
     }
   ]
 }
