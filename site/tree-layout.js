@@ -50,8 +50,13 @@
     { id: "unlinked", anchor: null, label: "Not yet linked", connected: false },
   ];
 
-  function measureLabel(label) {
-    const maxChars = Math.max(10, Math.floor(TEXT_MAX / CHAR_PX));
+  function measureLabel(label, metrics) {
+    const charPx = metrics && metrics.charPx ? metrics.charPx : CHAR_PX;
+    const textMax = metrics && metrics.textMax ? metrics.textMax : TEXT_MAX;
+    const padX = metrics && metrics.padX != null ? metrics.padX : PAD_X;
+    const padY = metrics && metrics.padY != null ? metrics.padY : PAD_Y;
+    const lineH = metrics && metrics.lineH ? metrics.lineH : LINE_H;
+    const maxChars = Math.max(10, Math.floor(textMax / charPx));
     const lines = [];
     for (const paragraph of String(label || "").split("\n")) {
       const words = paragraph.split(/\s+/).filter(Boolean);
@@ -75,10 +80,10 @@
       push(cur);
     }
     if (!lines.length) lines.push("");
-    const textW = Math.max(48, ...lines.map((line) => Math.ceil(line.length * CHAR_PX)));
+    const textW = Math.max(48, ...lines.map((line) => Math.ceil(line.length * charPx)));
     return {
-      w: textW + PAD_X,
-      h: lines.length * LINE_H + PAD_Y,
+      w: textW + padX,
+      h: lines.length * lineH + padY,
       textMax: textW,
     };
   }
@@ -605,6 +610,7 @@
       larry: false, nancy: false, leonard: false, elizabeth: false, wesley: false, unlinked: false,
     }, opts.open || {});
     const labelFor = opts.labelFor || ((person) => person.id);
+    const metrics = opts.metrics || null;
     const index = buildIndexes(persons, relationships, !!opts.showRuledOut);
     const generated = assignGenerations(index);
     const classes = classify(index, generated);
@@ -627,7 +633,7 @@
       const ordered = orderMembers(members, index, index.byId, trunk);
       let w = 0;
       const sized = ordered.map((id) => {
-        const box = measureLabel(labelFor(index.byId[id], index));
+        const box = measureLabel(labelFor(index.byId[id], index), metrics);
         w += box.w;
         return { id, ...box };
       });
@@ -671,7 +677,7 @@
           const chipLabel = meta.id === "wesley"
             ? "Unproven connection\nGeorge Day unknown\n" + people.length + " people · click"
             : meta.label + "\n" + people.length + " people · click";
-          const box = measureLabel(chipLabel);
+          const box = measureLabel(chipLabel, metrics);
           const chip = {
             id: "chip:" + meta.id,
             kind: "chip",
@@ -689,7 +695,7 @@
       const anchor = meta.anchor;
       const anchorHouse = houseOfPerson.get(anchor);
       if (!anchorHouse) continue;
-      const box = measureLabel(meta.label + "\n" + people.length + " people · click");
+      const box = measureLabel(meta.label + "\n" + people.length + " people · click", metrics);
       const chip = {
         id: "chip:" + meta.id,
         kind: "chip",

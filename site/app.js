@@ -25,6 +25,54 @@
     };
   }
 
+  function isPhoneLayout() {
+    if (typeof window === "undefined" || !window.matchMedia) return false;
+    return window.matchMedia("(max-width: 860px)").matches;
+  }
+
+  // Phone labels are drawn at zoom 1, not fitted into the screen.
+  // One line is lineH + padY = 44, so a finger can hit the node.
+  function phoneLabelMetrics() {
+    return { charPx: 9.2, textMax: 180, padX: 20, padY: 26, lineH: 18, fontSize: 14 };
+  }
+
+  // Vendored Cytoscape 3.34.3 has no touchRateLimitMs and no touchBehavior init key
+  // (those names are not in the library). Pinch-zoom is the two-finger touchmove
+  // path; one-finger pan is userPanningEnabled. autoungrabify stops a finger-drag
+  // from moving a node instead of the view. Page zoom is blocked with CSS
+  // touch-action, not with a no-op option.
+  function touchProfile() {
+    return {
+      panningEnabled: true,
+      userPanningEnabled: true,
+      zoomingEnabled: true,
+      userZoomingEnabled: true,
+      boxSelectionEnabled: false,
+      autoungrabify: true,
+      selectionType: "single",
+      touchTapThreshold: 12,
+      desktopTapThreshold: 4,
+      wheelSensitivity: 0.22,
+      minZoom: 0.08,
+      maxZoom: 2.4,
+      phoneMinZoom: 0.03,
+      phonePixelRatioCap: 2,
+      textureOnViewportWhenPhone: true,
+    };
+  }
+
+  function lockGraphTouch(pane) {
+    if (!pane) return;
+    pane.style.touchAction = "none";
+    const canvases = pane.querySelectorAll("canvas");
+    for (let i = 0; i < canvases.length; i++) canvases[i].style.touchAction = "none";
+    if (pane.dataset.gestureLock === "1") return;
+    pane.dataset.gestureLock = "1";
+    const stopPageZoom = (evt) => { evt.preventDefault(); };
+    pane.addEventListener("gesturestart", stopPageZoom, { passive: false });
+    pane.addEventListener("gesturechange", stopPageZoom, { passive: false });
+  }
+
   function displayName(person, config) {
     const n = person.name || {};
     const mode = config.surnameMode || "current";
@@ -323,6 +371,7 @@
     let framing = false;
     let familyFilter = "all";
     let familyOptionKey = "";
+    let phoneMode = isPhoneLayout();
     const openBranches = { larry: false, nancy: false, leonard: false, elizabeth: false, wesley: false, unlinked: false };
     const byId = () => Object.fromEntries(data.persons.map((p) => [p.id, p]));
 
@@ -341,10 +390,12 @@
         return;
       }
       refreshFamilyOptions();
+      phoneMode = isPhoneLayout();
       const plan = globalThis.TreeLayout.prepare(data.persons, data.relationships, {
         open: openBranches,
         family: familyFilter,
         showRuledOut: !!config.showRuledOut,
+        metrics: phoneMode ? phoneLabelMetrics() : null,
         labelFor: (person) => graphLabel(person, data.relationships, config),
       });
       lastPlan = plan;
@@ -354,13 +405,24 @@
       if (cy) cy.destroy();
       cy = null;
       try {
-      cy = cytoscape({
+      const touch = touchProfile();
+      const labelPx = phoneMode ? phoneLabelMetrics().fontSize : 11;
+      const cyOpts = {
         container: pane,
         elements,
-        wheelSensitivity: 0.22,
-        minZoom: 0.08,
-        maxZoom: 2.4,
-        boxSelectionEnabled: false,
+        wheelSensitivity: touch.wheelSensitivity,
+        minZoom: phoneMode ? touch.phoneMinZoom : touch.minZoom,
+        maxZoom: touch.maxZoom,
+        zoomingEnabled: touch.zoomingEnabled,
+        userZoomingEnabled: touch.userZoomingEnabled,
+        panningEnabled: touch.panningEnabled,
+        userPanningEnabled: touch.userPanningEnabled,
+        boxSelectionEnabled: touch.boxSelectionEnabled,
+        selectionType: touch.selectionType,
+        autoungrabify: touch.autoungrabify,
+        touchTapThreshold: touch.touchTapThreshold,
+        desktopTapThreshold: touch.desktopTapThreshold,
+        textureOnViewport: phoneMode && touch.textureOnViewportWhenPhone,
         style: [
           {
             selector: "node",
@@ -368,8 +430,10 @@
               label: "data(label)",
               "text-wrap": "wrap",
               "text-max-width": "data(textMax)",
-              "font-size": 11,
+              "font-size": labelPx,
               "font-family": "Palatino, serif",
+              "overlay-padding": phoneMode ? 8 : 3,
+              "overlay-opacity": 0,
               "text-valign": "center",
               "text-halign": "center",
               color: "#1c1915",
@@ -390,14 +454,16 @@
           { selector: 'node[conf = "UNKNOWN"], node[conf = "NOT-FOUND"]', style: { "border-color": CONF_COLOR.UNKNOWN, "background-color": "#f6f4ef" } },
           { selector: 'node[conf = "RULED-OUT"], node[ruled = "yes"]', style: { "border-color": "#9a948a", "background-color": "#eceae4", color: "#666", "text-decoration": "line-through" } },
           { selector: "node.selected", style: { "border-width": 4, "background-color": "#fff4d6" } },
-          { selector: 'node[kind = "branch"]', style: { "background-color": "#e7f0ea", "border-color": "#1f4d3a", "border-style": "dashed", "font-size": 12, color: "#1f4d3a", "text-max-width": "data(textMax)" } },
+          { selector: 'node[kind = "branch"]', style: { "background-color": "#e7f0ea", "border-color": "#1f4d3a", "border-style": "dashed", "font-size": phoneMode ? 15 : 12, color: "#1f4d3a", "text-max-width": "data(textMax)" } },
           { selector: 'node[kind = "junction"]', style: { label: "", "background-color": "#6e675c", "border-width": 0, width: 8, height: 8, padding: 0, "z-index": 0 } },
           { selector: "node.lineage", style: { "border-width": 4, "background-color": "#fff4d6" } },
           { selector: "node.lineage-root", style: { "border-width": 5, "background-color": "#ffe7a3", "border-color": "#8a5a00" } },
           {
             selector: "edge",
             style: {
-              width: 1.6,
+              width: phoneMode ? 2.4 : 1.6,
+              "overlay-padding": phoneMode ? 10 : 4,
+              "overlay-opacity": 0,
               "line-color": "data(color)",
               "line-style": "data(line)",
               "target-arrow-shape": "none",
@@ -417,7 +483,10 @@
           { selector: ".lineage-dim", style: { opacity: 0.1 } },
         ],
         layout: { name: "preset", fit: false },
-      });
+      };
+      if (phoneMode) cyOpts.pixelRatio = Math.min(window.devicePixelRatio || 1, touch.phonePixelRatioCap);
+      cy = cytoscape(cyOpts);
+      lockGraphTouch(pane);
       cy.on("tap", "node", (evt) => {
         const kind = evt.target.data("kind");
         if (kind === "branch") {
@@ -456,19 +525,20 @@
       const hidden = (plan.branches || []).filter((b) => !b.open).reduce((sum, b) => sum + b.count, 0);
       const openCount = (plan.branches || []).filter((b) => b.open).length;
       const mode = openCount === 0 ? "Home view. " : openCount === (plan.branches || []).length ? "Full tree. " : "Expanded. ";
+      const hint = phoneMode ? " Drag to move, pinch to zoom." : "";
       if (familyFilter !== "all") {
         const chosen = familySelect && familySelect.selectedIndex >= 0 ? familySelect.options[familySelect.selectedIndex].textContent : familyFilter;
         status.textContent = chosen + ". " + people.length + " people. Home or Full tree shows every family again." +
-          (badges ? " " + badges + " with an open conflict." : "");
+          (badges ? " " + badges + " with an open conflict." : "") + hint;
       } else {
         status.textContent = mode + people.length + " people on screen" +
           (hidden ? ", " + hidden + " more in the dashed blocks." : ".") +
-          (badges ? " " + badges + " with an open conflict." : "");
+          (badges ? " " + badges + " with an open conflict." : "") + hint;
       }
       setCrossNote("");
       renderBranchBar(plan.branches || []);
       renderConflictList();
-      renderTimeline();
+      if (!document.body.classList.contains("view-graph")) renderTimeline();
       if (pendingFocus) {
         const next = pendingFocus;
         pendingFocus = null;
@@ -587,15 +657,25 @@
       };
     }
 
-    function frameGraph() {
+    function frameGraph(mode) {
       if (!cy) return;
       framing = true;
       const eles = cy.nodes().filter((n) => n.data("kind") !== "junction");
+      const target = eles.length ? eles : cy.elements();
       cy.resize();
-      cy.fit(eles.length ? eles : cy.elements(), 32);
+      cy.fit(target, phoneMode ? 16 : 32);
       if (cy.zoom() > 1.15) {
         cy.zoom(1.15);
-        cy.center(eles.length ? eles : undefined);
+        cy.center(target);
+      }
+      // Fitting the home household onto a phone makes labels unreadably small.
+      // Open at zoom 1 on the focus person. Fit still zooms out to everyone.
+      if (phoneMode && mode !== "all" && cy.zoom() < 1) {
+        cy.zoom(1);
+        const focusId = selectedId || (lastPlan && lastPlan.focusId) || "";
+        const focus = focusId ? cy.getElementById(focusId) : null;
+        if (focus && focus.length) cy.center(focus);
+        else cy.center(target);
       }
       framing = false;
       cy.scratch("userMoved", false);
@@ -720,7 +800,7 @@
       if (!cy) return;
       const query = q.value.trim().toLowerCase();
       const lineageOn = !!(lineageSet && lineageSet.size);
-      cy.nodes().forEach((node) => {
+      cy.batch(() => { cy.nodes().forEach((node) => {
         const kind = node.data("kind");
         if (kind === "junction") {
           const linked = node.connectedEdges().some((edge) => {
@@ -753,6 +833,7 @@
         edge.toggleClass("lineage", lin);
         edge.toggleClass("lineage-dim", lineageOn && !lin);
       });
+      });
     }
 
     function esc(s) {
@@ -775,9 +856,9 @@
         cy.resize();
         frameGraph();
       }
-      if (selectedId && data && mode !== "graph") {
+      if (data && mode !== "graph") {
         renderTimeline();
-        markTimeline(selectedId);
+        if (selectedId) markTimeline(selectedId);
       }
     }
 
@@ -845,8 +926,16 @@
       node.removeClass("dim");
       node.removeClass("lineage-dim");
       if (locate) {
-        const zoom = Math.min(1.15, Math.max(cy.zoom(), 0.9));
-        cy.animate({ center: { eles: node }, zoom }, { duration: 250 });
+        const floor = phoneMode ? 1 : 0.9;
+        const zoom = Math.min(1.15, Math.max(cy.zoom(), floor));
+        if (phoneMode) {
+          framing = true;
+          cy.zoom(zoom);
+          cy.center(node);
+          framing = false;
+        } else {
+          cy.animate({ center: { eles: node }, zoom }, { duration: 250 });
+        }
       }
     }
 
@@ -1092,6 +1181,7 @@
         }
       }
       detail.innerHTML = bits.join("");
+      if (phoneMode && detail.parentElement) detail.parentElement.scrollTop = 0;
     }
 
     q.addEventListener("input", () => { applyFilter(); showSuggest(); });
@@ -1149,7 +1239,7 @@
       for (const key of Object.keys(openBranches)) openBranches[key] = true;
       render();
     });
-    document.getElementById("fit").addEventListener("click", () => frameGraph());
+    document.getElementById("fit").addEventListener("click", () => frameGraph("all"));
     document.getElementById("branches").addEventListener("click", (evt) => {
       const btn = evt.target.closest("button");
       if (!btn || !btn.dataset.branch) return;
@@ -1180,6 +1270,20 @@
       focusPerson(btn.dataset.id, true, "jump");
     });
 
+    let resizeTimer = 0;
+    window.addEventListener("resize", () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        const next = isPhoneLayout();
+        if (next !== phoneMode) {
+          phoneMode = next;
+          if (data) render();
+          return;
+        }
+        if (cy) cy.resize();
+      }, 150);
+    });
+
     Promise.all(["persons", "relationships", "events", "sources"].map((name) =>
       fetch("../data/" + name + ".json").then((res) => {
         if (!res.ok) throw new Error(name + ".json HTTP " + res.status);
@@ -1198,5 +1302,8 @@
     });
   }
 
-  return { buildElements, displayName, graphLabel, timelineEntries, eventsForPeople, personOnTimeline, conflictReport, personConflicts, start };
+  return {
+    buildElements, displayName, graphLabel, timelineEntries, eventsForPeople, personOnTimeline,
+    conflictReport, personConflicts, start, isPhoneLayout, phoneLabelMetrics, touchProfile,
+  };
 });
