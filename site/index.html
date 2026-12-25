@@ -47,7 +47,7 @@
       <div id="conflict-list"></div>
       <div id="detail"><p class="muted">Select a person.</p></div>
     </aside>
-    <div class="stage">
+    <div class="stage" id="tree">
       <div class="stage-bar">
         <label class="inline family-label" for="family">Family
           <select id="family" aria-label="Family">
@@ -69,7 +69,8 @@
       </div>
       <div id="branches" class="branches" aria-label="Family lines"></div>
       <main id="cy" class="booting" role="img" aria-label="Family graph"></main>
-      <section id="timeline" hidden aria-live="polite"></section>
+      <a class="to-timeline" href="#timeline">Scroll to timeline</a>
+      <section id="timeline" aria-live="polite"></section>
     </div>
   </div>
   <script src="../vendor/cytoscape.min.js"></script>

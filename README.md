@@ -8,4 +8,4 @@ The Family menu shows one line, the home household, or All family, on both the g
 
 Living people's birth dates are published as the year only. Deceased people keep full dates. Research notes and open questions are not included. Source URLs are kept.
 
-On a phone the graph pans with one finger and pinches to zoom. Home opens readable, centered on Steven; Fit shows the whole view. Family, Home, Full tree, and Fit sit at the bottom of the screen.
+On a phone the page scrolls. The graph is its own section, about 65dvh tall: one finger pans and a pinch zooms the tree, not the page. The timeline is the next section. A bar at the bottom of the screen says Scroll to timeline (or Back to tree once you are there). Search and the person detail follow the timeline. Home opens readable, centered on Steven; Fit shows the whole graph.

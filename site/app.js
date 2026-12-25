@@ -71,6 +71,12 @@
     const stopPageZoom = (evt) => { evt.preventDefault(); };
     pane.addEventListener("gesturestart", stopPageZoom, { passive: false });
     pane.addEventListener("gesturechange", stopPageZoom, { passive: false });
+    // The phone page scrolls. A finger that starts on the graph must pan or
+    // pinch the tree, not the document. touch-action: none is the main switch;
+    // preventDefault on touchmove is the Safari fallback once a parent scrolls.
+    pane.addEventListener("touchmove", (evt) => {
+      if (evt.touches && evt.touches.length) evt.preventDefault();
+    }, { passive: false });
   }
 
   function displayName(person, config) {
@@ -372,6 +378,7 @@
     let familyFilter = "all";
     let familyOptionKey = "";
     let phoneMode = isPhoneLayout();
+    if (!phoneMode) timeline.hidden = true;
     const openBranches = { larry: false, nancy: false, leonard: false, elizabeth: false, wesley: false, unlinked: false };
     const byId = () => Object.fromEntries(data.persons.map((p) => [p.id, p]));
 
@@ -525,7 +532,7 @@
       const hidden = (plan.branches || []).filter((b) => !b.open).reduce((sum, b) => sum + b.count, 0);
       const openCount = (plan.branches || []).filter((b) => b.open).length;
       const mode = openCount === 0 ? "Home view. " : openCount === (plan.branches || []).length ? "Full tree. " : "Expanded. ";
-      const hint = phoneMode ? " Drag to move, pinch to zoom." : "";
+      const hint = phoneMode ? " Drag to move, pinch to zoom. Scroll the page for the timeline." : "";
       if (familyFilter !== "all") {
         const chosen = familySelect && familySelect.selectedIndex >= 0 ? familySelect.options[familySelect.selectedIndex].textContent : familyFilter;
         status.textContent = chosen + ". " + people.length + " people. Home or Full tree shows every family again." +
@@ -538,7 +545,8 @@
       setCrossNote("");
       renderBranchBar(plan.branches || []);
       renderConflictList();
-      if (!document.body.classList.contains("view-graph")) renderTimeline();
+      if (phoneMode || !document.body.classList.contains("view-graph")) renderTimeline();
+      syncPhoneJump();
       if (pendingFocus) {
         const next = pendingFocus;
         pendingFocus = null;
@@ -844,13 +852,50 @@
         .replace(/"/g, "&quot;");
     }
 
+    function scrollPageTo(id) {
+      const el = document.getElementById(id);
+      if (!el || typeof el.scrollIntoView !== "function") return;
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function syncPhoneJump() {
+      const jump = document.querySelector("a.to-timeline");
+      if (!jump) return;
+      if (!isPhoneLayout()) {
+        jump.textContent = "Scroll to timeline";
+        jump.setAttribute("href", "#timeline");
+        return;
+      }
+      const box = timeline.getBoundingClientRect();
+      const seeingTimeline = box.top < window.innerHeight * 0.45 && box.bottom > 80;
+      if (seeingTimeline) {
+        jump.textContent = "Back to tree";
+        jump.setAttribute("href", "#tree");
+      } else {
+        jump.textContent = "Scroll to timeline";
+        jump.setAttribute("href", "#timeline");
+      }
+    }
+
     function setView(mode) {
       document.body.classList.remove("view-graph", "view-timeline", "view-both");
       document.body.classList.add("view-" + mode);
-      timeline.hidden = mode === "graph";
+      const phone = isPhoneLayout();
+      // On a phone both sections stay in the page. hidden would force
+      // display:none !important and undo the document-flow timeline.
+      timeline.hidden = phone ? false : mode === "graph";
       for (const id of ["graph", "both", "timeline"]) {
         const btn = document.getElementById("view-" + id);
         if (btn) btn.setAttribute("aria-pressed", id === mode ? "true" : "false");
+      }
+      if (phone) {
+        if (cy) cy.resize();
+        if (data) {
+          renderTimeline();
+          if (selectedId) markTimeline(selectedId);
+        }
+        syncPhoneJump();
+        return;
       }
       if (cy) {
         cy.resize();
@@ -916,6 +961,7 @@
       }
       renderTimeline();
       markTimeline(id);
+      if (phoneMode && source !== "graph") scrollPageTo("tree");
       if (!cy) return;
       applyFilter();
       const node = cy.getElementById(id);
@@ -952,6 +998,9 @@
       const row = hits[0].closest("li") || hits[0];
       const apply = () => {
         if (timeline.hidden) return;
+        // Phone timeline is in the page, not its own scroller. Setting
+        // scrollTop here can move the document on some browsers.
+        if (isPhoneLayout()) return;
         const top = row.getBoundingClientRect().top - timeline.getBoundingClientRect().top + timeline.scrollTop;
         timeline.scrollTop = Math.max(0, top - 28);
       };
@@ -1246,9 +1295,28 @@
       openBranches[btn.dataset.branch] = !openBranches[btn.dataset.branch];
       render();
     });
-    document.getElementById("view-graph").addEventListener("click", () => setView("graph"));
-    document.getElementById("view-both").addEventListener("click", () => setView("both"));
-    document.getElementById("view-timeline").addEventListener("click", () => setView("timeline"));
+    document.getElementById("view-graph").addEventListener("click", () => {
+      if (isPhoneLayout()) { scrollPageTo("tree"); return; }
+      setView("graph");
+    });
+    document.getElementById("view-both").addEventListener("click", () => {
+      if (isPhoneLayout()) { scrollPageTo("tree"); return; }
+      setView("both");
+    });
+    document.getElementById("view-timeline").addEventListener("click", () => {
+      if (isPhoneLayout()) { scrollPageTo("timeline"); return; }
+      setView("timeline");
+    });
+    const phoneJump = document.querySelector("a.to-timeline");
+    if (phoneJump) phoneJump.addEventListener("click", (evt) => {
+      const id = (phoneJump.getAttribute("href") || "#timeline").replace(/^#/, "");
+      const el = document.getElementById(id);
+      if (!el) return;
+      evt.preventDefault();
+      scrollPageTo(id);
+    });
+    window.addEventListener("scroll", () => { syncPhoneJump(); }, { passive: true });
+    syncPhoneJump();
     timeline.addEventListener("click", (evt) => {
       const name = evt.target.closest(".tl-name");
       if (name) {
@@ -1277,10 +1345,13 @@
         const next = isPhoneLayout();
         if (next !== phoneMode) {
           phoneMode = next;
+          timeline.hidden = next ? false : currentView() === "graph";
           if (data) render();
+          else syncPhoneJump();
           return;
         }
         if (cy) cy.resize();
+        syncPhoneJump();
       }, 150);
     });
 
