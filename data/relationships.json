@@ -95,13 +95,15 @@
       "to": "claudia-marguerite-day",
       "confidence": "CONFIRMED",
       "marriage": {
-        "date": null,
-        "precision": "unknown",
+        "date": "1958-12",
+        "precision": "month",
+        "place": "Douglas County (Omaha), Nebraska",
         "status": "married",
-        "confidence": "UNKNOWN"
+        "confidence": "CONFIRMED"
       },
       "sources": [
-        "src-obit-hickory-2004"
+        "src-obit-hickory-2004",
+        "src-gogs-marriage-leo-claudia-1958"
       ],
       "conflict": null
     },
@@ -2215,13 +2217,17 @@
       "confidence": "PROBABLE",
       "strength": "strong",
       "marriage": {
-        "date": null,
-        "precision": "unknown",
+        "date": "1931-08",
+        "precision": "month",
+        "place": "Douglas County (Omaha), Nebraska",
         "status": "married",
-        "confidence": "UNKNOWN"
+        "confidence": "PROBABLE"
       },
       "sources": [
-        "src-index-obit-claudia-2023"
+        "src-index-obit-claudia-2023",
+        "src-gogs-marriage-walter-ella-1931",
+        "src-omaha-obit-index-walter-voss-1967",
+        "src-forestlawn-walter-ella-voss"
       ],
       "conflict": null
     },

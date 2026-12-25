@@ -194,7 +194,8 @@
         "src-fs-birth-index-leoedgar",
         "src-ks-marriage-1952",
         "src-census-1940-napa",
-        "src-family-testimony-2026-12-25"
+        "src-family-testimony-2026-12-25",
+        "src-gogs-marriage-leo-claudia-1958"
       ]
     },
     {
@@ -274,7 +275,8 @@
         "src-index-obit-claudia-2023",
         "src-fs-obit-index-claudia",
         "src-bhfp-death-notice-2023",
-        "src-legacy-claudia-2023"
+        "src-legacy-claudia-2023",
+        "src-gogs-marriage-leo-claudia-1958"
       ],
       "occupation": "homemaker (2023 obituary)"
     },
@@ -2906,7 +2908,10 @@
       "name": {
         "given": "Walter",
         "surname": "Voss",
-        "display": "Walter Voss"
+        "display": "Walter Voss",
+        "aliases": [
+          "Walter Voss Jr. (1931 Douglas County license)"
+        ]
       },
       "sex": "M",
       "confidence": "CONFIRMED",
@@ -2914,8 +2919,25 @@
         "line:paternal-day"
       ],
       "sources": [
-        "src-index-obit-claudia-2023"
-      ]
+        "src-index-obit-claudia-2023",
+        "src-gogs-marriage-walter-ella-1931",
+        "src-omaha-obit-index-walter-voss-1967",
+        "src-forestlawn-walter-ella-voss"
+      ],
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "about 1907–1908",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": "1967-07-06",
+        "precision": "day",
+        "place": "Omaha, Nebraska (buried Forest Lawn; death address not on the card)",
+        "confidence": "PROBABLE",
+        "disposition": "Forest Lawn Memorial Park, Omaha, Section 7, Lot 629, Grave 3; buried 10 Jul 1967"
+      },
+      "lifeSpan": "c1908–1967"
     },
     {
       "id": "ella-voss",
@@ -2924,8 +2946,10 @@
         "surname": "Voss",
         "display": "Ella Voss",
         "aliases": [
-          "Ella (maiden name unknown) Voss, mother of Claudia"
-        ]
+          "Ella Nowiezonki (maiden name PROBABLE, 1931 license)",
+          "Ella L. Voss (Forest Lawn card)"
+        ],
+        "surnameMaiden": "Nowiezonki"
       },
       "sex": "F",
       "confidence": "CONFIRMED",
@@ -2933,8 +2957,24 @@
         "line:paternal-day"
       ],
       "sources": [
-        "src-index-obit-claudia-2023"
-      ]
+        "src-index-obit-claudia-2023",
+        "src-gogs-marriage-walter-ella-1931",
+        "src-forestlawn-walter-ella-voss"
+      ],
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "about 1907–1908",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": "1983-11-15",
+        "precision": "day",
+        "place": "Omaha, Nebraska (buried Forest Lawn; death address not on the card)",
+        "confidence": "PROBABLE",
+        "disposition": "Forest Lawn Memorial Park, Omaha, Section 7, Lot 629, Grave 2; buried 18 Nov 1983"
+      },
+      "lifeSpan": "c1908–1983"
     },
     {
       "id": "paul-strode",

@@ -663,6 +663,38 @@
       "url": "https://www.ukiahdailyjournal.com/obituaries/raymond-t-thompson-ca/",
       "accessed": "2026-12-25",
       "reliability": "primary-document"
+    },
+    {
+      "id": "src-gogs-marriage-leo-claudia-1958",
+      "kind": "record-transcription",
+      "citation": "Greater Omaha Genealogical Society marriage-license index (Douglas County films at the W. Dale Clark Library). DAY, Leo E.; 28; md. Claudia Marguerite VOSS; 23; Dec 1958; license B12460. Reverse: VOSS, Claudia Marguerite; 23; md. Leo E. DAY; 28; Dec 1958; B12460. The site's own key says the date is the month and year of the marriage. The day is not indexed. Ages match Leo Edgar Day (born 1 Jul 1930) and Claudia (born 26 Jul 1935).",
+      "url": "https://omahamarriages.wordpress.com/d-dm-2/",
+      "accessed": "2026-12-25",
+      "reliability": "record-transcription"
+    },
+    {
+      "id": "src-gogs-marriage-walter-ella-1931",
+      "kind": "record-transcription",
+      "citation": "Same GOGS Douglas County license index. VOSS, Walter Jr.; 23; md. Ella NOWIEZONKI; 23; Aug 1931; license 73730. Reverse: NOWIEZONKI, Ella; 23; md. Walter VOSS Jr.; 23; Aug 1931; 73730. Only Walter Voss marriage on the Voss page. Spelling NOWIEZONKI is the index spelling on both pages.",
+      "url": "https://omahamarriages.wordpress.com/nn-nz/",
+      "accessed": "2026-12-25",
+      "reliability": "record-transcription"
+    },
+    {
+      "id": "src-omaha-obit-index-walter-voss-1967",
+      "kind": "record-transcription",
+      "citation": "Omaha obituary index: VOSS, Walter (w/Ella); 59; 7 Jul 1967 Omaha World-Herald morning edition p. 40, burial Forest Lawn. The date is the newspaper date. The obituary body was not read.",
+      "url": "https://omahaobits.wordpress.com/v/",
+      "accessed": "2026-12-25",
+      "reliability": "record-transcription"
+    },
+    {
+      "id": "src-forestlawn-walter-ella-voss",
+      "kind": "record-transcription",
+      "citation": "Forest Lawn Memorial Park, Omaha, interment.net transcription of cemetery records. VOSS, Walter Mr., death 6 Jul 1967, burial 10 Jul 1967, Section 7, Lot 629, Grave 3. VOSS, Ella L. Mrs., death 15 Nov 1983, burial 18 Nov 1983, Section 7, Lot 629, Grave 2. Same lot.",
+      "url": "https://www.interment.net/data/us/ne/douglas/forestl/records-v.htm",
+      "accessed": "2026-12-25",
+      "reliability": "record-transcription"
     }
   ]
 }
