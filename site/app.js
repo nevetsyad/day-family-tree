@@ -503,17 +503,19 @@
       if (scopeOn) bits.push('<p class="muted">Selected person. Uncheck to see the whole tree.</p>');
       else bits.push('<p class="muted">Whole tree, oldest first. Births, deaths, marriages, and census events.</p>');
       let year = "";
-      bits.push("<ul>");
+      let listOpen = false;
       for (const item of items) {
         if (item.year !== year) {
+          if (listOpen) bits.push("</ul>");
           year = item.year;
-          bits.push('</ul><h3 class="year-label">' + esc(year) + '</h3><ul>');
+          bits.push('<h3 class="year-label">' + esc(year) + "</h3><ul>");
+          listOpen = true;
         }
         const place = item.place ? " · " + item.place : "";
         bits.push('<li><button type="button" class="tl-item" data-id="' + esc(item.focus) + '"><strong>' +
           esc(item.dateLabel) + "</strong> · " + esc(item.kind) + place + "<small>" + esc(item.detail) + "</small></button></li>");
       }
-      bits.push("</ul>");
+      if (listOpen) bits.push("</ul>");
       timeline.innerHTML = bits.join("");
     }
 
