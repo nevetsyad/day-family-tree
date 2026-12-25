@@ -1838,16 +1838,19 @@
         "display": "Dr. Elizabeth Freebairn (St. John)",
         "aliases": [
           "Elizabeth St. John",
-          "Dr. Elizabeth St. John"
+          "Dr. Elizabeth St. John",
+          "Elizabet E Freebairn (California Birth Index; given name truncated)"
         ],
         "surnameCurrent": "St. John",
-        "surnameMaiden": "Freebairn"
+        "surnameMaiden": "Freebairn",
+        "middle": "E."
       },
       "sex": "F",
       "birth": {
-        "date": null,
-        "precision": "unknown",
-        "confidence": "UNKNOWN"
+        "date": "1956",
+        "precision": "year",
+        "place": "Los Angeles County, California (index county of registration, not a city)",
+        "confidence": "PROBABLE"
       },
       "confidence": "CONFIRMED",
       "tags": [
@@ -1859,8 +1862,10 @@
         "src-interview-steven-2026-12-22",
         "src-petmedicus-elizabeth",
         "src-elocallink-tricounty-vet",
-        "src-interview-steven-2026-12-25"
-      ]
+        "src-interview-steven-2026-12-25",
+        "src-cabi-elizabet-freebairn-1956"
+      ],
+      "living": true
     },
     {
       "id": "floyd-stjohn",
@@ -2090,6 +2095,10 @@
       "confidence": "PROBABLE",
       "tags": [
         "line:stjohn"
+      ],
+      "sources": [
+        "src-interview-steven-2026-12-25",
+        "src-cabi-freebairn-simons-cluster"
       ]
     },
     {
@@ -2435,12 +2444,41 @@
       "birth": {
         "confidence": "UNKNOWN"
       },
-      "confidence": "CANDIDATE",
+      "confidence": "PROBABLE",
       "sources": [
-        "src-slt-engagement-cain-1952"
+        "src-slt-engagement-cain-1952",
+        "src-cabi-elizabet-freebairn-1956",
+        "src-cabi-mollie-freebairn-1953",
+        "src-elko-groom-index-1900-1960"
       ],
       "tags": [
         "line:stjohn"
+      ]
+    },
+    {
+      "id": "mollie-kristen-freebairn",
+      "name": {
+        "given": "Mollie",
+        "middle": "Kristen",
+        "surname": "Freebairn",
+        "display": "Mollie Kristen Freebairn",
+        "aliases": []
+      },
+      "sex": "F",
+      "living": true,
+      "birth": {
+        "date": "1953",
+        "precision": "year",
+        "place": "Los Angeles County, California (index county of registration, not a city)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:stjohn"
+      ],
+      "sources": [
+        "src-cabi-mollie-freebairn-1953",
+        "src-cabi-elizabet-freebairn-1956"
       ]
     },
     {

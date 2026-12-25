@@ -514,10 +514,42 @@
     {
       "id": "src-slt-engagement-cain-1952",
       "kind": "other",
-      "citation": "Salt Lake Telegram, 30 Apr 1952, p. 19. Search snippet only: 'Margaret Woodward Cain Says Promises with Darwin LeGrande Freebairn Jr. Elko Setting for Nuptials.' Article body not read (newspapers.lib.utah.edu Anubis wall). Engagement announcement, not a marriage record.",
+      "citation": "Salt Lake Telegram, 30 Apr 1952, p. 19, Utah Digital Newspapers item 17702716. The search index of that page lists an article 'Margaret Woodward Cain Says Promises with Darwin LeGrande Freebairn Jr. Elko Setting for Nuptials' (the page's lead story is 'Storage Program Still in Debate'). Re-checked 2026-12-25. Headline only: engagement, not a marriage, and no parents, ages, or residences. Article body not read.",
       "url": "https://newspapers.lib.utah.edu/details?id=17702716",
       "accessed": "2026-12-25",
       "reliability": "primary-document"
+    },
+    {
+      "id": "src-cabi-elizabet-freebairn-1956",
+      "kind": "vital-index",
+      "citation": "California Birth Index, 1905-1995, via californiabirthindex.org: Elizabet E Freebairn, female, born 1956, Los Angeles County. Father's surname Freebairn. Mother's maiden name Cain. Record ID 19565833627. Given name is truncated; the index does not give the parents' first names. The site's surname-pair sibling guess names only Mollie Kristen Freebairn, born 1953.",
+      "url": "https://californiabirthindex.org/birth/elizabet_e_freebairn_born_1956_5833627",
+      "accessed": "2026-12-25",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-cabi-mollie-freebairn-1953",
+      "kind": "vital-index",
+      "citation": "California Birth Index, 1905-1995, via californiabirthindex.org: Mollie Kristen Freebairn, female, born 1953, Los Angeles County. Father's surname Freebairn. Mother's maiden name Cain. The page names Elizabet (born 1956) as the only surname-pair sibling guess. Not a certified birth certificate.",
+      "url": "https://californiabirthindex.org/birth/mollie_kristen_freebairn_born_1953_4913875",
+      "accessed": "2026-12-25",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-cabi-freebairn-simons-cluster",
+      "kind": "vital-index",
+      "citation": "California Birth Index, Los Angeles County, mother maiden name Simons, not Cain: Jill Freebairn, female, born 1960 (record page jill_freebairn_born_1960_7231856); Leslie Freebairn, female, born 1963 (leslie_freebairn_born_1963_8385919); Barton R Freebairn, male, born 1965 (barton_r_freebairn_born_1965_9156569). Each page names the other two as the surname-pair sibling guess. Exact days are in research/cain-freebairn-2026-12.md and are not repeated here because these people may be living and are not in the tree. Not entered as Darwin's children. A Leslie born Freebairn is not, by itself, the wife Steven named.",
+      "url": "https://californiabirthindex.org/birth/leslie_freebairn_born_1963_8385919",
+      "accessed": "2026-12-25",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-elko-groom-index-1900-1960",
+      "kind": "vital-index",
+      "citation": "Genealogy Trails, Elko County, Nevada, grooms A-Z, file 1900-1960elkogrmarrAZ.html, extracted from the Elko County Recorder document index. Read 2026-12-25: no Freebairn, Cain, or Woodward. The county page says only a handful of records between 1900 and 1960 are in the database, and that complete coverage starts in January 1960. This file has 1,923 dates in 1960 and one date in 1952. Absence here does not prove there was no 1952 Elko license.",
+      "url": "https://genealogytrails.com/nev/elko/marr/1900-1960elkogrmarrAZ.html",
+      "accessed": "2026-12-25",
+      "reliability": "primary-index"
     },
     {
       "id": "src-hanford-city-history-1891",

@@ -1686,17 +1686,70 @@
       "type": "spouse",
       "from": "darwin-freebairn",
       "to": "margaret-woodward-cain",
-      "confidence": "CANDIDATE",
+      "confidence": "PROBABLE",
       "strength": "weak",
       "marriage": {
-        "precision": "day",
+        "precision": "unknown",
         "date": null,
-        "range": "engagement announced 1952-04-30, Salt Lake Telegram; ceremony not confirmed",
-        "place": "Elko named as the setting; county index has no matching license",
-        "confidence": "CANDIDATE",
+        "range": "engagement headline 1952-04-30; ceremony date NOT-FOUND. A union by late 1952 is inferred only if Mollie (1953) is their child",
+        "place": "Elko is the headline's planned setting, not a recorded license. Salt Lake and Los Angeles were not found either",
+        "confidence": "PROBABLE",
         "status": "ended-unknown"
       },
       "sources": [
+        "src-slt-engagement-cain-1952",
+        "src-cabi-mollie-freebairn-1953",
+        "src-cabi-elizabet-freebairn-1956",
+        "src-elko-groom-index-1900-1960"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "Steven (2026-12-25): Jr.'s first wife married about 1954-55",
+          "Engagement headline is dated 30 Apr 1952",
+          "If Mollie (born 1953, mother maiden Cain) is their child, a union existed by late 1952"
+        ]
+      }
+    },
+    {
+      "id": "rel-margaret-elizabeth-pc",
+      "type": "parent-child",
+      "from": "margaret-woodward-cain",
+      "to": "elizabeth-freebairn",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "weak",
+      "sources": [
+        "src-cabi-elizabet-freebairn-1956",
+        "src-slt-engagement-cain-1952"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-darwin-mollie-pc",
+      "type": "parent-child",
+      "from": "darwin-freebairn",
+      "to": "mollie-kristen-freebairn",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "weak",
+      "sources": [
+        "src-cabi-mollie-freebairn-1953",
+        "src-slt-engagement-cain-1952",
+        "src-interview-steven-2026-12-25"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-margaret-mollie-pc",
+      "type": "parent-child",
+      "from": "margaret-woodward-cain",
+      "to": "mollie-kristen-freebairn",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "weak",
+      "sources": [
+        "src-cabi-mollie-freebairn-1953",
         "src-slt-engagement-cain-1952"
       ],
       "conflict": null
