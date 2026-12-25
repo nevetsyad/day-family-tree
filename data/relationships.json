@@ -2271,6 +2271,153 @@
         "src-index-obit-claudia-2023"
       ],
       "conflict": null
+    },
+    {
+      "id": "rel-georgec-elsie-spouse",
+      "type": "spouse",
+      "from": "george-corbett-day",
+      "to": "elsie-margaret-pingree",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "place": null,
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-census-1950-george-c-day",
+        "src-union-obit-robert-arthur-day-2007"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-georgec-georgia-pc",
+      "type": "parent-child",
+      "from": "george-corbett-day",
+      "to": "georgia-estelle-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-georgia-boswell-2003"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-elsie-georgia-pc",
+      "type": "parent-child",
+      "from": "elsie-margaret-pingree",
+      "to": "georgia-estelle-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-georgia-boswell-2003",
+        "src-union-obit-robert-arthur-day-2007"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-georgec-robert-pc",
+      "type": "parent-child",
+      "from": "george-corbett-day",
+      "to": "robert-arthur-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-robert-arthur-day-2007"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-elsie-robert-pc",
+      "type": "parent-child",
+      "from": "elsie-margaret-pingree",
+      "to": "robert-arthur-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-robert-arthur-day-2007"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-georgec-harold-pc",
+      "type": "parent-child",
+      "from": "george-corbett-day",
+      "to": "harold-raymond-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-harold-raymond-day-2003",
+        "src-census-1950-george-c-day"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-elsie-harold-pc",
+      "type": "parent-child",
+      "from": "elsie-margaret-pingree",
+      "to": "harold-raymond-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-harold-raymond-day-2003",
+        "src-census-1950-george-c-day"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-georgec-norman-pc",
+      "type": "parent-child",
+      "from": "george-corbett-day",
+      "to": "norman-e-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-george-c-day",
+        "src-union-obit-harold-raymond-day-2003"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-elsie-norman-pc",
+      "type": "parent-child",
+      "from": "elsie-margaret-pingree",
+      "to": "norman-e-day",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1950-george-c-day",
+        "src-union-obit-harold-raymond-day-2003",
+        "src-union-obit-georgia-boswell-2003"
+      ],
+      "conflict": null,
+      "strength": "strong"
+    },
+    {
+      "id": "rel-georgec-milburn-pc",
+      "type": "parent-child",
+      "from": "george-corbett-day",
+      "to": "milburn-m-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-milburn-mike-day-2014",
+        "src-census-1950-george-c-day"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-elsie-milburn-pc",
+      "type": "parent-child",
+      "from": "elsie-margaret-pingree",
+      "to": "milburn-m-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-milburn-mike-day-2014"
+      ],
+      "conflict": null
     }
   ]
 }

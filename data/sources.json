@@ -695,6 +695,62 @@
       "url": "https://www.interment.net/data/us/ne/douglas/forestl/records-v.htm",
       "accessed": "2026-12-25",
       "reliability": "record-transcription"
+    },
+    {
+      "id": "src-census-1950-george-c-day",
+      "kind": "census",
+      "citation": "1950 U.S. Census, Nevada County, California, City of Grass Valley, ED 29-2, sheet 7, house 348, dwelling serial 70, NARA image 43290879-California-140548-0008 (API schedule 544337). Sheet started 3 Apr 1950; census day 1 Apr 1950. Day, George (middle initial a single letter; obituary later supplies Corbett), head, white, male, age 54, married, born Michigan. Wife Elsie M., age 53, married, born California. Sons in the same dwelling: Harold R., 18; Norman E., 16; Milburn M., 12; all born California, never married. Grandchildren surnamed Cannon (not personified): James L., 9; George R., 6; Marguerite A., 4; born California. Not a farm.",
+      "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-California%2F43290879-California-140548%2F43290879-California-140548-0008.jpg/full/full/0/default.jpg",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-union-obit-harold-raymond-day-2003",
+      "kind": "obituary",
+      "citation": "The Union (Grass Valley), 'Harold Day', 18 Jun 2003. Harold Raymond Day of Sunnyvale died Tuesday 4 Mar 2003 in Sunnyvale, age 71. Born 13 Dec 1931, Nevada City, to George C. Day and Elsie M. Pingree. GVHS. U.S. Air Force, Korean War, four years. Preceded by father George Day in 1959, mother Elsie Day in 1981, and brother Norman E. Day in 2001. Survived by wife Kathleen; sons Christopher and Charles; daughters Elizabeth, Penny, and Erin; sister Georgia E. Boswell of Grass Valley; brothers Bob and Mike Day of Grass Valley.",
+      "url": "https://www.theunion.com/news/harold-day/article_9974525c-a89c-5129-882f-eef3f1a84fec.html",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-union-obit-georgia-boswell-2003",
+      "kind": "obituary",
+      "citation": "The Union (Grass Valley), 'Georgia Boswell', 12 Oct 2003. Georgia Estelle Boswell of Grass Valley died Wednesday 8 Oct 2003 at home, age 82. Graveside the same day, 1 p.m., Greenwood Memorial Garden Cemetery, Grass Valley. Born 16 Aug 1921, Nevada City, to George and Elsie Day. Preceded by father George Day in 1959, mother Elsie Day in 1981, brothers Raymond Day in 2003 and Norman Day in 2002, ex-husband James L. Cannon in 1995, and husband Buster Boswell in 1975. Survived by sons James Cannon and George 'Bob' Cannon, daughter Marguerite Peden, and brothers Robert Day of Grass Valley and Mike Day of Sacramento.",
+      "url": "https://www.theunion.com/news/georgia-boswell/article_223d8ccf-3dda-5c8e-b735-96952e26ed72.html",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-union-obit-robert-arthur-day-2007",
+      "kind": "obituary",
+      "citation": "The Union (Grass Valley), 'Robert Day', 20 Apr 2007, with a second wording 23 Apr 2007. Robert Arthur Day died 16 Apr 2007 at a local medical facility, age 84. Born 18 Mar 1923 at the Nevada City Sanitarium to George Corbett Day and Elsie Margaret Pingree Day. GVHS. Survived by wife Helen Day of Grass Valley and brother Milburn (Mike) Day of Rancho Cordova. Preceded by brothers Harold and Norman Day and sister Georgie Day Boswell. The city of death is not named.",
+      "url": "https://www.theunion.com/news/robert-day/article_b1c700ef-5a30-5dcd-b694-1d90e9bff86d.html",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-union-obit-milburn-mike-day-2014",
+      "kind": "obituary",
+      "citation": "The Union (Grass Valley), 'Mike Day', 2 Jan 2014. Milburn M. 'Mike' Day died 17 Dec 2013 in Carmichael, California, age 76. Born 4 Jul 1937, Nevada City, youngest child of George and Elsie Day. Grew up in Grass Valley. Preceded by sister Georgie and brothers Robert, Norman, and Harold 'Ray'.",
+      "url": "https://www.theunion.com/news/obituaries/mike-day/article_d322f5f1-4510-5b9a-beec-e6d58727f67a.html",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-union-obit-marguerite-peden-2018",
+      "kind": "obituary",
+      "citation": "The Union (Grass Valley), 'Obituary of Marguerite Peden', 17 May 2018. Marguerite Peden died 13 May 2018 in Grass Valley. Born 22 Nov 1945, Sacramento, to James Cannon and Georgia Boswell. Married Larry Peden 23 Feb 1961, Reno. Used only to identify the 1950 granddaughter Marguerite A. Cannon. She is not personified.",
+      "url": "https://www.theunion.com/news/obituaries/obituary-of-marguerite-peden/article_6fbcecdf-fda0-5277-8378-eb27a4a5db52.html",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-ancestry-card-george-day-1896",
+      "kind": "tree-only",
+      "citation": "Ancestry surname-search card, not opened (logged-out detail was not retried). Snippet only: George Day, birth 9 Jan 1896, Michigan, USA; death 11 Apr 1959, Grass Valley, Calif.; father Joseph Day; mother Sarah Catherine Hargrave. No other page repeats Sarah Catherine Hargrave or the exact day. The year 1896 and the year 1959 fit George Corbett Day. The day, the death place, and both parents were not adopted.",
+      "url": "https://www.ancestry.com/genealogy/records/results?firstName=george&lastName=day",
+      "accessed": "2026-12-25",
+      "reliability": "tree-only"
     }
   ]
 }

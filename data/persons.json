@@ -1175,7 +1175,8 @@
       "sources": [
         "src-union-obit-wesley-2004",
         "src-census-1950-hancock",
-        "src-escalon-times-wesley-2004"
+        "src-escalon-times-wesley-2004",
+        "src-union-obit-harold-raymond-day-2003"
       ]
     },
     {
@@ -1186,7 +1187,8 @@
         "display": "George Day (link unknown)",
         "aliases": [
           "George Day",
-          "George Day (Wesley's father)"
+          "George Day (Wesley's father)",
+          "not George Corbett Day"
         ]
       },
       "sex": "M",
@@ -1197,7 +1199,10 @@
       ],
       "sources": [
         "src-union-obit-wesley-2004",
-        "src-escalon-times-wesley-2004"
+        "src-escalon-times-wesley-2004",
+        "src-census-1950-george-c-day",
+        "src-union-obit-harold-raymond-day-2003",
+        "src-ancestry-card-george-day-1896"
       ]
     },
     {
@@ -2991,6 +2996,298 @@
       ],
       "sources": [
         "src-index-obit-claudia-2023"
+      ]
+    },
+    {
+      "id": "george-corbett-day",
+      "name": {
+        "given": "George",
+        "middle": "Corbett",
+        "surname": "Day",
+        "display": "George Corbett Day",
+        "aliases": [
+          "George C. Day",
+          "George Day (husband of Elsie Pingree — not Wesley's father)"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "about 1895–1896",
+        "place": "Michigan",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": "1959",
+        "precision": "year",
+        "place": null,
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "c1896-1959",
+      "tags": [
+        "line:grass-valley-day",
+        "unreconciled-root"
+      ],
+      "sources": [
+        "src-census-1950-george-c-day",
+        "src-union-obit-robert-arthur-day-2007",
+        "src-union-obit-harold-raymond-day-2003",
+        "src-union-obit-georgia-boswell-2003",
+        "src-union-obit-milburn-mike-day-2014",
+        "src-ancestry-card-george-day-1896"
+      ]
+    },
+    {
+      "id": "elsie-margaret-pingree",
+      "name": {
+        "given": "Elsie",
+        "middle": "Margaret",
+        "surname": "Pingree",
+        "display": "Elsie Margaret Pingree (Day)",
+        "aliases": [
+          "Elsie M. Pingree",
+          "Elsie Day",
+          "Elsie M. Day"
+        ],
+        "surnameCurrent": "Day",
+        "formerSurnames": [
+          "Pingree"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "about 1896–1897",
+        "place": "California",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": "1981",
+        "precision": "year",
+        "place": null,
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "c1897-1981",
+      "tags": [
+        "line:grass-valley-day"
+      ],
+      "sources": [
+        "src-census-1950-george-c-day",
+        "src-union-obit-robert-arthur-day-2007",
+        "src-union-obit-harold-raymond-day-2003",
+        "src-union-obit-georgia-boswell-2003"
+      ]
+    },
+    {
+      "id": "georgia-estelle-day",
+      "name": {
+        "given": "Georgia",
+        "middle": "Estelle",
+        "surname": "Day",
+        "display": "Georgia Estelle Day (Boswell)",
+        "aliases": [
+          "Georgia Boswell",
+          "Georgia E. Boswell",
+          "Georgie Day Boswell",
+          "Georgie"
+        ],
+        "surnameCurrent": "Boswell",
+        "formerSurnames": [
+          "Day",
+          "Cannon"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1921-08-16",
+        "precision": "day",
+        "place": "Nevada City, CA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2003-10-08",
+        "precision": "day",
+        "place": "Grass Valley, CA",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1921-2003",
+      "tags": [
+        "line:grass-valley-day"
+      ],
+      "sources": [
+        "src-union-obit-georgia-boswell-2003",
+        "src-census-1950-george-c-day",
+        "src-union-obit-marguerite-peden-2018",
+        "src-union-obit-harold-raymond-day-2003",
+        "src-union-obit-milburn-mike-day-2014"
+      ]
+    },
+    {
+      "id": "robert-arthur-day",
+      "name": {
+        "given": "Robert",
+        "middle": "Arthur",
+        "surname": "Day",
+        "display": "Robert Arthur Day",
+        "aliases": [
+          "Bob Day",
+          "Robert Day"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1923-03-18",
+        "precision": "day",
+        "place": "Nevada City, CA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2007-04-16",
+        "precision": "day",
+        "place": null,
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1923-2007",
+      "tags": [
+        "line:grass-valley-day"
+      ],
+      "sources": [
+        "src-union-obit-robert-arthur-day-2007",
+        "src-union-obit-harold-raymond-day-2003",
+        "src-union-obit-georgia-boswell-2003",
+        "src-union-obit-milburn-mike-day-2014"
+      ]
+    },
+    {
+      "id": "harold-raymond-day",
+      "name": {
+        "given": "Harold",
+        "middle": "Raymond",
+        "surname": "Day",
+        "display": "Harold Raymond Day",
+        "aliases": [
+          "Harold R. Day",
+          "Harold Day",
+          "Raymond Day",
+          "Harold \"Ray\" Day"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1931-12-13",
+        "precision": "day",
+        "place": "Nevada City, CA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2003-03-04",
+        "precision": "day",
+        "place": "Sunnyvale, CA",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1931-2003",
+      "occupation": "U.S. Air Force, Korean War, four years; Philco Ford Electronic, San Jose; GVHS",
+      "tags": [
+        "line:grass-valley-day"
+      ],
+      "sources": [
+        "src-union-obit-harold-raymond-day-2003",
+        "src-census-1950-george-c-day",
+        "src-union-obit-georgia-boswell-2003",
+        "src-union-obit-milburn-mike-day-2014",
+        "src-union-obit-robert-arthur-day-2007"
+      ]
+    },
+    {
+      "id": "norman-e-day",
+      "name": {
+        "given": "Norman",
+        "middle": "E.",
+        "surname": "Day",
+        "display": "Norman E. Day",
+        "aliases": [
+          "Norman Day"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "about 1933–1934",
+        "place": "California (1950 census)",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": null,
+        "precision": "year",
+        "place": null,
+        "confidence": "CONFLICT",
+        "conflict": {
+          "status": "unresolved",
+          "variants": [
+            "Harold Raymond Day obituary, The Union, 18 Jun 2003: brother Norman E. Day died in 2001",
+            "Georgia Estelle Boswell obituary, The Union, 12 Oct 2003: brother Norman Day died in 2002"
+          ],
+          "resolution": null
+        }
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "c1934-2001/2002",
+      "tags": [
+        "line:grass-valley-day"
+      ],
+      "sources": [
+        "src-census-1950-george-c-day",
+        "src-union-obit-harold-raymond-day-2003",
+        "src-union-obit-georgia-boswell-2003",
+        "src-union-obit-robert-arthur-day-2007",
+        "src-union-obit-milburn-mike-day-2014"
+      ]
+    },
+    {
+      "id": "milburn-m-day",
+      "name": {
+        "given": "Milburn",
+        "middle": "M.",
+        "surname": "Day",
+        "display": "Milburn M. Day",
+        "aliases": [
+          "Mike Day",
+          "Milburn (Mike) Day"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1937-07-04",
+        "precision": "day",
+        "place": "Nevada City, CA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2013-12-17",
+        "precision": "day",
+        "place": "Carmichael, CA",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1937-2013",
+      "occupation": "California Army National Guard and U.S. Army, Korean War era; Sacramento County Probation Department, 24 years; CSUS bachelor's degree",
+      "tags": [
+        "line:grass-valley-day"
+      ],
+      "sources": [
+        "src-union-obit-milburn-mike-day-2014",
+        "src-census-1950-george-c-day",
+        "src-union-obit-harold-raymond-day-2003",
+        "src-union-obit-georgia-boswell-2003",
+        "src-union-obit-robert-arthur-day-2007"
       ]
     }
   ]

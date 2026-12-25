@@ -570,6 +570,39 @@
       "sources": [
         "src-census-1950-ed16-47-zink"
       ]
+    },
+    {
+      "id": "evt-census-1950-george-c-day",
+      "type": "census",
+      "date": "1950-04-01",
+      "precision": "day",
+      "place": "City of Grass Valley, Nevada County, CA (ED 29-2, sheet 7, house 348, dwelling serial 70)",
+      "participants": [
+        {
+          "person": "george-corbett-day",
+          "role": "head, age 54, married, born Michigan"
+        },
+        {
+          "person": "elsie-margaret-pingree",
+          "role": "wife, age 53, married, born California"
+        },
+        {
+          "person": "harold-raymond-day",
+          "role": "son, age 18, never married, born California"
+        },
+        {
+          "person": "norman-e-day",
+          "role": "son, age 16, never married, born California"
+        },
+        {
+          "person": "milburn-m-day",
+          "role": "son, age 12, never married, born California"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-george-c-day"
+      ]
     }
   ]
 }
