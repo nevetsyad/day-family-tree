@@ -146,8 +146,8 @@
       "conflict": {
         "status": "unresolved",
         "variants": [
-          "daughter of Leo+Claudia (Steven's elimination logic)",
-          "Claudia's child from another relationship"
+          "daughter of Leo and Claudia (2004 obituary calls her his daughter; 2023 obituary calls her Claudia's)",
+          "Claudia's child from another relationship (2023 obituary does not call her Leo's daughter)"
         ],
         "resolution": null
       }
@@ -158,8 +158,9 @@
       "from": "claudia-marguerite-day",
       "to": "ella-strode",
       "role": "mother",
-      "confidence": "CANDIDATE",
+      "confidence": "CONFIRMED",
       "sources": [
+        "src-index-obit-claudia-2023",
         "src-obit-hickory-2004"
       ],
       "conflict": null
@@ -201,13 +202,15 @@
       },
       "sources": [
         "src-ssdi-73659270",
-        "src-wikitree-thompson-80923"
+        "src-sortedbyname-thelma-2004",
+        "src-wikitree-thompson-80923",
+        "src-myheritage-ewald-vernus"
       ],
       "conflict": {
         "status": "unresolved",
         "variants": [
-          "married Ewald (SSDI surname + marker)",
-          "published person: m. 1940 Vernus L. Hoskins (0 sources)"
+          "married Ewald (WikiTree + Zimmerman surname at death; marriage record not found)",
+          "the published Ewald Otto Zimmerman (1905 Minnesota–1986 California) married Vernus Lavina Hoskins in 1940 (MyHeritage snippets; still 0 primary sources)"
         ],
         "resolution": null
       }
@@ -593,6 +596,7 @@
         "confidence": "CONFIRMED"
       },
       "sources": [
+        "src-freebmd-hollow-scott-1940",
         "src-hollow-study-p337"
       ],
       "conflict": null
@@ -2178,6 +2182,65 @@
         "src-family-testimony-2026-12-25",
         "src-cabi-mollie-freebairn-1953",
         "src-cabi-elizabet-freebairn-1956"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-walter-ellavoss-spouse",
+      "type": "spouse",
+      "from": "walter-voss",
+      "to": "ella-voss",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-index-obit-claudia-2023"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-walter-claudia-pc",
+      "type": "parent-child",
+      "from": "walter-voss",
+      "to": "claudia-marguerite-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-index-obit-claudia-2023"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-ellavoss-claudia-pc",
+      "type": "parent-child",
+      "from": "ella-voss",
+      "to": "claudia-marguerite-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-index-obit-claudia-2023"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-paul-ella-spouse",
+      "type": "spouse",
+      "from": "paul-strode",
+      "to": "ella-strode",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-index-obit-claudia-2023"
       ],
       "conflict": null
     }

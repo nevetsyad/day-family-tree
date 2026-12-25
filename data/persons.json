@@ -242,16 +242,21 @@
         "given": "Claudia",
         "middle": "Marguerite",
         "surname": "Day",
-        "display": "Claudia Marguerite Day",
+        "display": "Claudia Marguerite Voss (Day)",
         "aliases": [
-          "Claudia M. Day"
-        ]
+          "Claudia Marguerite Day",
+          "Claudia M. Day",
+          "nee Voss"
+        ],
+        "surnameMaiden": "Voss",
+        "surnameCurrent": "Day"
       },
       "sex": "F",
       "birth": {
         "date": "1935-07-26",
         "precision": "day",
-        "confidence": "CONFIRMED"
+        "confidence": "CONFIRMED",
+        "place": "Omaha, Nebraska"
       },
       "death": {
         "date": "2023-09-19",
@@ -266,10 +271,12 @@
         "line:paternal-day"
       ],
       "sources": [
+        "src-index-obit-claudia-2023",
         "src-fs-obit-index-claudia",
         "src-bhfp-death-notice-2023",
         "src-legacy-claudia-2023"
-      ]
+      ],
+      "occupation": "homemaker (2023 obituary)"
     },
     {
       "id": "ella-strode",
@@ -277,7 +284,9 @@
         "given": "Ella",
         "surname": "Strode",
         "display": "Ella Strode",
-        "aliases": []
+        "aliases": [
+          "Ella Strode of Wheatland (Claudia's 2023 obituary)"
+        ]
       },
       "sex": "F",
       "birth": {
@@ -286,12 +295,13 @@
         "range": "~1955–1975 estimated (daughter of Leo b. 1930 / Claudia b. 1935)",
         "confidence": "CANDIDATE"
       },
-      "confidence": "CANDIDATE",
+      "confidence": "CONFIRMED",
       "tags": [
         "line:paternal-day"
       ],
       "sources": [
-        "src-obit-hickory-2004"
+        "src-obit-hickory-2004",
+        "src-index-obit-claudia-2023"
       ]
     },
     {
@@ -400,8 +410,8 @@
           "status": "unresolved",
           "variants": [
             "Kersey, Weld Co., CO (WikiTree Thompson-80923, tree-only)",
-            "King Co., WA — last residence (SSDI 73659270, confirmed)",
-            "marker at Lodi Memorial Cemetery, CA (with husband Ewald)"
+            "last residence ZIP 98002, Auburn, King County, WA (sortedbyname SSDI transcription, 2026-12-25; matches SSDI 73659270 King Co.)",
+            "marker at Lodi Memorial Cemetery, CA (with husband Ewald) — tree-only"
           ],
           "resolution": null
         },
@@ -413,6 +423,7 @@
         "line:paternal-day"
       ],
       "sources": [
+        "src-sortedbyname-thelma-2004",
         "src-ssdi-73659270",
         "src-wikitree-thompson-80923",
         "src-ssa-app-thelma",
@@ -625,7 +636,8 @@
       ],
       "sources": [
         "src-wikitree-thompson-80923",
-        "src-ssdi-73659270"
+        "src-ssdi-73659270",
+        "src-myheritage-ewald-vernus"
       ]
     },
     {
@@ -953,7 +965,9 @@
         "src-ew-death-index-garfield",
         "src-hollow-study-p337",
         "src-marriage-hollow-wearne-1932",
-        "src-family-testimony-2026-12-25"
+        "src-family-testimony-2026-12-25",
+        "src-freebmd-garfield-birth-1912",
+        "src-freebmd-hollow-scott-1940"
       ]
     },
     {
@@ -964,13 +978,26 @@
         "display": "Vera Scott (Hollow by marriage)"
       },
       "sex": "F",
-      "confidence": "CONFIRMED",
+      "confidence": "PROBABLE",
       "tags": [
         "line:scott-wearne"
       ],
       "sources": [
-        "src-hollow-study-p337"
-      ]
+        "src-hollow-study-p337",
+        "src-freebmd-hollow-scott-1940"
+      ],
+      "birth": {
+        "date": "1921-11-18",
+        "precision": "day",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": "1987",
+        "precision": "year",
+        "place": "Sefton South, Merseyside, England",
+        "confidence": "PROBABLE"
+      },
+      "lifeSpan": "1921-1987"
     },
     {
       "id": "henry-wearne",
@@ -2829,6 +2856,58 @@
       ],
       "sources": [
         "src-census-1950-ed16-47-zink"
+      ]
+    },
+    {
+      "id": "walter-voss",
+      "name": {
+        "given": "Walter",
+        "surname": "Voss",
+        "display": "Walter Voss"
+      },
+      "sex": "M",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-index-obit-claudia-2023"
+      ]
+    },
+    {
+      "id": "ella-voss",
+      "name": {
+        "given": "Ella",
+        "surname": "Voss",
+        "display": "Ella Voss",
+        "aliases": [
+          "Ella (maiden name unknown) Voss, mother of Claudia"
+        ]
+      },
+      "sex": "F",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-index-obit-claudia-2023"
+      ]
+    },
+    {
+      "id": "paul-strode",
+      "name": {
+        "given": "Paul",
+        "surname": "Strode",
+        "display": "Paul Strode"
+      },
+      "sex": "M",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-index-obit-claudia-2023"
       ]
     }
   ]

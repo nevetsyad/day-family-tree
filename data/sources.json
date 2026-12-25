@@ -340,8 +340,9 @@
     {
       "id": "src-hollow-study-p337",
       "kind": "record-transcription",
-      "citation": "Hollow one-name study p337 (fetched+verified 2026-12-24) — Garfield Hollow b. 25 Jun 1912 Penzance CON; parents John Thomas Hollow + Nanny Warren Trembath; migrated via Empress of Scotland; m2 Vera Scott 28 Sep 1940 Ormskirk LAN; d. 1989 Sefton South",
-      "reliability": "record-transcription"
+      "citation": "Hollow one-name study, re-read 2026-12-25 at https://hollow.one-name.net/g3/p337.htm (the old g4/p337.htm URL now 404s). Garfield Hollow b. 25 Jun 1912 Penzance, CON; parents John Thomas Hollow and Nanny Warren Trembath; migrated with Nanny on the Empress of Scotland; m. Melly T Wearne 11 Sep 1932 Grass Valley; m. Vera Scott 28 Sep 1940 Ormskirk (GRO); d. 1989 Sefton South (GRO). Vera Scott b. 18 Nov 1921, d. 1987 Sefton South (GRO).",
+      "reliability": "record-transcription",
+      "url": "https://hollow.one-name.net/g3/p337.htm"
     },
     {
       "id": "src-ew-death-index-garfield",
@@ -619,6 +620,41 @@
       "url": "https://www.phippsdale.com/memorials/phyllis-martin/5700579/",
       "accessed": "2026-12-25",
       "reliability": "compiled-research"
+    },
+    {
+      "id": "src-index-obit-claudia-2023",
+      "kind": "obituary",
+      "citation": "The Index (Hermitage, Hickory Co., MO), Vol. 139, No. 32, Wednesday 27 Sep 2023, p. 3A. Claudia Marguerite Day, 88, of Preston, died 19 Sep 2023 at home. Born 26 Jul 1935 at Omaha, NE, to Walter and Ella Voss. Homemaker. Preceded by her parents and husband Leo E. Day. Survived by daughter Ella Strode and husband Paul of Wheatland, two grandchildren, and one great-grandson. Inurnment Missouri Veterans Cemetery, Springfield. Cremation Hathaway-Peterman, Wheatland.",
+      "url": "https://alpha.creativecirclecdn.com/vernon/files/20230926-140015-2023-09-27.pdf",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-sortedbyname-thelma-2004",
+      "kind": "ssdi",
+      "citation": "sortedbyname.com Thelma Zimmerman page, snippets read 2026-12-25 (the page returned 403). Daughter of Edgar T Thompson and Luella D Ennis; died 20 April 2004; residing ZIP 98002 (Auburn, King County, Washington); Social Security number issued in California. The full number was not copied.",
+      "url": "https://sortedbyname.com/letter_z/zimmerman/thelma_zimmerman.html",
+      "reliability": "index"
+    },
+    {
+      "id": "src-myheritage-ewald-vernus",
+      "kind": "tree-only",
+      "citation": "MyHeritage names page for Ewald Zimmerman, snippets 2026-12-25 (Incapsula blocked the page). Ewald Otto Zimmerman born 1905 in Minnesota, died 1986 in California at age 81; married Vernus Lavina Zimmerman (born Hoskins), born 1919 in Oregon; they had one child. Snippets do not name Thelma.",
+      "url": "https://www.myheritage.com/names/ewald_zimmerman",
+      "reliability": "tree-only"
+    },
+    {
+      "id": "src-freebmd-garfield-birth-1912",
+      "kind": "vital-index",
+      "citation": "FreeBMD birth index, searched 2026-12-25. Garfield Hollow, mother's maiden name Trembath, district Penzance, vol. 5c, p. 415, year 1912. Consistent with a 25 June birth registered inside 42 days (September quarter).",
+      "url": "https://www.freebmd.org.uk/cgi/search.pl",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-freebmd-hollow-scott-1940",
+      "kind": "vital-index",
+      "citation": "FreeBMD marriage index, searched 2026-12-25. Garfield Hollow spouse Scott, and Vera Scott spouse Hollow, district Ormskirk, vol. 8b, p. 2509, year 1940. Same page number is the couple.",
+      "url": "https://www.freebmd.org.uk/cgi/search.pl",
+      "reliability": "primary-index"
     }
   ]
 }
