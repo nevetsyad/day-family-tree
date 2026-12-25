@@ -2184,6 +2184,27 @@
       "sources": [
         "src-findagrave-darwin-familylist"
       ]
+    },
+    {
+      "id": "gary-freebairn",
+      "name": {
+        "given": "Gary",
+        "surname": "Freebairn",
+        "display": "Gary Freebairn",
+        "aliases": []
+      },
+      "sex": "M",
+      "living": true,
+      "birth": {
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:stjohn"
+      ],
+      "sources": [
+        "src-valdosta-pelstring-2001-gary"
+      ]
     }
   ]
 }

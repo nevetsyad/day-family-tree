@@ -494,6 +494,14 @@
       "url": "https://www.findagrave.com/memorial/85403054/darwin_legrande-freebairn",
       "accessed": "2026-12-25",
       "reliability": "secondary-index"
+    },
+    {
+      "id": "src-valdosta-pelstring-2001-gary",
+      "kind": "obituary",
+      "citation": "Valdosta Daily Times obituary, Jacquelyn Lee (Jackee) Freebairn Pelstring, 21 Dec 2001: names brothers 'Dr. Darwin Freebairn, M.D., of Orange County, Calif.' and 'Gary Freebairn of Glendale'.",
+      "url": "https://www.legacy.com/ (Valdosta Daily Times, via prior research)",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
     }
   ]
 }

@@ -1466,6 +1466,17 @@
         "src-findagrave-darwin-familylist"
       ],
       "conflict": null
+    },
+    {
+      "id": "rel-darwin-gary-sibling",
+      "type": "sibling",
+      "from": "darwin-freebairn",
+      "to": "gary-freebairn",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-valdosta-pelstring-2001-gary"
+      ],
+      "conflict": null
     }
   ]
 }
