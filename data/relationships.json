@@ -520,16 +520,39 @@
         "confidence": "CONFIRMED"
       },
       "sources": [
-        "src-wa-marriage-index-selby"
+        "src-wa-marriage-index-selby",
+        "src-wa-pierce-marriage-selby-1986"
       ],
       "conflict": {
-        "status": "unresolved",
+        "status": "resolved",
         "variants": [
-          "1950 obit: 'Mrs. Kitty Lou Day Marks' (→ surname Marks)",
-          "1978 marriage index: Kitty L Felton (→ surname Felton)"
+          "1950 obit: Mrs. Kitty Lou Day Marks",
+          "1954 King Co. index: bride Kitty L. Marks x Ernest J. Felton Jr.",
+          "1978 marriage index: bride Kitty L. Felton x Michael A. Selby"
         ],
-        "resolution": "chain Day→Marks→?→Felton→Selby possible, or obit error; unresolved"
+        "resolution": "Sequence, not a contradiction: Marks by 1950, still Marks when she married Felton in 1954 (PROBABLE), Felton when she married Selby in 1978. The Marks husband's own name is still NOT-FOUND."
       }
+    },
+    {
+      "id": "rel-kittylou-felton-spouse",
+      "type": "spouse",
+      "from": "kitty-lou-day",
+      "to": "ernest-j-felton-jr",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "marriage": {
+        "date": "1954",
+        "precision": "year",
+        "place": "King Co., WA",
+        "status": "ended-unknown",
+        "confidence": "PROBABLE"
+      },
+      "sources": [
+        "src-wa-king-marriage-1954-felton",
+        "src-obit-1950-leosr",
+        "src-wa-marriage-index-selby"
+      ],
+      "conflict": null
     },
     {
       "id": "rel-peggylee-forslund-spouse",

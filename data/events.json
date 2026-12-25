@@ -603,6 +603,44 @@
       "sources": [
         "src-census-1950-george-c-day"
       ]
+    },
+    {
+      "id": "evt-marriage-kitty-felton-1954",
+      "type": "marriage",
+      "date": "1954",
+      "precision": "year",
+      "place": "King Co., WA",
+      "participants": [
+        {
+          "person": "ernest-j-felton-jr",
+          "role": "groom, Ernest J. Felton Jr."
+        },
+        {
+          "person": "kitty-lou-day",
+          "role": "bride, indexed as Kitty L. Marks"
+        }
+      ],
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-wa-king-marriage-1954-felton"
+      ]
+    },
+    {
+      "id": "evt-residence-kitty-selby-pierce",
+      "type": "residence",
+      "date": "1984",
+      "precision": "year",
+      "place": "Pierce Co., WA",
+      "participants": [
+        {
+          "person": "kitty-lou-day",
+          "role": "indexed party, Kitty L. Selby, grantee and later grantor"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-wa-pierce-land-kitty-selby"
+      ]
     }
   ]
 }

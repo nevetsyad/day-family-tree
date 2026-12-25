@@ -751,6 +751,54 @@
       "url": "https://www.ancestry.com/genealogy/records/results?firstName=george&lastName=day",
       "accessed": "2026-12-25",
       "reliability": "tree-only"
+    },
+    {
+      "id": "src-wa-king-marriage-1954-felton",
+      "kind": "vital-index",
+      "citation": "Washington State Digital Archives, King County Marriage Records, 1855-2017. Groom Felton Jr, Ernest J; bride Marks, Kitty L; marriage year 1954; county King. Image not on the index row. Searched 2026-12-25. A Kitty Marks name search returned only this row. No age or parents.",
+      "url": "https://digitalarchives.wa.gov/",
+      "accessed": "2026-12-25",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-wa-pierce-marriage-selby-1986",
+      "kind": "vital-index",
+      "citation": "Washington State Digital Archives, Pierce County Auditor, Marriage Records, 1876-1947; 1984-2026. Two rows, images N/A: 1986 groom Selby, Michael Amos, bride Selby, Kitty Lou; 1987 groom Selby, Michael A, bride Selby, Kitty L. Both Pierce. Bride already surnamed Selby. Read 2026-12-25.",
+      "url": "https://digitalarchives.wa.gov/",
+      "accessed": "2026-12-25",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-wa-pierce-land-kitty-selby",
+      "kind": "other",
+      "citation": "Washington State Digital Archives, Pierce County Auditor land and plat index, searched as Kitty Selby, 2026-12-25. Selby, Kitty L: 1984 plat grantee, legal SE 05 19 04 SE; 1985 quit claim grantor, Palmer Lake Div 2 51 6; 1985 full reconveyance; 1992 title notification SP 8402010301; 1999 statutory warranty deed; 1999 excise tax affidavit 4162090130. Images N/A. Not a street address.",
+      "url": "https://digitalarchives.wa.gov/",
+      "accessed": "2026-12-25",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-newspapers-peggy-forslund-2001",
+      "kind": "compiled-research",
+      "citation": "Newspapers.com logged-out count, 2026-12-25. Exact phrase Peggy Forslund, 2000-2002: 0 matches. Exact phrase Laurence Forslund, 1974-1980: 5 matches (California 4, Massachusetts 1). Articles not read. The zero does not prove she did not die in 2001. The five do not name a bride.",
+      "url": "https://www.newspapers.com/results/?date-end=2002&date-start=2000&keyword=%22Peggy%20Forslund%22",
+      "accessed": "2026-12-25",
+      "reliability": "secondary-compiled"
+    },
+    {
+      "id": "src-newspapers-michael-day-1977",
+      "kind": "compiled-research",
+      "citation": "Newspapers.com logged-out count, 2026-12-25. Quoted Michael Day plus Bartlesville, date limited to 1977: 6 matches (Oklahoma 5, Kansas 1). Articles not read. Not treated as an obituary transcription. A Floral Haven plus Day count for 1977 (462) was too broad and was not used.",
+      "url": "https://www.newspapers.com/results/?date-end=1977&date-start=1977&keyword=%22Michael%20Day%22%20Bartlesville",
+      "accessed": "2026-12-25",
+      "reliability": "secondary-compiled"
+    },
+    {
+      "id": "src-hanford-trustees-1891",
+      "kind": "compiled-research",
+      "citation": "Eugene Menefee and Fred A. Dodge, History of Tulare and Kings Counties, California (1923), chapter 27, Genealogy Trails transcription. Elective officers of Hanford, 1891-1892: trustees E. Axtell, B. A. Fassett, James O. Hickman, James Manasse, and George Slight; president of the board B. A. Fassett. None added as Phyllis's great-grandfather. Wikipedia's unsourced first mayor Yamon LeBaron is not on this 1891-1913 roll.",
+      "url": "https://genealogytrails.com/cal/kings/books/chapt27.html",
+      "accessed": "2026-12-25",
+      "reliability": "secondary-compiled"
     }
   ]
 }

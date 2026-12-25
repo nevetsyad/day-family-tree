@@ -734,10 +734,12 @@
         "given": "Kitty",
         "middle": "Lou",
         "surname": "Day",
-        "display": "Kitty Lou Day (Marks? / Felton? → Selby)",
+        "display": "Kitty Lou Day (Marks → Felton → Selby)",
         "aliases": [
           "Mrs. Kitty Lou Day Marks (Leo Sr.'s 1950 obit)",
-          "Kitty L. Felton (WA marriage index, surname just before Selby)",
+          "Kitty L. Marks (1954 King Co. bride, PROBABLE)",
+          "Kitty L. Felton (1978 WA marriage index)",
+          "Kitty Lou Selby (1986 Pierce Co. index)",
           "Kitty Selby (Leo Edgar's 2004 obit; Puyallup WA)",
           "Kitty L. Selby (WA death index)"
         ]
@@ -751,12 +753,12 @@
         "confidence": "CONFIRMED"
       },
       "death": {
-        "date": "2012-03-15",
-        "precision": "day",
+        "date": "2012",
+        "precision": "year",
         "place": "Pierce Co., WA",
         "confidence": "CONFIRMED"
       },
-      "confidence": "CONFLICT",
+      "confidence": "CONFIRMED",
       "lifeSpan": "~1934-2012",
       "tags": [
         "line:paternal-day"
@@ -765,7 +767,10 @@
         "src-census-1940-napa",
         "src-obit-1950-leosr",
         "src-wa-death-index-kitty",
+        "src-wa-king-marriage-1954-felton",
         "src-wa-marriage-index-selby",
+        "src-wa-pierce-marriage-selby-1986",
+        "src-wa-pierce-land-kitty-selby",
         "src-obit-hickory-2004",
         "src-family-testimony-2026-12-25"
       ]
@@ -774,9 +779,12 @@
       "id": "michael-a-selby",
       "name": {
         "given": "Michael",
-        "middle": "A.",
+        "middle": "Amos",
         "surname": "Selby",
-        "display": "Michael A. Selby"
+        "display": "Michael Amos Selby",
+        "aliases": [
+          "Michael A. Selby"
+        ]
       },
       "sex": "M",
       "confidence": "CONFIRMED",
@@ -784,7 +792,28 @@
         "line:paternal-day"
       ],
       "sources": [
-        "src-wa-marriage-index-selby"
+        "src-wa-marriage-index-selby",
+        "src-wa-pierce-marriage-selby-1986"
+      ]
+    },
+    {
+      "id": "ernest-j-felton-jr",
+      "name": {
+        "given": "Ernest",
+        "middle": "J.",
+        "surname": "Felton",
+        "display": "Ernest J. Felton Jr. (PROBABLE — Kitty Lou's husband)",
+        "aliases": [
+          "Felton Jr, Ernest J (1954 King Co. index)"
+        ]
+      },
+      "sex": "M",
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-wa-king-marriage-1954-felton"
       ]
     },
     {
@@ -820,6 +849,7 @@
         "src-ca-birth-index-peggy",
         "src-census-1950-oregon",
         "src-ca-marriage-1974-forslund",
+        "src-newspapers-peggy-forslund-2001",
         "src-family-testimony-2026-12-25"
       ]
     },
@@ -883,6 +913,7 @@
         "src-census-1950-oregon",
         "src-nv-marriage-1969-cline",
         "src-obit-1950-leosr",
+        "src-newspapers-michael-day-1977",
         "src-family-testimony-2026-12-25"
       ]
     },
@@ -1750,7 +1781,8 @@
       ],
       "sources": [
         "src-phyllis-obit-2026",
-        "src-hanford-city-history-1891"
+        "src-hanford-city-history-1891",
+        "src-hanford-trustees-1891"
       ]
     },
     {
