@@ -566,6 +566,39 @@
     separateRow(households.filter((h) => h.kind === "chip" && h.anchorId && h.x != null));
   }
 
+  // A line's members are the people behind that chip, plus the anchor the chip
+  // hangs from (the anchor stays in the home household, so the bucket alone would
+  // omit them). The closed Wesley chip is the unproven stub (George Day unknown);
+  // it is this same line, not a second family. "home" is Steven's household.
+  function memberIdsFor(classes, index, familyId) {
+    if (familyId === "home") return new Set(classes.home);
+    const ids = new Set();
+    for (const id of classes.buckets[familyId] || []) if (index.ids.has(id)) ids.add(id);
+    const meta = BRANCH_META.find((m) => m.id === familyId);
+    if (meta && meta.anchor && index.ids.has(meta.anchor)) ids.add(meta.anchor);
+    return ids;
+  }
+
+  function describeFamilies(persons, relationships, showRuledOut) {
+    const index = buildIndexes(persons, relationships, !!showRuledOut);
+    const classes = classify(index, assignGenerations(index));
+    const lines = [{
+      id: "all",
+      label: "All family",
+      members: [...index.ids].sort(),
+    }, {
+      id: "home",
+      label: "Home household",
+      members: [...classes.home].sort(),
+    }];
+    for (const meta of BRANCH_META) {
+      const members = [...memberIdsFor(classes, index, meta.id)].sort();
+      if (!members.length) continue;
+      lines.push({ id: meta.id, label: meta.label, members });
+    }
+    return { lines, branchOf: Object.fromEntries(classes.branchOf) };
+  }
+
   function prepare(persons, relationships, options) {
     const opts = options || {};
     const open = Object.assign({
@@ -575,9 +608,15 @@
     const index = buildIndexes(persons, relationships, !!opts.showRuledOut);
     const generated = assignGenerations(index);
     const classes = classify(index, generated);
-    const visible = new Set(classes.home);
-    for (const meta of BRANCH_META) {
-      if (open[meta.id]) for (const id of classes.buckets[meta.id] || []) visible.add(id);
+    const family = opts.family && opts.family !== "all" ? opts.family : null;
+    const visible = new Set();
+    if (family) {
+      for (const id of memberIdsFor(classes, index, family)) visible.add(id);
+    } else {
+      for (const id of classes.home) visible.add(id);
+      for (const meta of BRANCH_META) {
+        if (open[meta.id]) for (const id of classes.buckets[meta.id] || []) visible.add(id);
+      }
     }
     const trunk = bloodline(index, "steven-patrick-day");
 
@@ -624,6 +663,8 @@
       const isOpen = !!open[meta.id];
       const entry = { id: meta.id, label: meta.label, count: people.length, open: isOpen, connected: meta.connected, anchor: meta.anchor };
       branches.push(entry);
+      // A chosen family is drawn as its people. Chips belong to All family.
+      if (family) continue;
       if (isOpen || !meta.connected) {
         if (!isOpen) {
           // Closed Wesley chip states the missing bridge. It is not a parent edge.
@@ -996,6 +1037,8 @@
       branchOf: Object.fromEntries(classes.branchOf),
       home: [...classes.home],
       open: Object.assign({}, open),
+      family: family || "all",
+      familyMembers: family ? [...visible].sort() : null,
       focusId: index.ids.has("steven-patrick-day") ? "steven-patrick-day" : (nodes.find((n) => n.kind === "person") || {}).id || null,
     };
   }
@@ -1091,6 +1134,7 @@
     audit,
     frameMetrics,
     measureLabel,
+    describeFamilies,
     HOME_ANCHORS,
     BRANCH_META,
     boxesOverlap,

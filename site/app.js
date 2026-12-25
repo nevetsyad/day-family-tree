@@ -198,14 +198,6 @@
     return [report.badge ? "⚑ " + name : name, years].filter(Boolean).join("\n");
   }
 
-  function branchOptions(persons) {
-    const tags = new Set();
-    for (const p of persons) {
-      for (const t of p.tags || []) if (t.startsWith("line:") || t === "unreconciled-root") tags.add(t);
-    }
-    return ["all", ...Array.from(tags).sort()];
-  }
-
   function timelineEntries(data, config) {
     const people = Object.fromEntries(data.persons.map((p) => [p.id, p]));
     const items = [];
@@ -292,6 +284,16 @@
     return items;
   }
 
+  function eventsForPeople(entries, ids) {
+    if (ids == null) return entries.slice();
+    const set = ids instanceof Set ? ids : new Set(ids);
+    return entries.filter((item) => (item.people || []).some((id) => set.has(id)));
+  }
+
+  function personOnTimeline(entries, personId) {
+    return (entries || []).some((item) => (item.people || []).includes(personId));
+  }
+
   function start() {
     const config = cfg();
     if (!config.relFilter) config.relFilter = { marriage: true, divorced: true, parent: true, sibling: true };
@@ -300,7 +302,7 @@
     const detail = document.getElementById("detail");
     const q = document.getElementById("q");
     const suggest = document.getElementById("suggest");
-    const branch = document.getElementById("branch");
+    const familySelect = document.getElementById("family");
     const ruled = document.getElementById("ruled");
     const privacy = document.getElementById("privacy");
     const timeline = document.getElementById("timeline");
@@ -319,6 +321,8 @@
     let lineageSet = null;
     let pendingFocus = null;
     let framing = false;
+    let familyFilter = "all";
+    let familyOptionKey = "";
     const openBranches = { larry: false, nancy: false, leonard: false, elizabeth: false, wesley: false, unlinked: false };
     const byId = () => Object.fromEntries(data.persons.map((p) => [p.id, p]));
 
@@ -336,8 +340,10 @@
         showError("Cytoscape did not load. Open this page from the repo root (site/index.html), not as a copied file.");
         return;
       }
+      refreshFamilyOptions();
       const plan = globalThis.TreeLayout.prepare(data.persons, data.relationships, {
         open: openBranches,
+        family: familyFilter,
         showRuledOut: !!config.showRuledOut,
         labelFor: (person) => graphLabel(person, data.relationships, config),
       });
@@ -420,7 +426,7 @@
           return;
         }
         if (kind === "junction") return;
-        focusPerson(evt.target.id(), false);
+        focusPerson(evt.target.id(), false, "graph");
       });
       cy.on("tap", "edge", (evt) => {
         const d = evt.target.data();
@@ -437,6 +443,7 @@
           selectedId = null;
           lineageSet = null;
           detail.innerHTML = '<p class="muted">Select a person.</p>';
+          setCrossNote("");
           applyFilter();
           renderTimeline();
         }
@@ -449,16 +456,23 @@
       const hidden = (plan.branches || []).filter((b) => !b.open).reduce((sum, b) => sum + b.count, 0);
       const openCount = (plan.branches || []).filter((b) => b.open).length;
       const mode = openCount === 0 ? "Home view. " : openCount === (plan.branches || []).length ? "Full tree. " : "Expanded. ";
-      status.textContent = mode + people.length + " people on screen" +
-        (hidden ? ", " + hidden + " more in the dashed blocks." : ".") +
-        (badges ? " " + badges + " with an open conflict." : "");
+      if (familyFilter !== "all") {
+        const chosen = familySelect && familySelect.selectedIndex >= 0 ? familySelect.options[familySelect.selectedIndex].textContent : familyFilter;
+        status.textContent = chosen + ". " + people.length + " people. Home or Full tree shows every family again." +
+          (badges ? " " + badges + " with an open conflict." : "");
+      } else {
+        status.textContent = mode + people.length + " people on screen" +
+          (hidden ? ", " + hidden + " more in the dashed blocks." : ".") +
+          (badges ? " " + badges + " with an open conflict." : "");
+      }
+      setCrossNote("");
       renderBranchBar(plan.branches || []);
       renderConflictList();
       renderTimeline();
       if (pendingFocus) {
         const next = pendingFocus;
         pendingFocus = null;
-        focusPerson(next.id, next.center);
+        focusPerson(next.id, next.center, next.source, next.tries || 0);
       }
       } catch (err) {
         showError("Could not draw the tree: " + err.message);
@@ -625,22 +639,86 @@
     function renderBranchBar(branches) {
       const bar = document.getElementById("branches");
       if (!bar) return;
-      bar.innerHTML = branches.map((b) =>
-        '<button type="button" data-branch="' + esc(b.id) + '" aria-pressed="' + (b.open ? "true" : "false") + '">' +
-        esc(b.label) + " (" + b.count + ")</button>"
-      ).join("");
-      const allOpen = branches.length > 0 && branches.every((b) => b.open);
-      const allClosed = branches.every((b) => !b.open);
+      const filtering = familyFilter !== "all";
+      if (filtering) {
+        bar.innerHTML = "";
+        bar.hidden = true;
+      } else {
+        bar.hidden = false;
+        bar.innerHTML = branches.map((b) =>
+          '<button type="button" data-branch="' + esc(b.id) + '" aria-pressed="' + (b.open ? "true" : "false") + '">' +
+          esc(b.label) + " (" + b.count + ")</button>"
+        ).join("");
+      }
+      const allOpen = !filtering && branches.length > 0 && branches.every((b) => b.open);
+      const allClosed = !filtering && branches.every((b) => !b.open);
       const homeBtn = document.getElementById("scope-home");
       const fullBtn = document.getElementById("scope-full");
       if (homeBtn) homeBtn.setAttribute("aria-pressed", allClosed ? "true" : "false");
       if (fullBtn) fullBtn.setAttribute("aria-pressed", allOpen ? "true" : "false");
     }
 
+    function refreshFamilyOptions() {
+      if (!familySelect || !globalThis.TreeLayout || !globalThis.TreeLayout.describeFamilies) return;
+      const key = config.showRuledOut ? "ruled" : "live";
+      if (familyOptionKey === key && familySelect.options.length) {
+        if (familySelect.value !== familyFilter) familySelect.value = familyFilter;
+        return;
+      }
+      familyOptionKey = key;
+      const described = globalThis.TreeLayout.describeFamilies(data.persons, data.relationships, !!config.showRuledOut);
+      familySelect.innerHTML = "";
+      for (const line of described.lines) {
+        const opt = document.createElement("option");
+        opt.value = line.id;
+        opt.textContent = line.label + " (" + line.members.length + ")";
+        familySelect.appendChild(opt);
+      }
+      const known = Array.from(familySelect.options).some((opt) => opt.value === familyFilter);
+      if (!known) familyFilter = "all";
+      familySelect.value = familyFilter;
+    }
+
+    function describedLines() {
+      return globalThis.TreeLayout.describeFamilies(data.persons, data.relationships, !!config.showRuledOut).lines;
+    }
+
+    function personInFamily(id, familyId) {
+      if (!familyId || familyId === "all") return true;
+      const line = describedLines().find((l) => l.id === familyId);
+      return !!(line && line.members.indexOf(id) !== -1);
+    }
+
+    function lineForPerson(id) {
+      const lines = describedLines();
+      const specific = lines.filter((l) => l.id !== "all" && l.id !== "home" && l.members.indexOf(id) !== -1);
+      if (specific.length) return specific[0].id;
+      const home = lines.find((l) => l.id === "home");
+      if (home && home.members.indexOf(id) !== -1) return "home";
+      return "all";
+    }
+
+    function setCrossNote(text) {
+      const note = document.getElementById("cross-note");
+      if (!note) return;
+      if (!text) {
+        note.hidden = true;
+        note.textContent = "";
+        return;
+      }
+      note.hidden = false;
+      note.textContent = text;
+    }
+
+    function currentView() {
+      if (document.body.classList.contains("view-timeline")) return "timeline";
+      if (document.body.classList.contains("view-both")) return "both";
+      return "graph";
+    }
+
     function applyFilter() {
       if (!cy) return;
       const query = q.value.trim().toLowerCase();
-      const want = branch.value;
       const lineageOn = !!(lineageSet && lineageSet.size);
       cy.nodes().forEach((node) => {
         const kind = node.data("kind");
@@ -659,8 +737,7 @@
           return;
         }
         const searchHit = !query || String(node.data("search") || "").includes(query);
-        const branchHit = want === "all" || String(node.data("branches") || "").split(" ").includes(want);
-        node.toggleClass("dim", !(searchHit && branchHit));
+        node.toggleClass("dim", !searchHit);
         const inLine = lineageOn && lineageSet.has(node.id());
         node.toggleClass("lineage", inLine);
         node.toggleClass("lineage-root", lineageOn && node.id() === selectedId);
@@ -698,30 +775,99 @@
         cy.resize();
         frameGraph();
       }
+      if (selectedId && data && mode !== "graph") {
+        renderTimeline();
+        markTimeline(selectedId);
+      }
     }
 
-    function focusPerson(id, center) {
-      const branchName = lastPlan && lastPlan.branchOf && lastPlan.branchOf[id];
-      if (branchName && branchName !== "home" && !openBranches[branchName]) {
-        openBranches[branchName] = true;
-        pendingFocus = { id, center };
-        render();
-        return;
+    function focusPerson(id, center, source, tries) {
+      source = source || "jump";
+      tries = tries || 0;
+      if (!personInFamily(id, familyFilter)) {
+        if (tries < 2) {
+          familyFilter = lineForPerson(id);
+          if (familySelect) familySelect.value = familyFilter;
+          if (familyFilter !== "all") {
+            const branchName = lineForPerson(id);
+            if (branchName && branchName !== "home" && branchName !== "all") openBranches[branchName] = true;
+          }
+          pendingFocus = { id, center, source, tries: tries + 1 };
+          render();
+          return;
+        }
+      } else if (familyFilter === "all") {
+        const branchName = lastPlan && lastPlan.branchOf && lastPlan.branchOf[id];
+        if (branchName && branchName !== "home" && !openBranches[branchName]) {
+          if (tries < 2) {
+            openBranches[branchName] = true;
+            pendingFocus = { id, center, source, tries: tries + 1 };
+            render();
+            return;
+          }
+        }
       }
       selectedId = id;
       lineageSet = lineageIds(id);
       showPerson(id);
+      const entries = timelineEntries(data, config);
+      const hasTl = personOnTimeline(entries, id);
+      const view = currentView();
+      let locate = center !== false;
+      const person = byId()[id];
+      const name = person ? displayName(person, config) : id;
+      if (source === "graph" && view === "graph") {
+        if (hasTl) {
+          setView("both");
+          locate = true;
+          setCrossNote("");
+        } else {
+          setCrossNote(name + " has no dated events on the timeline.");
+        }
+      } else if (view === "timeline" && source !== "graph") {
+        setView("both");
+        locate = true;
+        setCrossNote("");
+      } else if (hasTl) {
+        setCrossNote("");
+      } else {
+        setCrossNote(name + " has no dated events on the timeline.");
+      }
       renderTimeline();
+      markTimeline(id);
       if (!cy) return;
       applyFilter();
       const node = cy.getElementById(id);
-      if (!node || !node.length) return;
+      if (!node || !node.length) {
+        setCrossNote(name + " is not on the graph in this view.");
+        return;
+      }
       node.removeClass("dim");
       node.removeClass("lineage-dim");
-      if (center !== false) {
+      if (locate) {
         const zoom = Math.min(1.15, Math.max(cy.zoom(), 0.9));
         cy.animate({ center: { eles: node }, zoom }, { duration: 250 });
       }
+    }
+
+    function markTimeline(id) {
+      if (!timeline) return;
+      const hits = [];
+      timeline.querySelectorAll(".tl-item, .tl-name").forEach((el) => {
+        const ids = String(el.dataset.people || el.dataset.id || "").split(/\s+/).filter(Boolean);
+        const on = el.classList.contains("tl-name") ? el.dataset.id === id : ids.indexOf(id) !== -1;
+        el.classList.toggle("tl-hit", on);
+        if (on) hits.push(el);
+      });
+      if (!hits.length || timeline.hidden) return;
+      const row = hits[0].closest("li") || hits[0];
+      const apply = () => {
+        if (timeline.hidden) return;
+        const top = row.getBoundingClientRect().top - timeline.getBoundingClientRect().top + timeline.scrollTop;
+        timeline.scrollTop = Math.max(0, top - 28);
+      };
+      apply();
+      if (typeof requestAnimationFrame === "function") requestAnimationFrame(apply);
     }
 
     function showBundle(ids) {
@@ -781,14 +927,19 @@
     function renderTimeline() {
       const scopeOn = tlScope.checked && selectedId;
       let items = timelineEntries(data, config);
+      const members = familyFilter !== "all" && lastPlan && lastPlan.familyMembers ? lastPlan.familyMembers : null;
+      if (members) items = eventsForPeople(items, members);
       if (scopeOn) items = items.filter((item) => item.people.includes(selectedId));
+      const people = byId();
       if (!items.length) {
-        timeline.innerHTML = '<h2>Timeline</h2><p class="muted">No dated events for this view.</p>';
+        const who = scopeOn ? "this person" : (familyFilter !== "all" ? "this family" : "this view");
+        timeline.innerHTML = "<h2>Timeline</h2><p class=\"muted\">No dated events for " + who + ".</p>";
         return;
       }
       const bits = ["<h2>Timeline</h2>"];
-      if (scopeOn) bits.push('<p class="muted">Selected person. Uncheck to see the whole tree.</p>');
-      else bits.push('<p class="muted">Whole tree, oldest first. Births, deaths, marriages, and census events.</p>');
+      if (scopeOn) bits.push('<p class="muted">Selected person. Uncheck to see the rest of this view.</p>');
+      else if (familyFilter !== "all") bits.push('<p class="muted">This family only. Choose All family for everyone. Click a name to show that person on the graph.</p>');
+      else bits.push('<p class="muted">Whole tree, oldest first. Click a name to show that person on the graph.</p>');
       let year = "";
       let listOpen = false;
       for (const item of items) {
@@ -799,8 +950,14 @@
           listOpen = true;
         }
         const place = item.place ? " · " + item.place : "";
-        bits.push('<li><button type="button" class="tl-item" data-id="' + esc(item.focus) + '"><strong>' +
-          esc(item.dateLabel) + "</strong> · " + esc(item.kind) + place + "<small>" + esc(item.detail) + "</small></button></li>");
+        const ids = item.people || [];
+        const names = ids.map((pid) =>
+          '<button type="button" class="tl-name" data-id="' + esc(pid) + '">' +
+          esc(people[pid] ? displayName(people[pid], config) : pid) + "</button>"
+        ).join('<span class="muted"> · </span>');
+        bits.push('<li><button type="button" class="tl-item" data-id="' + esc(item.focus) + '" data-people="' +
+          esc(ids.join(" ")) + '"><strong>' + esc(item.dateLabel) + "</strong> · " + esc(item.kind) + place +
+          "</button><span class=\"tl-who\">" + names + "</span></li>");
       }
       if (listOpen) bits.push("</ul>");
       timeline.innerHTML = bits.join("");
@@ -859,6 +1016,9 @@
       const report = personConflicts(p, data.relationships);
       const bits = [];
       bits.push("<h2>" + esc(displayName(p, config)) + "</h2>");
+      if (!personOnTimeline(timelineEntries(data, config), id)) {
+        bits.push('<p class="muted">No dated events for this person on the timeline.</p>');
+      }
       bits.push('<p><span class="badge">' + esc(p.confidence || "UNKNOWN") + "</span>");
       if (report.badge) bits.push(' <span class="badge conflict">conflict</span>');
       if (p.status === "ruled-out") bits.push(' <span class="badge ruled">ruled out</span>');
@@ -939,26 +1099,31 @@
       if (evt.key === "Escape") { hideSuggest(); return; }
       if (evt.key !== "Enter") return;
       const first = suggest.querySelector("button");
-      if (first) { evt.preventDefault(); focusPerson(first.dataset.id, true); hideSuggest(); }
+      if (first) { evt.preventDefault(); focusPerson(first.dataset.id, true, "jump"); hideSuggest(); }
     });
     suggest.addEventListener("click", (evt) => {
       const btn = evt.target.closest("button");
       if (!btn) return;
-      focusPerson(btn.dataset.id, true);
+      focusPerson(btn.dataset.id, true, "jump");
       hideSuggest();
     });
     document.addEventListener("click", (evt) => {
       if (!evt.target.closest(".search-wrap")) hideSuggest();
     });
-    branch.addEventListener("change", () => {
-      if (branch.value !== "all" && Object.values(openBranches).some((open) => !open)) {
-        for (const key of Object.keys(openBranches)) openBranches[key] = true;
-        render();
-        return;
+    if (familySelect) familySelect.addEventListener("change", () => {
+      familyFilter = familySelect.value || "all";
+      if (selectedId && !personInFamily(selectedId, familyFilter)) {
+        selectedId = null;
+        lineageSet = null;
+        detail.innerHTML = '<p class="muted">Select a person.</p>';
       }
-      applyFilter();
+      render();
     });
-    ruled.addEventListener("change", () => { config.showRuledOut = ruled.checked; render(); });
+    ruled.addEventListener("change", () => {
+      config.showRuledOut = ruled.checked;
+      familyOptionKey = "";
+      render();
+    });
     privacy.addEventListener("change", () => {
       config.privacyMode = privacy.checked ? "public" : "private";
       render();
@@ -973,10 +1138,14 @@
     });
     tlScope.addEventListener("change", renderTimeline);
     document.getElementById("scope-home").addEventListener("click", () => {
+      familyFilter = "all";
+      if (familySelect) familySelect.value = "all";
       for (const key of Object.keys(openBranches)) openBranches[key] = false;
       render();
     });
     document.getElementById("scope-full").addEventListener("click", () => {
+      familyFilter = "all";
+      if (familySelect) familySelect.value = "all";
       for (const key of Object.keys(openBranches)) openBranches[key] = true;
       render();
     });
@@ -991,19 +1160,24 @@
     document.getElementById("view-both").addEventListener("click", () => setView("both"));
     document.getElementById("view-timeline").addEventListener("click", () => setView("timeline"));
     timeline.addEventListener("click", (evt) => {
+      const name = evt.target.closest(".tl-name");
+      if (name) {
+        focusPerson(name.dataset.id, true, "timeline");
+        return;
+      }
       const btn = evt.target.closest(".tl-item");
       if (!btn) return;
-      focusPerson(btn.dataset.id, true);
+      focusPerson(btn.dataset.id, true, "timeline");
     });
     conflictList.addEventListener("click", (evt) => {
       const btn = evt.target.closest(".conflict-jump");
       if (!btn) return;
-      focusPerson(btn.dataset.id, true);
+      focusPerson(btn.dataset.id, true, "jump");
     });
     detail.addEventListener("click", (evt) => {
       const btn = evt.target.closest(".jump");
       if (!btn) return;
-      focusPerson(btn.dataset.id, true);
+      focusPerson(btn.dataset.id, true, "jump");
     });
 
     Promise.all(["persons", "relationships", "events", "sources"].map((name) =>
@@ -1018,18 +1192,11 @@
         events: evtDoc.events || [],
         sources: srcDoc.sources || [],
       };
-      for (const tag of branchOptions(data.persons)) {
-        if (tag === "all") continue;
-        const opt = document.createElement("option");
-        opt.value = tag;
-        opt.textContent = tag.replace(/^line:/, "");
-        branch.appendChild(opt);
-      }
       render();
     }).catch((err) => {
       showError("Could not load data: " + err.message + ". Serve the repository root (python3 -m http.server) and open /site/.");
     });
   }
 
-  return { buildElements, displayName, graphLabel, timelineEntries, conflictReport, personConflicts, start };
+  return { buildElements, displayName, graphLabel, timelineEntries, eventsForPeople, personOnTimeline, conflictReport, personConflicts, start };
 });

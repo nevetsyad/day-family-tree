@@ -106,6 +106,29 @@ label.inline {
   color: var(--ink);
 }
 
+label.family-label {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+label.family-label select {
+  width: auto;
+  min-width: 12.5rem;
+  max-width: 20rem;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+#cross-note {
+  margin: 0;
+  flex: 1 1 100%;
+  font-size: 13px;
+}
+
 main#cy.booting { visibility: hidden; }
 
 .branches {
@@ -303,6 +326,26 @@ input[type="search"], select {
 }
 
 .tl-item small { display: block; color: var(--muted); }
+
+.tl-who { display: block; margin: 0 0 8px; }
+
+.tl-name {
+  font: inherit;
+  color: var(--accent);
+  background: transparent;
+  border: 0;
+  padding: 0 1px;
+  cursor: pointer;
+  text-decoration: underline;
+  min-height: 0;
+}
+
+.tl-item.tl-hit,
+.tl-name.tl-hit {
+  background: #fff4d6;
+  outline: 2px solid #8a5a00;
+  border-radius: 3px;
+}
 
 .year-label {
   position: sticky;
