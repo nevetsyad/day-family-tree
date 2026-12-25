@@ -604,6 +604,21 @@
       "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-California%2F43290879-California-046182%2F43290879-California-046182-0026.jpg/full/full/0/default.jpg",
       "accessed": "2026-12-25",
       "reliability": "primary-document"
+    },
+    {
+      "id": "src-family-testimony-2026-12-25",
+      "kind": "interview",
+      "citation": "Steven Patrick Day, 2026-12-25, about 12:45–12:48 EST. He relayed a chat with a relative (the relative is not named in the handoff) and added two statements of his own. Relative: George Scott adopted grandma and was G'ma Day's adopted father; Ma (Melly) Scott was a Wearne; Patrick Day was Leo's brother, and there were probably other siblings. Steven: Gary is Bel's grandpa's brother most likely; Mollie is her mom's sister. Family testimony, not a court or vital record.",
+      "accessed": "2026-12-25",
+      "reliability": "interview"
+    },
+    {
+      "id": "src-ggc-search-2026-12-25",
+      "kind": "compiled-research",
+      "citation": "Free-web pass 2026-12-25 for parents of Phyllis Martin's great-grandchildren Jonathan, Naomi, and Samuel. Phyllis's obituary was re-read on Phipps-Dale (given names only; no parents). Searches did not find a family notice that places the three with Christopher, Steven, Nathan, Justin, or Brandon. Other Christopher Day / Jonathan Day hits (Ohio, Massachusetts, Yucca Valley, a Hanford crime story, a Lemoore police obituary) are different people and were not used. No parent edge added.",
+      "url": "https://www.phippsdale.com/memorials/phyllis-martin/5700579/",
+      "accessed": "2026-12-25",
+      "reliability": "compiled-research"
     }
   ]
 }

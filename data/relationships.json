@@ -449,7 +449,8 @@
       "confidence": "CONFIRMED",
       "sources": [
         "src-census-1940-napa",
-        "src-obit-1950-leosr"
+        "src-obit-1950-leosr",
+        "src-family-testimony-2026-12-25"
       ],
       "conflict": null
     },
@@ -460,7 +461,8 @@
       "to": "peggy-lee-day",
       "confidence": "CONFIRMED",
       "sources": [
-        "src-obit-1950-leosr"
+        "src-obit-1950-leosr",
+        "src-family-testimony-2026-12-25"
       ],
       "conflict": null
     },
@@ -472,7 +474,8 @@
       "confidence": "CONFIRMED",
       "sources": [
         "src-census-1950-oregon",
-        "src-obit-1950-leosr"
+        "src-obit-1950-leosr",
+        "src-family-testimony-2026-12-25"
       ],
       "conflict": null
     },
@@ -639,21 +642,24 @@
       "type": "parent-child",
       "from": "george-f-scott",
       "to": "ellen-joyce-scott",
-      "role": "father",
-      "confidence": "CONFIRMED",
+      "role": "adoptive father",
+      "confidence": "PROBABLE",
       "sources": [
         "src-union-obit-joyce-2006",
         "src-ks-marriage-1952",
-        "src-census-1950-scott-household"
+        "src-census-1950-scott-household",
+        "src-family-testimony-2026-12-25"
       ],
       "conflict": {
-        "status": "resolved",
+        "status": "unresolved",
         "variants": [
-          "SUMMARY called George 'stepfather' (married Melly 1939, Joyce b. 1933)",
-          "Joyce's obit + 1952 license name George as her father"
+          "Adoptive father George F. Scott — family testimony 2026-12-25. No adoption decree. PROBABLE.",
+          "Records name him father (2006 obit, 1952 license, 1950 census). That naming is what an adoption would produce. It is not biological proof.",
+          "Biological father Garfield Hollow — CANDIDATE on the other parent edge. Mother's husband at the birth; birth surname Hollow. Testimony does not name him and does not remove him."
         ],
-        "resolution": "modeled per obit/license with stepfather-dynamic note (INVENTORY §C decision)"
-      }
+        "resolution": "Parent-child edge kept (not step). Role is adoptive father. Biological paternity is not claimed for George."
+      },
+      "strength": "strong"
     },
     {
       "id": "rel-melly-joyce-pc",
@@ -664,7 +670,8 @@
       "confidence": "CONFIRMED",
       "sources": [
         "src-fs-birth-index-joyce-hollow",
-        "src-union-obit-joyce-2006"
+        "src-union-obit-joyce-2006",
+        "src-family-testimony-2026-12-25"
       ],
       "conflict": null
     },
@@ -714,7 +721,8 @@
       "sources": [
         "src-fs-birth-index-joyce-hollow",
         "src-marriage-hollow-wearne-1932",
-        "src-union-obit-joyce-2006"
+        "src-union-obit-joyce-2006",
+        "src-family-testimony-2026-12-25"
       ],
       "conflict": {
         "status": "unresolved",
@@ -722,7 +730,7 @@
           "biological father = Garfield Hollow (mother married to Garfield at birth; birth surname Hollow)",
           "legal/social father = George F. Scott (obit + 1952 license + 1950 census)"
         ],
-        "resolution": "unresolved — no adoption/court record found"
+        "resolution": "Unresolved. George is the probable adoptive father (testimony). Garfield stays the biological candidate. No adoption decree and no paternity record."
       }
     },
     {
@@ -1495,9 +1503,11 @@
       "to": "gary-freebairn",
       "confidence": "PROBABLE",
       "sources": [
-        "src-valdosta-pelstring-2001-gary"
+        "src-valdosta-pelstring-2001-gary",
+        "src-family-testimony-2026-12-25"
       ],
-      "conflict": null
+      "conflict": null,
+      "strength": "strong"
     },
     {
       "id": "rel-joseph-davidf-pc",
@@ -1736,7 +1746,8 @@
       "sources": [
         "src-cabi-mollie-freebairn-1953",
         "src-slt-engagement-cain-1952",
-        "src-interview-steven-2026-12-25"
+        "src-interview-steven-2026-12-25",
+        "src-family-testimony-2026-12-25"
       ],
       "conflict": null
     },
@@ -1750,7 +1761,8 @@
       "strength": "weak",
       "sources": [
         "src-cabi-mollie-freebairn-1953",
-        "src-slt-engagement-cain-1952"
+        "src-slt-engagement-cain-1952",
+        "src-family-testimony-2026-12-25"
       ],
       "conflict": null
     },
@@ -2152,6 +2164,20 @@
       },
       "sources": [
         "src-census-1950-ed16-47-zink"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-elizabeth-mollie-sibling",
+      "type": "sibling",
+      "from": "elizabeth-freebairn",
+      "to": "mollie-kristen-freebairn",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-family-testimony-2026-12-25",
+        "src-cabi-mollie-freebairn-1953",
+        "src-cabi-elizabet-freebairn-1956"
       ],
       "conflict": null
     }
