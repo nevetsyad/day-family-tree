@@ -148,10 +148,8 @@
     const ids = new Set(persons.map((p) => p.id));
     const nodes = persons.map((p) => {
       const conf = p.confidence || "UNKNOWN";
-      const hidden = hidesLiving(p, config);
       const report = personConflicts(p, data.relationships);
-      const years = hidden ? (yearOf(p.birth && p.birth.date) || yearOf(p.birth && p.birth.range) || yearOf(p.lifeSpan)) : p.lifeSpan;
-      const label = [report.badge ? "⚑ " + displayName(p, config) : displayName(p, config), years].filter(Boolean).join("\n");
+      const label = graphLabel(p, data.relationships, config);
       const aliases = (p.name && p.name.aliases) || [];
       return {
         data: {
@@ -188,6 +186,16 @@
         };
       });
     return nodes.concat(edges);
+  }
+
+  function graphLabel(person, relationships, config) {
+    const hidden = hidesLiving(person, config);
+    const report = personConflicts(person, relationships);
+    const years = hidden
+      ? (yearOf(person.birth && person.birth.date) || yearOf(person.birth && person.birth.range) || yearOf(person.lifeSpan))
+      : person.lifeSpan;
+    const name = displayName(person, config);
+    return [report.badge ? "⚑ " + name : name, years].filter(Boolean).join("\n");
   }
 
   function branchOptions(persons) {
@@ -307,6 +315,11 @@
     let data = null;
     let cy = null;
     let selectedId = null;
+    let lastPlan = null;
+    let lineageSet = null;
+    let pendingFocus = null;
+    let framing = false;
+    const openBranches = { larry: false, nancy: false, leonard: false, elizabeth: false, wesley: false, unlinked: false };
     const byId = () => Object.fromEntries(data.persons.map((p) => [p.id, p]));
 
     function showError(msg) {
@@ -319,23 +332,36 @@
     }
 
     function render() {
-      if (typeof cytoscape !== "function") {
+      if (typeof cytoscape !== "function" || !globalThis.TreeLayout) {
         showError("Cytoscape did not load. Open this page from the repo root (site/index.html), not as a copied file.");
         return;
       }
-      const elements = buildElements(data, config);
+      const plan = globalThis.TreeLayout.prepare(data.persons, data.relationships, {
+        open: openBranches,
+        showRuledOut: !!config.showRuledOut,
+        labelFor: (person) => graphLabel(person, data.relationships, config),
+      });
+      lastPlan = plan;
+      const elements = graphElements(plan);
+      const pane = document.getElementById("cy");
+      pane.classList.add("booting");
       if (cy) cy.destroy();
+      cy = null;
+      try {
       cy = cytoscape({
-        container: document.getElementById("cy"),
+        container: pane,
         elements,
-        wheelSensitivity: 0.2,
+        wheelSensitivity: 0.22,
+        minZoom: 0.08,
+        maxZoom: 2.4,
+        boxSelectionEnabled: false,
         style: [
           {
             selector: "node",
             style: {
               label: "data(label)",
               "text-wrap": "wrap",
-              "text-max-width": 150,
+              "text-max-width": "data(textMax)",
               "font-size": 11,
               "font-family": "Palatino, serif",
               "text-valign": "center",
@@ -345,9 +371,9 @@
               "border-width": 2,
               "border-color": "#1f7a4d",
               shape: "round-rectangle",
-              width: "label",
-              height: "label",
-              padding: "10px",
+              width: "data(w)",
+              height: "data(h)",
+              padding: 0,
             },
           },
           { selector: 'node[conf = "CONFIRMED"]', style: { "border-color": CONF_COLOR.CONFIRMED } },
@@ -358,72 +384,297 @@
           { selector: 'node[conf = "UNKNOWN"], node[conf = "NOT-FOUND"]', style: { "border-color": CONF_COLOR.UNKNOWN, "background-color": "#f6f4ef" } },
           { selector: 'node[conf = "RULED-OUT"], node[ruled = "yes"]', style: { "border-color": "#9a948a", "background-color": "#eceae4", color: "#666", "text-decoration": "line-through" } },
           { selector: "node.selected", style: { "border-width": 4, "background-color": "#fff4d6" } },
+          { selector: 'node[kind = "branch"]', style: { "background-color": "#e7f0ea", "border-color": "#1f4d3a", "border-style": "dashed", "font-size": 12, color: "#1f4d3a", "text-max-width": "data(textMax)" } },
+          { selector: 'node[kind = "junction"]', style: { label: "", "background-color": "#6e675c", "border-width": 0, width: 8, height: 8, padding: 0, "z-index": 0 } },
+          { selector: "node.lineage", style: { "border-width": 4, "background-color": "#fff4d6" } },
+          { selector: "node.lineage-root", style: { "border-width": 5, "background-color": "#ffe7a3", "border-color": "#8a5a00" } },
           {
             selector: "edge",
             style: {
-              width: 1.5,
+              width: 1.6,
               "line-color": "data(color)",
               "line-style": "data(line)",
               "target-arrow-shape": "none",
-              "curve-style": "bezier",
-              label: "data(label)",
+              "curve-style": "straight",
+              label: "",
               "font-size": 9,
               color: "#6e675c",
-              "text-background-color": "#f7f4ee",
-              "text-background-opacity": 0.85,
-              "text-background-padding": 2,
             },
           },
-          { selector: 'edge[relKind = "marriage"], edge[relKind = "divorced"]', style: { width: 2.5 } },
+          { selector: 'edge[role = "parent"], edge[role = "junction-up"], edge[role = "junction-down"], edge[role = "branch"]', style: { "curve-style": "taxi", "taxi-direction": "downward", "taxi-turn": "50%", "taxi-turn-min-distance": 8 } },
+          { selector: 'edge[relKind = "marriage"], edge[relKind = "divorced"]', style: { width: 2.6 } },
+          { selector: 'edge[role = "branch"]', style: { "line-style": "dashed", width: 1.4, "line-color": "#1f4d3a" } },
           { selector: 'edge[relType = "step-parent-child"]', style: { "line-style": "dashed" } },
           { selector: 'edge[conflict = "yes"]', style: { width: 3, "line-color": CONF_COLOR.CONFLICT } },
+          { selector: "edge.lineage", style: { width: 2.8, opacity: 1 } },
           { selector: ".dim", style: { opacity: 0.12 } },
+          { selector: ".lineage-dim", style: { opacity: 0.1 } },
         ],
-        layout: null,
+        layout: { name: "preset", fit: false },
       });
-      // Rank only on generational edges (parent-child / other). Spouse and
-      // sibling edges would otherwise act as rank constraints and stack
-      // spouses on different generations, forcing parent edges to span ranks
-      // where they get hidden behind nodes — kids then appear to have only
-      // one parent. Non-generational edges still render between placed nodes.
-      const rankEles = cy.elements().filter((ele) =>
-        ele.isNode() || ele.data("relKind") === "parent" || ele.data("relKind") === "other"
-      );
-      cy.layout({ name: "dagre", rankDir: "TB", nodeSep: 24, rankSep: 70, edgeSep: 8, padding: 24, eles: rankEles }).run();
-      cy.on("tap", "node", (evt) => focusPerson(evt.target.id(), false));
-      cy.on("tap", "edge", (evt) => showEdge(evt.target.id()));
+      cy.on("tap", "node", (evt) => {
+        const kind = evt.target.data("kind");
+        if (kind === "branch") {
+          openBranches[evt.target.data("branch")] = true;
+          render();
+          return;
+        }
+        if (kind === "junction") return;
+        focusPerson(evt.target.id(), false);
+      });
+      cy.on("tap", "edge", (evt) => {
+        const d = evt.target.data();
+        if (d.role === "branch" && d.branch) {
+          openBranches[d.branch] = true;
+          render();
+          return;
+        }
+        if (d.relIds && d.relIds.length) showBundle(d.relIds);
+        else if (d.relId) showEdge(d.relId);
+      });
       cy.on("tap", (evt) => {
         if (evt.target === cy) {
           selectedId = null;
+          lineageSet = null;
           detail.innerHTML = '<p class="muted">Select a person.</p>';
+          applyFilter();
           renderTimeline();
         }
       });
+      cy.on("viewport", () => { if (!framing) cy.scratch("userMoved", true); });
       applyFilter();
-      if (selectedId && cy.getElementById(selectedId).length) {
-        cy.getElementById(selectedId).addClass("selected");
-      }
-      const n = elements.filter((e) => !e.data.source).length;
-      const e = elements.length - n;
-      const badges = elements.filter((el) => el.data.conflict === "yes" && !el.data.source).length;
-      status.textContent = n + " people, " + e + " relationships. " + badges + " people flagged with an open conflict.";
+      frameGraph();
+      const people = elements.filter((el) => el.data.kind === "person");
+      const badges = people.filter((el) => el.data.conflict === "yes").length;
+      const hidden = (plan.branches || []).filter((b) => !b.open).reduce((sum, b) => sum + b.count, 0);
+      const openCount = (plan.branches || []).filter((b) => b.open).length;
+      const mode = openCount === 0 ? "Home view. " : openCount === (plan.branches || []).length ? "Full tree. " : "Expanded. ";
+      status.textContent = mode + people.length + " people on screen" +
+        (hidden ? ", " + hidden + " more in the dashed blocks." : ".") +
+        (badges ? " " + badges + " with an open conflict." : "");
+      renderBranchBar(plan.branches || []);
       renderConflictList();
       renderTimeline();
+      if (pendingFocus) {
+        const next = pendingFocus;
+        pendingFocus = null;
+        focusPerson(next.id, next.center);
+      }
+      } catch (err) {
+        showError("Could not draw the tree: " + err.message);
+      } finally {
+        pane.classList.remove("booting");
+      }
+    }
+
+    function graphElements(plan) {
+      const built = buildElements(data, config);
+      const builtNodes = new Map(built.filter((el) => !el.data.source).map((el) => [el.data.id, el]));
+      const relById = new Map(data.relationships.map((rel) => [rel.id, rel]));
+      const elements = [];
+      for (const n of plan.nodes) {
+        if (n.kind === "person") {
+          const el = builtNodes.get(n.id);
+          if (!el) continue;
+          el.data.w = n.w;
+          el.data.h = n.h;
+          el.data.textMax = n.textMax;
+          el.data.kind = "person";
+          el.data.rank = n.rank;
+          el.position = { x: n.x, y: n.y };
+          elements.push(el);
+        } else if (n.kind === "branch") {
+          const meta = (plan.branches || []).find((b) => b.id === n.branch);
+          elements.push({
+            data: {
+              id: n.id,
+              kind: "branch",
+              branch: n.branch,
+              label: (meta ? meta.label : n.branch) + "\n" + (meta ? meta.count : "") + " people \u00b7 click",
+              w: n.w,
+              h: n.h,
+              textMax: n.textMax,
+              rank: n.rank,
+            },
+            position: { x: n.x, y: n.y },
+          });
+        } else {
+          elements.push({
+            data: { id: n.id, kind: "junction", label: "", w: 8, h: 8, textMax: 8, rank: n.rank },
+            position: { x: n.x, y: n.y },
+          });
+        }
+      }
+      for (const edge of plan.edges) {
+        if (edge.role === "spouse" || edge.role === "parent") {
+          const rel = relById.get(edge.relId);
+          if (!rel || !edgeAllowed(rel, config)) continue;
+          elements.push(styledEdge(edge, rel));
+        } else if (edge.role === "junction-up" || edge.role === "junction-down") {
+          if (config.relFilter && config.relFilter.parent === false) continue;
+          const rels = (edge.relIds || []).map((id) => relById.get(id)).filter(Boolean);
+          const rel = rels[0] || null;
+          const conflict = rels.some((r) => r.conflict && r.conflict.status !== "resolved" || r.confidence === "CONFLICT");
+          const step = rels.some((r) => r.type === "step-parent-child");
+          const vis = rel ? edgeVisual(rel) : { line: "solid", color: "#6e675c" };
+          elements.push({
+            data: {
+              id: edge.id,
+              source: edge.source,
+              target: edge.target,
+              label: "",
+              line: step ? "dashed" : (conflict ? "solid" : vis.line),
+              color: conflict ? CONF_COLOR.CONFLICT : (edge.role === "junction-up" ? "#6e675c" : vis.color),
+              relType: step ? "step-parent-child" : "parent-child",
+              relKind: "parent",
+              conflict: conflict ? "yes" : "no",
+              role: edge.role,
+              relId: edge.relId || (rels[0] && rels[0].id) || "",
+              relIds: rels.map((r) => r.id),
+            },
+          });
+        } else if (edge.role === "branch") {
+          elements.push({
+            data: {
+              id: edge.id,
+              source: edge.source,
+              target: edge.target,
+              label: "",
+              line: "dashed",
+              color: "#1f4d3a",
+              relKind: "other",
+              role: "branch",
+              branch: edge.branch,
+            },
+          });
+        }
+      }
+      return elements;
+    }
+
+    function styledEdge(edge, rel) {
+      const vis = edgeVisual(rel);
+      const kind = edgeKind(rel);
+      const unresolved = rel.conflict && rel.conflict.status !== "resolved";
+      return {
+        data: {
+          id: edge.id,
+          source: edge.source,
+          target: edge.target,
+          label: "",
+          line: vis.line,
+          color: vis.color,
+          relType: rel.type,
+          relKind: kind,
+          conflict: unresolved ? "yes" : "no",
+          role: edge.role,
+          relId: rel.id,
+        },
+      };
+    }
+
+    function frameGraph() {
+      if (!cy) return;
+      framing = true;
+      const eles = cy.nodes().filter((n) => n.data("kind") !== "junction");
+      cy.resize();
+      cy.fit(eles.length ? eles : cy.elements(), 32);
+      if (cy.zoom() > 1.15) {
+        cy.zoom(1.15);
+        cy.center(eles.length ? eles : undefined);
+      }
+      framing = false;
+      cy.scratch("userMoved", false);
+    }
+
+    function lineageIds(id) {
+      const set = new Set([id]);
+      const up = [id];
+      while (up.length) {
+        const cur = up.pop();
+        for (const rel of data.relationships) {
+          if ((rel.type === "parent-child" || rel.type === "step-parent-child") && rel.to === cur && !set.has(rel.from)) {
+            set.add(rel.from);
+            up.push(rel.from);
+          }
+        }
+      }
+      const down = [id];
+      const seen = new Set();
+      while (down.length) {
+        const cur = down.pop();
+        if (seen.has(cur)) continue;
+        seen.add(cur);
+        for (const rel of data.relationships) {
+          if ((rel.type === "parent-child" || rel.type === "step-parent-child") && rel.from === cur && !set.has(rel.to)) {
+            set.add(rel.to);
+            down.push(rel.to);
+          }
+        }
+      }
+      const extras = [];
+      for (const rel of data.relationships) {
+        if (rel.type !== "spouse") continue;
+        if (set.has(rel.from) && !set.has(rel.to)) extras.push(rel.to);
+        if (set.has(rel.to) && !set.has(rel.from)) extras.push(rel.from);
+      }
+      for (const extra of extras) set.add(extra);
+      return set;
+    }
+
+    function renderBranchBar(branches) {
+      const bar = document.getElementById("branches");
+      if (!bar) return;
+      bar.innerHTML = branches.map((b) =>
+        '<button type="button" data-branch="' + esc(b.id) + '" aria-pressed="' + (b.open ? "true" : "false") + '">' +
+        esc(b.label) + " (" + b.count + ")</button>"
+      ).join("");
+      const allOpen = branches.length > 0 && branches.every((b) => b.open);
+      const allClosed = branches.every((b) => !b.open);
+      const homeBtn = document.getElementById("scope-home");
+      const fullBtn = document.getElementById("scope-full");
+      if (homeBtn) homeBtn.setAttribute("aria-pressed", allClosed ? "true" : "false");
+      if (fullBtn) fullBtn.setAttribute("aria-pressed", allOpen ? "true" : "false");
     }
 
     function applyFilter() {
       if (!cy) return;
       const query = q.value.trim().toLowerCase();
       const want = branch.value;
+      const lineageOn = !!(lineageSet && lineageSet.size);
       cy.nodes().forEach((node) => {
+        const kind = node.data("kind");
+        if (kind === "junction") {
+          const linked = node.connectedEdges().some((edge) => {
+            const other = edge.source().id() === node.id() ? edge.target() : edge.source();
+            return other.data("kind") === "person" && (!lineageOn || lineageSet.has(other.id()));
+          });
+          node.toggleClass("lineage-dim", lineageOn && !linked);
+          node.toggleClass("lineage", lineageOn && linked);
+          return;
+        }
+        if (kind === "branch") {
+          node.toggleClass("lineage-dim", lineageOn);
+          node.toggleClass("dim", false);
+          return;
+        }
         const searchHit = !query || String(node.data("search") || "").includes(query);
         const branchHit = want === "all" || String(node.data("branches") || "").split(" ").includes(want);
-        const dim = !(searchHit && branchHit) && node.id() !== selectedId;
-        node.toggleClass("dim", dim);
+        node.toggleClass("dim", !(searchHit && branchHit));
+        const inLine = lineageOn && lineageSet.has(node.id());
+        node.toggleClass("lineage", inLine);
+        node.toggleClass("lineage-root", lineageOn && node.id() === selectedId);
+        node.toggleClass("lineage-dim", lineageOn && !inLine);
+        if (node.id() === selectedId) node.addClass("selected");
+        else node.removeClass("selected");
       });
       cy.edges().forEach((edge) => {
-        const dim = edge.source().hasClass("dim") || edge.target().hasClass("dim");
-        edge.toggleClass("dim", dim);
+        const searchDim = edge.source().hasClass("dim") || edge.target().hasClass("dim");
+        edge.toggleClass("dim", searchDim);
+        const lin = lineageOn && !edge.source().hasClass("lineage-dim") && !edge.target().hasClass("lineage-dim") &&
+          edge.source().data("kind") !== "branch" && edge.target().data("kind") !== "branch";
+        edge.toggleClass("lineage", lin);
+        edge.toggleClass("lineage-dim", lineageOn && !lin);
       });
     }
 
@@ -443,22 +694,49 @@
         const btn = document.getElementById("view-" + id);
         if (btn) btn.setAttribute("aria-pressed", id === mode ? "true" : "false");
       }
-      if (cy) cy.resize();
+      if (cy) {
+        cy.resize();
+        frameGraph();
+      }
     }
 
     function focusPerson(id, center) {
+      const branchName = lastPlan && lastPlan.branchOf && lastPlan.branchOf[id];
+      if (branchName && branchName !== "home" && !openBranches[branchName]) {
+        openBranches[branchName] = true;
+        pendingFocus = { id, center };
+        render();
+        return;
+      }
       selectedId = id;
+      lineageSet = lineageIds(id);
       showPerson(id);
       renderTimeline();
       if (!cy) return;
-      cy.nodes().removeClass("selected");
+      applyFilter();
       const node = cy.getElementById(id);
       if (!node || !node.length) return;
-      node.addClass("selected");
       node.removeClass("dim");
+      node.removeClass("lineage-dim");
       if (center !== false) {
-        cy.animate({ center: { eles: node }, zoom: Math.max(cy.zoom(), 1) }, { duration: 250 });
+        const zoom = Math.min(1.15, Math.max(cy.zoom(), 0.9));
+        cy.animate({ center: { eles: node }, zoom }, { duration: 250 });
       }
+    }
+
+    function showBundle(ids) {
+      const rels = ids.map((id) => data.relationships.find((rel) => rel.id === id)).filter(Boolean);
+      if (!rels.length) return;
+      const people = byId();
+      const bits = ["<h2>Parent link</h2>"];
+      for (const rel of rels) {
+        const a = people[rel.from];
+        const b = people[rel.to];
+        bits.push("<p>" + esc(a ? displayName(a, config) : rel.from) + " \u2192 " + esc(b ? displayName(b, config) : rel.to) +
+          " <span class=\"muted\">" + esc(rel.type) + "</span></p>");
+        bits.push(conflictHtml({ structured: recordConflicts(rel), noted: [], badge: false }));
+      }
+      detail.innerHTML = bits.join("");
     }
 
     function suggestions(query) {
@@ -672,7 +950,14 @@
     document.addEventListener("click", (evt) => {
       if (!evt.target.closest(".search-wrap")) hideSuggest();
     });
-    branch.addEventListener("change", applyFilter);
+    branch.addEventListener("change", () => {
+      if (branch.value !== "all" && Object.values(openBranches).some((open) => !open)) {
+        for (const key of Object.keys(openBranches)) openBranches[key] = true;
+        render();
+        return;
+      }
+      applyFilter();
+    });
     ruled.addEventListener("change", () => { config.showRuledOut = ruled.checked; render(); });
     privacy.addEventListener("change", () => {
       config.privacyMode = privacy.checked ? "public" : "private";
@@ -687,6 +972,21 @@
       });
     });
     tlScope.addEventListener("change", renderTimeline);
+    document.getElementById("scope-home").addEventListener("click", () => {
+      for (const key of Object.keys(openBranches)) openBranches[key] = false;
+      render();
+    });
+    document.getElementById("scope-full").addEventListener("click", () => {
+      for (const key of Object.keys(openBranches)) openBranches[key] = true;
+      render();
+    });
+    document.getElementById("fit").addEventListener("click", () => frameGraph());
+    document.getElementById("branches").addEventListener("click", (evt) => {
+      const btn = evt.target.closest("button");
+      if (!btn || !btn.dataset.branch) return;
+      openBranches[btn.dataset.branch] = !openBranches[btn.dataset.branch];
+      render();
+    });
     document.getElementById("view-graph").addEventListener("click", () => setView("graph"));
     document.getElementById("view-both").addEventListener("click", () => setView("both"));
     document.getElementById("view-timeline").addEventListener("click", () => setView("timeline"));
@@ -731,5 +1031,5 @@
     });
   }
 
-  return { buildElements, displayName, timelineEntries, conflictReport, personConflicts, start };
+  return { buildElements, displayName, graphLabel, timelineEntries, conflictReport, personConflicts, start };
 });
