@@ -2034,7 +2034,7 @@
         "confidence": "CONFIRMED",
         "disposition": "Holy Sepulcher Cemetery, Orange, California, is named on the obituary header as the funeral provider. Whether he is interred there is not confirmed; the obituary body is walled."
       },
-      "confidence": "PROBABLE",
+      "confidence": "CONFIRMED",
       "lifeSpan": "1926-2013",
       "occupation": "Physician, M.D., Orange County, California (sister's 2001 obituary). OBGYN specialty is Steven's identification plus a Healthgrades listing that is no longer online. No Missouri practice found.",
       "tags": [
@@ -2046,6 +2046,24 @@
         "src-valdosta-pelstring-2001",
         "src-findagrave-penne-conrad",
         "src-healthgrades-darwin-freebairn"
+      ]
+    },
+    {
+      "id": "leslie-freebairn",
+      "name": {
+        "given": "Leslie",
+        "surname": "Freebairn",
+        "display": "Leslie Freebairn",
+        "aliases": []
+      },
+      "sex": "F",
+      "living": true,
+      "birth": {
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:stjohn"
       ]
     }
   ]

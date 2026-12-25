@@ -1401,12 +1401,23 @@
       "from": "darwin-freebairn",
       "to": "elizabeth-freebairn",
       "role": "father",
-      "confidence": "PROBABLE",
+      "confidence": "CONFIRMED",
       "strength": "strong",
       "sources": [
         "src-interview-steven-2026-12-25",
         "src-tributes-darwin-freebairn-2013",
         "src-valdosta-pelstring-2001"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-darwin-leslie-spouse",
+      "type": "spouse",
+      "from": "darwin-freebairn",
+      "to": "leslie-freebairn",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-interview-steven-2026-12-25"
       ],
       "conflict": null
     }
