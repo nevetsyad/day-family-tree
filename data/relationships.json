@@ -1321,12 +1321,13 @@
         "confidence": "PROBABLE"
       },
       "sources": [
-        "src-mcmikle-obit-sandy-2026"
+        "src-mcmikle-obit-sandy-2026",
+        "src-interview-steven-2026-12-22"
       ],
       "conflict": {
         "variants": [
           "Obit math (naive): 'wife of 38 years' in Feb 2026 read as marriage start ~1987-88.",
-          "RESOLVED (Steven, 2026-12-24): 38 years = marriage LENGTH ending at the divorce; divorce came a few years before the Feb 2026 death, so the marriage started ~1982-85. No conflict with Bel (married 2014)."
+          "RESOLVED (Steven, 2026-12-24): 38 years = marriage LENGTH ending at the divorce; divorce was a few years before Feb 2026, so the marriage started ~1982-85. That window covers Bel's estimated 1984 birth. Bel's 2014-04-04 marriage to Steven is a different event."
         ],
         "status": "resolved"
       }
@@ -1367,6 +1368,30 @@
         "src-interview-steven-2026-12-22",
         "src-mcmikle-obit-sandy-2026",
         "src-phyllis-obit-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leosr-leoedgar-pc",
+      "type": "parent-child",
+      "from": "leo-day-sr",
+      "to": "leo-edgar-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1940-napa"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-thelma-leoedgar-pc",
+      "type": "parent-child",
+      "from": "thelma-myra-thompson",
+      "to": "leo-edgar-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1940-napa"
       ],
       "conflict": null
     }

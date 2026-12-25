@@ -426,7 +426,7 @@
     {
       "id": "src-interview-steven-2026-12-22",
       "kind": "interview",
-      "citation": "Steven Patrick Day, oral, 2026-12-22: Bel born StJohn; marriage 4 Apr 2014; Emmaline Grace Day b. 2015; Elizabeth Freebairn is a DVM not an MD; Sikeston MO hometown (uncertain).",
+      "citation": "Steven Patrick Day, oral. 2026-12-22: Bel born StJohn; marriage 4 Apr 2014; Emmaline Grace Day b. 2015; Elizabeth Freebairn is a DVM not an MD; Sikeston MO hometown (uncertain). 2026-12-24: Sandy and Elizabeth were married ~1982-85 for 38 years and divorced a few years before Feb 2026.",
       "reliability": "interview"
     },
     {
@@ -439,6 +439,14 @@
       "id": "src-petmedicus-elizabeth",
       "kind": "other",
       "citation": "PetMedicus Sikeston MO vet directory lists Elizabeth St John / Elizbeth St. John. Not an obituary and not a license lookup.",
+      "reliability": "directory"
+    },
+    {
+      "id": "src-elocallink-tricounty-vet",
+      "kind": "other",
+      "citation": "eLocalLink, 'Tri County Vet Clinic', Sikeston MO profile: 'Dr. Elizabeth St. John is a 1980 graduate of the University of Missouri Veterinary College.' URL http://www.elocallink.tv/profiles/mo/sikeston/19/ returned 404 on 2026-12-25; the sentence is a search-snippet only. Address cluster: St John Elizabeth DVM, 1621 E Malone Ave, Sikeston MO 63801 (Yelp, updated July 2026; MapQuest), same street address as Tri-County Veterinary Hospital.",
+      "url": "http://www.elocallink.tv/profiles/mo/sikeston/19/",
+      "accessed": "2026-12-25",
       "reliability": "directory"
     }
   ]

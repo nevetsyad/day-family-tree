@@ -671,7 +671,7 @@
         "given": "Kitty",
         "middle": "Lou",
         "surname": "Day",
-        "display": "Kitty Lou Day ( Marks? / Felton? → Selby)",
+        "display": "Kitty Lou Day (Marks? / Felton? → Selby)",
         "aliases": [
           "Mrs. Kitty Lou Day Marks (Leo Sr.'s 1950 obit)",
           "Kitty L. Felton (WA marriage index, surname just before Selby)",
@@ -1824,15 +1824,16 @@
         "precision": "unknown",
         "confidence": "UNKNOWN"
       },
-      "confidence": "PROBABLE",
+      "confidence": "CONFIRMED",
       "tags": [
         "line:stjohn"
       ],
-      "occupation": "DVM (veterinarian, not an MD — Steven correction). PetMedicus lists an Elizabeth St John among Sikeston, MO vets.",
+      "occupation": "DVM (veterinarian, not an MD — Steven correction). 1980 graduate of the University of Missouri Veterinary College (eLocalLink Tri-County Vet Clinic profile; page now 404, snippet only). Directory practice: St John Elizabeth DVM, 1621 E Malone Ave, Sikeston, MO 63801, the same address as Tri-County Veterinary Hospital. PetMedicus also lists an Elizabeth St John among Sikeston vets.",
       "sources": [
         "src-mcmikle-obit-sandy-2026",
         "src-interview-steven-2026-12-22",
-        "src-petmedicus-elizabeth"
+        "src-petmedicus-elizabeth",
+        "src-elocallink-tricounty-vet"
       ]
     },
     {
