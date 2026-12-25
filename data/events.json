@@ -126,10 +126,10 @@
         },
         {
           "person": "raymond-thompson",
-          "role": "son, 3"
+          "role": "son, 3 (born 14 Apr 1916, so age 3 before that birthday)"
         }
       ],
-      "confidence": "CONFIRMED",
+      "confidence": "PROBABLE",
       "sources": [
         "src-census-1920-ukiah"
       ]

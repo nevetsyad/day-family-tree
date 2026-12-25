@@ -428,7 +428,8 @@
         "src-wikitree-thompson-80923",
         "src-ssa-app-thelma",
         "src-census-1920-ukiah",
-        "src-census-1950-oregon"
+        "src-census-1950-oregon",
+        "src-obit-raymond-thompson-2004"
       ]
     },
     {
@@ -518,12 +519,12 @@
       "id": "edgar-tate-thompson",
       "name": {
         "given": "Edgar",
-        "middle": "Tate",
+        "middle": "Tate (tree-only; SSA gives only the initial T)",
         "surname": "Thompson",
         "display": "Edgar Tate Thompson",
         "aliases": [
           "Edgar T Thompson (SSA app)",
-          "Edgar Thompson (1920 census)"
+          "Edgar Thompson (1920 census transcription; son's 2004 obituary)"
         ]
       },
       "sex": "M",
@@ -538,7 +539,7 @@
         "precision": "day",
         "confidence": "TREE-ONLY"
       },
-      "confidence": "TREE-ONLY",
+      "confidence": "PROBABLE",
       "lifeSpan": "1892-1986",
       "tags": [
         "line:paternal-day"
@@ -546,7 +547,8 @@
       "sources": [
         "src-wikitree-thompson-80913",
         "src-census-1920-ukiah",
-        "src-ssa-app-thelma"
+        "src-ssa-app-thelma",
+        "src-obit-raymond-thompson-2004"
       ]
     },
     {
@@ -554,12 +556,12 @@
       "name": {
         "given": "Louella",
         "middle": "Dennie",
-        "surname": "Wilson",
-        "display": "Louella Dennie Wilson (Ennis?)",
+        "surname": "Ennis",
+        "display": "Louella Dennie Ennis",
         "aliases": [
-          "Dennie Thompson (1920 census)",
-          "Luella D Ennis (SSA app — 'Ennis' may be maiden name or another marriage, unverified)",
-          "Louella Denna Wilson Ennis (our tree)"
+          "Dennie Thompson (1920 census transcription; son's 2004 obituary)",
+          "Luella D Ennis (SSA application spelling)",
+          "Louella Dennie Wilson (WikiTree Wilson-102088, tree-only; not adopted)"
         ]
       },
       "sex": "F",
@@ -575,7 +577,7 @@
         "place": "Yellville, Marion Co., AR (tree)",
         "confidence": "TREE-ONLY"
       },
-      "confidence": "TREE-ONLY",
+      "confidence": "PROBABLE",
       "lifeSpan": "1895-1982",
       "tags": [
         "line:paternal-day"
@@ -583,30 +585,71 @@
       "sources": [
         "src-wikitree-wilson-102088",
         "src-census-1920-ukiah",
-        "src-ssa-app-thelma"
+        "src-ssa-app-thelma",
+        "src-obit-raymond-thompson-2004"
       ]
     },
     {
       "id": "raymond-thompson",
       "name": {
         "given": "Raymond",
+        "middle": "T",
         "surname": "Thompson",
-        "display": "Raymond Thompson"
+        "display": "Raymond T. Thompson"
       },
       "sex": "M",
       "birth": {
-        "date": null,
-        "precision": "circa",
-        "range": "~1917 (1920 census age 3)",
-        "place": "California (1920 census, Ukiah)",
+        "date": "1916-04-14",
+        "precision": "day",
+        "place": "Cucamonga, San Bernardino Co., CA",
         "confidence": "CONFIRMED"
       },
-      "confidence": "CANDIDATE",
+      "confidence": "CONFIRMED",
       "tags": [
         "line:paternal-day"
       ],
       "sources": [
+        "src-obit-raymond-thompson-2004",
         "src-census-1920-ukiah"
+      ],
+      "death": {
+        "date": "2004-12-12",
+        "precision": "day",
+        "place": "Ukiah Valley Medical Center, Ukiah, Mendocino Co., CA",
+        "confidence": "CONFIRMED",
+        "disposition": "service at Eversole Mortuary, Ukiah, 20 Dec 2004, 11:00 AM (burial place not stated)"
+      },
+      "lifeSpan": "1916-2004",
+      "occupation": "logger; cook at the Yountville Veterans Home, retired 1978; Navy, then Army airplane mechanic"
+    },
+    {
+      "id": "mary-porcello",
+      "name": {
+        "given": "Mary",
+        "surname": "Porcello",
+        "display": "Mary Porcello (Thompson)",
+        "aliases": [
+          "Mary Thompson (Raymond's 2004 obituary, married name)"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "death": {
+        "date": "2004-09-06",
+        "precision": "day",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "d. 2004",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-obit-raymond-thompson-2004"
       ]
     },
     {

@@ -226,7 +226,7 @@
     {
       "id": "src-census-1920-ukiah",
       "kind": "census",
-      "citation": "1920 census Ukiah Mendocino Co. CA (WikiTree transcription) — Edgar Thompson 27 b.Tennessee, Dennie 24 b.Arkansas, Thelma 7 b.CO, Raymond 3",
+      "citation": "1920 census Ukiah, Mendocino Co., CA (WikiTree transcription only; schedule not re-read). Edgar Thompson 27 b. Tennessee, Dennie 24 b. Arkansas, Thelma 7 b. Colorado, Raymond 3. Raymond's 2004 obituary confirms the four people and his 14 Apr 1916 birth. It does not confirm that the 1920 household was in Ukiah.",
       "reliability": "record-transcription"
     },
     {
@@ -631,14 +631,14 @@
     {
       "id": "src-sortedbyname-thelma-2004",
       "kind": "ssdi",
-      "citation": "sortedbyname.com Thelma Zimmerman page, snippets read 2026-12-25 (the page returned 403). Daughter of Edgar T Thompson and Luella D Ennis; died 20 April 2004; residing ZIP 98002 (Auburn, King County, Washington); Social Security number issued in California. The full number was not copied.",
+      "citation": "sortedbyname.com Thelma Zimmerman page. Snippets read 2026-12-25 (the page returned 403; not re-opened). Daughter of Edgar T Thompson and Luella D Ennis; died 20 April 2004; residing ZIP 98002 (Auburn, King County, Washington); Social Security number issued in California. A later snippet from the same URL says the Social Security field office at Lodi, CA received the claim on 9 November 1974. The full number was not copied.",
       "url": "https://sortedbyname.com/letter_z/zimmerman/thelma_zimmerman.html",
       "reliability": "index"
     },
     {
       "id": "src-myheritage-ewald-vernus",
       "kind": "tree-only",
-      "citation": "MyHeritage names page for Ewald Zimmerman, snippets 2026-12-25 (Incapsula blocked the page). Ewald Otto Zimmerman born 1905 in Minnesota, died 1986 in California at age 81; married Vernus Lavina Zimmerman (born Hoskins), born 1919 in Oregon; they had one child. Snippets do not name Thelma.",
+      "citation": "MyHeritage names page for Ewald Zimmerman, snippets only, 2026-12-25 (page not opened; Incapsula). Ewald Otto Zimmerman born 1905 in Minnesota, died 1986 in California at age 81; married Vernus Lavina Zimmerman (born Hoskins), born 1919 in Oregon. The same page says: Ewald then married Thelma Myra Zimmerman (born Thompson) on month day 1953, at age 48. Month and day are masked. Snippets are compiled narrative, not a civil record.",
       "url": "https://www.myheritage.com/names/ewald_zimmerman",
       "reliability": "tree-only"
     },
@@ -655,6 +655,14 @@
       "citation": "FreeBMD marriage index, searched 2026-12-25. Garfield Hollow spouse Scott, and Vera Scott spouse Hollow, district Ormskirk, vol. 8b, p. 2509, year 1940. Same page number is the couple.",
       "url": "https://www.freebmd.org.uk/cgi/search.pl",
       "reliability": "primary-index"
+    },
+    {
+      "id": "src-obit-raymond-thompson-2004",
+      "kind": "obituary",
+      "citation": "Ukiah Daily Journal, published 16–18 Dec 2004. Raymond T. Thompson, 88, died 12 Dec 2004 at Ukiah Valley Medical Center. Born 14 Apr 1916 in Cucamonga, CA, to Edgar and Dennie Thompson. Moved to Ukiah in 1955; retired 1978 as a cook at the Yountville Veterans Home. Wife Mary Porcello, married Yonkers, N.Y., 1943; she died 6 Sep 2004. Surviving: daughters Lucille Mirata (Bob) of Ukiah and Gail Yde (John) of Willits; sister Thelma Zimmerman of Washington. Preceded by his wife, his parents Edgar and Dennie Thompson, and nephew Leo Day. Service at Eversole Mortuary, 20 Dec 2004, 11:00 AM. The 'sister survives' line is not adopted against Thelma's 20 Apr 2004 SSDI death.",
+      "url": "https://www.ukiahdailyjournal.com/obituaries/raymond-t-thompson-ca/",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
     }
   ]
 }

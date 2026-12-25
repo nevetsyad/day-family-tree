@@ -195,10 +195,10 @@
       "to": "ewald-otto-zimmerman",
       "confidence": "PROBABLE",
       "marriage": {
-        "date": null,
-        "precision": "unknown",
+        "date": "1953",
+        "precision": "year",
         "status": "married",
-        "confidence": "UNKNOWN"
+        "confidence": "TREE-ONLY"
       },
       "sources": [
         "src-ssdi-73659270",
@@ -209,8 +209,8 @@
       "conflict": {
         "status": "unresolved",
         "variants": [
-          "married Ewald (WikiTree + Zimmerman surname at death; marriage record not found)",
-          "the published Ewald Otto Zimmerman (1905 Minnesota–1986 California) married Vernus Lavina Hoskins in 1940 (MyHeritage snippets; still 0 primary sources)"
+          "MyHeritage names-page: married Thelma Myra Thompson in 1953 at age 48 (compiled; month/day masked)",
+          "same page: Vernus Lavina Hoskins, b. 1919 Oregon, is also his wife (compiled; previously read as a 1940 marriage, 0 primary sources)"
         ],
         "resolution": null
       }
@@ -276,12 +276,13 @@
       "from": "edgar-tate-thompson",
       "to": "thelma-myra-thompson",
       "role": "father",
-      "confidence": "PROBABLE",
-      "strength": "weak",
+      "confidence": "CONFIRMED",
+      "strength": "strong",
       "sources": [
         "src-ssa-app-thelma",
         "src-census-1920-ukiah",
-        "src-wikitree-thompson-80913"
+        "src-wikitree-thompson-80913",
+        "src-obit-raymond-thompson-2004"
       ],
       "conflict": null
     },
@@ -291,20 +292,21 @@
       "from": "louella-dennie-wilson-ennis",
       "to": "thelma-myra-thompson",
       "role": "mother",
-      "confidence": "PROBABLE",
-      "strength": "weak",
+      "confidence": "CONFIRMED",
+      "strength": "strong",
       "sources": [
         "src-ssa-app-thelma",
         "src-census-1920-ukiah",
-        "src-wikitree-wilson-102088"
+        "src-wikitree-wilson-102088",
+        "src-obit-raymond-thompson-2004"
       ],
       "conflict": {
-        "status": "unresolved",
+        "status": "resolved",
         "variants": [
-          "Wilson (tree)",
-          "Ennis (SSA app)"
+          "Ennis (SSA application: Luella D Ennis)",
+          "Wilson (WikiTree Wilson-102088 only)"
         ],
-        "resolution": null
+        "resolution": "Display surname Ennis. The obituary and the census transcription call her Dennie Thompson and never say Wilson. Ennis is still not on a marriage or birth index."
       }
     },
     {
@@ -314,7 +316,8 @@
       "to": "louella-dennie-wilson-ennis",
       "confidence": "PROBABLE",
       "sources": [
-        "src-census-1920-ukiah"
+        "src-census-1920-ukiah",
+        "src-obit-raymond-thompson-2004"
       ],
       "conflict": null
     },
@@ -323,9 +326,28 @@
       "type": "sibling",
       "from": "thelma-myra-thompson",
       "to": "raymond-thompson",
-      "confidence": "PROBABLE",
+      "confidence": "CONFIRMED",
       "sources": [
-        "src-census-1920-ukiah"
+        "src-census-1920-ukiah",
+        "src-obit-raymond-thompson-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-raymond-mary-spouse",
+      "type": "spouse",
+      "from": "raymond-thompson",
+      "to": "mary-porcello",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1943",
+        "precision": "year",
+        "place": "Yonkers, Westchester Co., NY",
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-obit-raymond-thompson-2004"
       ],
       "conflict": null
     },
