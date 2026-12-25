@@ -486,6 +486,14 @@
       "url": "https://www.healthgrades.com/physician/dr-darwin-freebairn-wdkg5",
       "accessed": "2026-12-25",
       "reliability": "directory"
+    },
+    {
+      "id": "src-findagrave-darwin-familylist",
+      "kind": "other",
+      "citation": "Find a Grave family members list on Darwin Freebairn's memorial, retrieved by Steven in his browser 2026-12-25 (site Cloudflare-blocks agent access). Parents: Darwin LeGrande Freebairn 1904-1986 (memorial 85403054) + Josie Johnson Freebairn 1903-1956 (memorial 85403056). Siblings: Jacquelyn Lee Freebairn Pelstring 1925-2001 (memorial 54380777) + Penne Dianne Freebairn Conrad 1942-2010 (memorial 114747235).",
+      "url": "https://www.findagrave.com/memorial/85403054/darwin_legrande-freebairn",
+      "accessed": "2026-12-25",
+      "reliability": "secondary-index"
     }
   ]
 }

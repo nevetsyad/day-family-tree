@@ -1420,6 +1420,52 @@
         "src-interview-steven-2026-12-25"
       ],
       "conflict": null
+    },
+    {
+      "id": "rel-legrande-darwinjr-pc",
+      "type": "parent-child",
+      "from": "darwin-legrande-freebairn",
+      "to": "darwin-freebairn",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-findagrave-darwin-familylist"
+      ],
+      "conflict": null,
+      "role": "father"
+    },
+    {
+      "id": "rel-josie-darwinjr-pc",
+      "type": "parent-child",
+      "from": "josie-johnson-freebairn",
+      "to": "darwin-freebairn",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-findagrave-darwin-familylist"
+      ],
+      "conflict": null,
+      "role": "mother"
+    },
+    {
+      "id": "rel-darwin-jacquelyn-sibling",
+      "type": "sibling",
+      "from": "darwin-freebairn",
+      "to": "jacquelyn-lee-pelstring",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-findagrave-darwin-familylist"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-darwin-penne-sibling",
+      "type": "sibling",
+      "from": "darwin-freebairn",
+      "to": "penne-dianne-conrad",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-findagrave-darwin-familylist"
+      ],
+      "conflict": null
     }
   ]
 }

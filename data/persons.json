@@ -2065,6 +2065,125 @@
       "tags": [
         "line:stjohn"
       ]
+    },
+    {
+      "id": "darwin-legrande-freebairn",
+      "name": {
+        "given": "Darwin LeGrande",
+        "surname": "Freebairn",
+        "display": "Darwin LeGrande Freebairn",
+        "aliases": [
+          "Darwin L. Freebairn"
+        ]
+      },
+      "sex": "M",
+      "living": false,
+      "lifeSpan": "1904-1986",
+      "birth": {
+        "confidence": "UNKNOWN"
+      },
+      "death": {
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:stjohn"
+      ],
+      "sources": [
+        "src-findagrave-darwin-familylist"
+      ]
+    },
+    {
+      "id": "josie-johnson-freebairn",
+      "name": {
+        "given": "Josie",
+        "middle": "Johnson",
+        "surname": "Freebairn",
+        "display": "Josie Johnson Freebairn",
+        "aliases": [
+          "Josie Freebairn"
+        ]
+      },
+      "sex": "F",
+      "living": false,
+      "lifeSpan": "1903-1956",
+      "birth": {
+        "confidence": "UNKNOWN"
+      },
+      "death": {
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:stjohn"
+      ],
+      "sources": [
+        "src-findagrave-darwin-familylist"
+      ]
+    },
+    {
+      "id": "jacquelyn-lee-pelstring",
+      "name": {
+        "given": "Jacquelyn Lee",
+        "surname": "Pelstring",
+        "display": "Jacquelyn Lee (Jackee) Freebairn Pelstring",
+        "aliases": [
+          "Jacquelyn Lee Freebairn",
+          "Jacquelyn Lee Pelstring",
+          "Jacqueline Lee Pelstring"
+        ]
+      },
+      "sex": "F",
+      "living": false,
+      "lifeSpan": "1925-2001",
+      "birth": {
+        "confidence": "UNKNOWN"
+      },
+      "death": {
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:stjohn"
+      ],
+      "sources": [
+        "src-findagrave-darwin-familylist"
+      ]
+    },
+    {
+      "id": "penne-dianne-conrad",
+      "name": {
+        "given": "Penne Dianne",
+        "surname": "Conrad",
+        "display": "Penne Dianne Freebairn Conrad",
+        "aliases": [
+          "Penne Freebairn",
+          "Penne D. Conrad"
+        ]
+      },
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1942-02-04",
+        "precision": "day",
+        "place": "Salt Lake City, Salt Lake County, Utah, USA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2010-01-07",
+        "precision": "day",
+        "place": "American Fork, Utah County, Utah, USA",
+        "confidence": "CONFIRMED",
+        "disposition": "American Fork Cemetery, American Fork, UT, plot B-117-1 (DD), Find a Grave 114747235."
+      },
+      "lifeSpan": "1942-2010",
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:stjohn"
+      ],
+      "sources": [
+        "src-findagrave-darwin-familylist"
+      ]
     }
   ]
 }
