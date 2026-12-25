@@ -61,30 +61,6 @@
       "conflict": null
     },
     {
-      "id": "rel-steven-jenny-spouse",
-      "type": "spouse",
-      "from": "steven-patrick-day",
-      "to": "jenny-day",
-      "confidence": "PROBABLE",
-      "marriage": {
-        "date": null,
-        "precision": "unknown",
-        "status": "ended-unknown",
-        "confidence": "UNKNOWN"
-      },
-      "sources": [
-        "src-union-obit-joyce-2006"
-      ],
-      "conflict": {
-        "status": "unresolved",
-        "variants": [
-          "pre-Sept-2006 per Joyce obit",
-          "~2014 per Steven's initial note (later attributed to Bel's marriage)"
-        ],
-        "resolution": "Steven's note was Bel's marriage; Jenny edge is the ex-wife per Steven decision 2026-12-24, date carried as openQuestion."
-      }
-    },
-    {
       "id": "rel-leoedgar-joyce-spouse",
       "type": "spouse",
       "from": "leo-edgar-day",

@@ -153,27 +153,6 @@
       "living": true
     },
     {
-      "id": "jenny-day",
-      "name": {
-        "given": "Jenny",
-        "surname": "Day",
-        "display": "Jenny Day (Steven's ex-wife)",
-        "aliases": [
-          "Jenny (surname-by-marriage; maiden name NOT-FOUND)"
-        ]
-      },
-      "sex": "F",
-      "confidence": "PROBABLE",
-      "tags": [
-        "line:paternal-day",
-        "living"
-      ],
-      "sources": [
-        "src-union-obit-joyce-2006"
-      ],
-      "living": true
-    },
-    {
       "id": "leo-edgar-day",
       "name": {
         "given": "Leo",
