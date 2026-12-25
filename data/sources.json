@@ -530,7 +530,7 @@
     {
       "id": "src-cabi-weathers-zink-1951",
       "kind": "vital-index",
-      "citation": "California Birth Index via californiabirthindex.org: Donna Sue Weathers, born 16 Aug 1951, Kings County; father's surname Weathers; mother's maiden name Zink. Page lists potential sibling Johnnie Ray Weathers, born 1952 (record johnnie_ray_weathers_born_1952_4811709). Mother's given name is not in the index. Same site returned 404 for /fullname/zink/phyllis and /fullname/zink/eleanor.",
+      "citation": "California Birth Index via californiabirthindex.org: Donna Sue Weathers, born 16 Aug 1951, Kings County; father's surname Weathers; mother's maiden name Zink. Page lists potential sibling Johnnie Ray Weathers, born 1952 (record johnnie_ray_weathers_born_1952_4811709). Mother's given name is not in the index. Same site returned 404 for /fullname/zink/phyllis and /fullname/zink/eleanor. 2026-12-25: the site's Zink first-name list was paged through (327 names). Phyllis, Pauline, and Eleanor are not on it. /fullname/zink/pauline is also 404.",
       "url": "https://californiabirthindex.org/birth/donna_sue_weathers_born_1951_4534301",
       "accessed": "2026-12-25",
       "reliability": "primary-index"
@@ -562,6 +562,14 @@
       "kind": "obituary",
       "citation": "Escalon Times, 'Wesley Day', 4 Feb 2004. Same facts as The Union. Father George Day preceded him in death; one sister and one brother unnamed here. No death date for George.",
       "url": "https://www.escalontimes.com/obituaries/wesley-day-2/",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-census-1950-ed16-47-zink",
+      "kind": "census",
+      "citation": "1950 U.S. Census, Kings County, California, Lemoore, ED 16-47, sheet 25, NARA image 43290879-California-046182-0026 (API schedule 306023). Census day 1 Apr 1950; sheet dated about 25 Apr 1950. Parker household: head (given name corrected; interlined reading Eugene, middle initial C.), age 26, married, born Oklahoma; wife Pauline, age 27, married, born California; sons Dennis age 6 and Gary age 4, born California; Zink, Phyllis, sister-in-law, age 17, never married, born California. Same sheet serial 104: Martin, Leon E., head, age 68, Div, born Illinois, and son Byron, age 23, never married, born Nebraska. Route notes are 17th Avenue and Idaho Avenue.",
+      "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-California%2F43290879-California-046182%2F43290879-California-046182-0026.jpg/full/full/0/default.jpg",
       "accessed": "2026-12-25",
       "reliability": "primary-document"
     }

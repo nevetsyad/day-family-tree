@@ -1805,12 +1805,20 @@
         "date": null,
         "precision": "unknown",
         "status": "married",
-        "confidence": "UNKNOWN"
+        "confidence": "CONFLICT"
       },
       "sources": [
-        "src-byron-obit-2019"
+        "src-byron-obit-2019",
+        "src-census-1950-ed16-47-zink"
       ],
-      "conflict": null
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "Byron's 2019 obituary names his parents Leon Martin and Mabel Smith Martin. It does not say they divorced.",
+          "1950 census, Lemoore ED 16-47 sheet 25: Leon E. Martin, head, age 68, marital status Div, born Illinois, with son Byron. Mabel is not in the household."
+        ],
+        "resolution": null
+      }
     },
     {
       "id": "rel-leon-byron-pc",
@@ -2008,6 +2016,89 @@
       "confidence": "CONFIRMED",
       "sources": [
         "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-zinkfather-phyllis-pc",
+      "type": "parent-child",
+      "from": "zink-father-unnamed",
+      "to": "phyllis-eleanor-zink",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "weak",
+      "sources": [
+        "src-phyllis-obit-2026",
+        "src-census-1950-ed16-47-zink"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-zinkmother-phyllis-pc",
+      "type": "parent-child",
+      "from": "zink-mother-unnamed",
+      "to": "phyllis-eleanor-zink",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "weak",
+      "sources": [
+        "src-phyllis-obit-2026",
+        "src-census-1950-ed16-47-zink"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-zinkfather-pauline-pc",
+      "type": "parent-child",
+      "from": "zink-father-unnamed",
+      "to": "pauline-zink-parker",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "weak",
+      "sources": [
+        "src-census-1950-ed16-47-zink"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-zinkmother-pauline-pc",
+      "type": "parent-child",
+      "from": "zink-mother-unnamed",
+      "to": "pauline-zink-parker",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "weak",
+      "sources": [
+        "src-census-1950-ed16-47-zink"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-phyllis-pauline-sibling",
+      "type": "sibling",
+      "from": "phyllis-eleanor-zink",
+      "to": "pauline-zink-parker",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-ed16-47-zink"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-eugene-pauline-spouse",
+      "type": "spouse",
+      "from": "eugene-c-parker",
+      "to": "pauline-zink-parker",
+      "confidence": "CANDIDATE",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "place": "NOT-FOUND",
+        "status": "married",
+        "confidence": "PROBABLE"
+      },
+      "sources": [
+        "src-census-1950-ed16-47-zink"
       ],
       "conflict": null
     }

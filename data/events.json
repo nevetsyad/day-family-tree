@@ -524,6 +524,52 @@
       "sources": [
         "src-byron-obit-2019"
       ]
+    },
+    {
+      "id": "evt-census-1950-parker-zink",
+      "type": "census",
+      "date": "1950-04-01",
+      "precision": "day",
+      "place": "Lemoore, Kings Co., CA, ED 16-47, sheet 25, serial 98 (17th Ave / Idaho Ave route)",
+      "participants": [
+        {
+          "person": "eugene-c-parker",
+          "role": "head, age 26, married, b. Oklahoma; given name is a corrected reading"
+        },
+        {
+          "person": "pauline-zink-parker",
+          "role": "wife, age 27, married, b. California"
+        },
+        {
+          "person": "phyllis-eleanor-zink",
+          "role": "sister-in-law, age 17, never married, b. California"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-ed16-47-zink"
+      ]
+    },
+    {
+      "id": "evt-census-1950-leon-byron",
+      "type": "census",
+      "date": "1950-04-01",
+      "precision": "day",
+      "place": "Lemoore, Kings Co., CA, ED 16-47, sheet 25, serial 104",
+      "participants": [
+        {
+          "person": "leon-martin",
+          "role": "head, Leon E., age 68, marital status Div, b. Illinois"
+        },
+        {
+          "person": "byron-martin",
+          "role": "son, age 23, never married, b. Nebraska"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-ed16-47-zink"
+      ]
     }
   ]
 }

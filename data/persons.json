@@ -1502,7 +1502,8 @@
         "src-phyllis-obit-2026",
         "src-hanford-sentinel-byron-scout",
         "src-byron-obit-2019",
-        "src-brownlee-cherry-ne"
+        "src-brownlee-cherry-ne",
+        "src-census-1950-ed16-47-zink"
       ],
       "living": false,
       "military": "U.S. Navy at the end of WWII; also worked at Naval Air Station San Diego. Rank, enlistment, and discharge are not in the obit."
@@ -1545,7 +1546,8 @@
       "sources": [
         "src-phyllis-obit-2026",
         "src-cabi-weathers-zink-1951",
-        "src-byron-obit-2019"
+        "src-byron-obit-2019",
+        "src-census-1950-ed16-47-zink"
       ]
     },
     {
@@ -2446,14 +2448,21 @@
       "name": {
         "given": "Leon",
         "surname": "Martin",
-        "display": "Leon Martin"
+        "display": "Leon E. Martin",
+        "middle": "E",
+        "aliases": [
+          "Leon Martin",
+          "Leon E. Martin (1950 census)"
+        ]
       },
       "sex": "M",
       "living": false,
       "birth": {
         "date": null,
-        "precision": "unknown",
-        "confidence": "UNKNOWN"
+        "precision": "circa",
+        "range": "1881-04-02 to 1882-04-01 (age 68 on 1 Apr 1950)",
+        "place": "Illinois",
+        "confidence": "PROBABLE"
       },
       "death": {
         "date": null,
@@ -2465,7 +2474,8 @@
         "line:martin-zink"
       ],
       "sources": [
-        "src-byron-obit-2019"
+        "src-byron-obit-2019",
+        "src-census-1950-ed16-47-zink"
       ]
     },
     {
@@ -2498,7 +2508,8 @@
         "line:martin-zink"
       ],
       "sources": [
-        "src-byron-obit-2019"
+        "src-byron-obit-2019",
+        "src-census-1950-ed16-47-zink"
       ]
     },
     {
@@ -2643,6 +2654,127 @@
       ],
       "sources": [
         "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "zink-father-unnamed",
+      "name": {
+        "given": null,
+        "surname": "Zink",
+        "display": "Zink father (name NOT-FOUND)",
+        "aliases": [
+          "father of Phyllis Eleanor Zink and Pauline Zink"
+        ]
+      },
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "death": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "UNKNOWN",
+      "tags": [
+        "line:martin-zink",
+        "stub"
+      ],
+      "sources": [
+        "src-census-1950-ed16-47-zink",
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "zink-mother-unnamed",
+      "name": {
+        "given": null,
+        "surname": null,
+        "display": "Phyllis's mother (name NOT-FOUND)",
+        "aliases": [
+          "mother of Phyllis Eleanor Zink and Pauline Zink"
+        ]
+      },
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "death": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "UNKNOWN",
+      "tags": [
+        "line:martin-zink",
+        "stub"
+      ],
+      "sources": [
+        "src-census-1950-ed16-47-zink",
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "pauline-zink-parker",
+      "name": {
+        "given": "Pauline",
+        "surname": "Zink",
+        "display": "Pauline Zink (Parker)",
+        "aliases": [
+          "Pauline Parker"
+        ],
+        "surnameCurrent": "Parker",
+        "surnameMaiden": "Zink"
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1922-1923",
+        "place": "California",
+        "confidence": "PROBABLE"
+      },
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-census-1950-ed16-47-zink"
+      ]
+    },
+    {
+      "id": "eugene-c-parker",
+      "name": {
+        "given": "Eugene",
+        "middle": "C",
+        "surname": "Parker",
+        "display": "Eugene C. Parker (given name uncertain)",
+        "aliases": [
+          "Parker, middle initial C. (1950; given name corrected on the line)"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1923-1924",
+        "place": "Oklahoma",
+        "confidence": "CANDIDATE"
+      },
+      "living": true,
+      "confidence": "CANDIDATE",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-census-1950-ed16-47-zink"
       ]
     }
   ]
