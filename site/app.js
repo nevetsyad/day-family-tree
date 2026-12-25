@@ -379,8 +379,17 @@
           { selector: 'edge[conflict = "yes"]', style: { width: 3, "line-color": CONF_COLOR.CONFLICT } },
           { selector: ".dim", style: { opacity: 0.12 } },
         ],
-        layout: { name: "dagre", rankDir: "TB", nodeSep: 24, rankSep: 70, edgeSep: 8, padding: 24 },
+        layout: null,
       });
+      // Rank only on generational edges (parent-child / other). Spouse and
+      // sibling edges would otherwise act as rank constraints and stack
+      // spouses on different generations, forcing parent edges to span ranks
+      // where they get hidden behind nodes — kids then appear to have only
+      // one parent. Non-generational edges still render between placed nodes.
+      const rankEles = cy.elements().filter((ele) =>
+        ele.isNode() || ele.data("relKind") === "parent" || ele.data("relKind") === "other"
+      );
+      cy.layout({ name: "dagre", rankDir: "TB", nodeSep: 24, rankSep: 70, edgeSep: 8, padding: 24, eles: rankEles }).run();
       cy.on("tap", "node", (evt) => focusPerson(evt.target.id(), false));
       cy.on("tap", "edge", (evt) => showEdge(evt.target.id()));
       cy.on("tap", (evt) => {
