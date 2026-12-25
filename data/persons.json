@@ -1,0 +1,2030 @@
+{
+  "_meta": {
+    "privacy": "public",
+    "generated": "2026-12-25",
+    "note": "Living birth dates are year only. Open questions and research notes are omitted."
+  },
+  "persons": [
+    {
+      "id": "larry-alan-day",
+      "name": {
+        "given": "Larry",
+        "middle": "Alan",
+        "surname": "Day",
+        "display": "Larry Alan Day",
+        "aliases": [
+          "Lawrence Alma Day (RULED OUT — different Utah family)"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1953-09-10",
+        "precision": "day",
+        "place": "Grass Valley, Nevada Co., CA",
+        "confidence": "CONFIRMED",
+        "source": "FS ARK VL6F-2TX"
+      },
+      "death": {
+        "date": "1984-01-03",
+        "precision": "day",
+        "place": "Aloha, Washington Co., OR",
+        "confidence": "CONFIRMED",
+        "source": "OR cert 84-00583; '34' in index is county code, not age",
+        "disposition": "burial New Elm Ridge Cemetery, Grass Valley CA — PROBABLE/tree-only (Old-vs-New conflict resolved Phase 5b: translation artifact)"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1953-1984",
+      "occupation": "soil scientist / conservation agronomist, USDA Soil Conservation Service; co-author SLO Co survey 1984 (fieldwork 1969–76); CalPoly senior project ref '75-0214'",
+      "tags": [
+        "root",
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-fs-vl6f-2tx",
+        "src-or-death-index",
+        "src-larry-professional",
+        "src-wikitree-day-20108"
+      ]
+    },
+    {
+      "id": "nancy-joyce-martin",
+      "name": {
+        "given": "Nancy",
+        "middle": "Joyce",
+        "surname": "Martin",
+        "display": "Nancy Joyce Martin (Nancy Day after marriage)",
+        "aliases": [
+          "Nancy Day"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1953-1954 (age 21 at 1975 marriage)",
+        "place": "Kings Co., CA (PROBABLE — Ancestry 5247 rec 5619909, maiden name mask closed = ZINK)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "lifeSpan": "~1954-",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-fs-ks-marriage-1975",
+        "src-phyllis-obit-2026",
+        "src-ancestry-5247-5619909"
+      ],
+      "living": true
+    },
+    {
+      "id": "christopher-alan-day",
+      "name": {
+        "given": "Christopher",
+        "middle": "Alan",
+        "surname": "Day",
+        "display": "Christopher Alan Day"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "CONFIRMED",
+      "tags": [
+        "root",
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-union-obit-joyce-2006",
+        "src-ancestry-5247-14145650"
+      ],
+      "living": true
+    },
+    {
+      "id": "steven-patrick-day",
+      "name": {
+        "given": "Steven",
+        "middle": "Patrick",
+        "surname": "Day",
+        "display": "Steven Patrick Day"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "CONFIRMED",
+      "living": true,
+      "tags": [
+        "root",
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-union-obit-joyce-2006",
+        "src-ancestry-5247-15404673"
+      ]
+    },
+    {
+      "id": "nathan-john-day",
+      "name": {
+        "given": "Nathan",
+        "middle": "John",
+        "surname": "Day",
+        "display": "Nathan John Day"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "CONFIRMED",
+      "tags": [
+        "root",
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-union-obit-joyce-2006",
+        "src-ancestry-5247-16838516"
+      ],
+      "living": true
+    },
+    {
+      "id": "jenny-day",
+      "name": {
+        "given": "Jenny",
+        "surname": "Day",
+        "display": "Jenny Day (Steven's ex-wife)",
+        "aliases": [
+          "Jenny (surname-by-marriage; maiden name NOT-FOUND)"
+        ]
+      },
+      "sex": "F",
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:paternal-day",
+        "living"
+      ],
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ],
+      "living": true
+    },
+    {
+      "id": "leo-edgar-day",
+      "name": {
+        "given": "Leo",
+        "middle": "Edgar",
+        "surname": "Day",
+        "display": "Leo Edgar Day",
+        "aliases": [
+          "Leonard Day (family memory, unsupported by any record)",
+          "Leo E. Day"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1930-07-01",
+        "precision": "day",
+        "place": "Sonoma Co., CA (city Healdsburg per obituary wording only)",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2004-10-04",
+        "precision": "day",
+        "place": "Hickory Co., MO (obit: at his home, Preston; SSDI: Hermitage — both Hickory Co.)",
+        "confidence": "CONFIRMED",
+        "disposition": "cremated Hathaway-Peterman, Wheatland MO; interment Missouri Veterans Cemetery, Springfield MO, Sec F Site 111 (FG 13974495) — tree-only, likely confirmed"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1930-2004",
+      "military": "10 yrs U.S. Navy, then USAF master sergeant retired after 12 yrs (obituary); headstone 'BT2 US NAVY SSGT US AIR FORCE KOREA VIETNAM' (Korea = single-source tree-only); UNMC Omaha ~5 yrs (obituary-only, no directory evidence)",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-obit-hickory-2004",
+        "src-wikitree-day-20108",
+        "src-ssdi-74047118",
+        "src-fs-birth-index-leoedgar",
+        "src-ks-marriage-1952",
+        "src-census-1940-napa"
+      ]
+    },
+    {
+      "id": "ellen-joyce-scott",
+      "name": {
+        "given": "Ellen",
+        "middle": "Joyce",
+        "surname": "Scott",
+        "display": "Ellen Joyce Scott (Joyce Day after marriage)",
+        "aliases": [
+          "Joyce Day",
+          "Ellen Joyce Hollow (birth-index surname)"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1933-01-12",
+        "precision": "day",
+        "place": "Grass Valley, Nevada Co., CA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2006-09-14",
+        "precision": "day",
+        "place": "Grass Valley, CA",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1933-2006",
+      "occupation": "Pacific Bell operator services, 34 years",
+      "tags": [
+        "line:scott-wearne",
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-union-obit-joyce-2006",
+        "src-fs-birth-index-joyce-hollow",
+        "src-ssdi-78344667"
+      ]
+    },
+    {
+      "id": "claudia-marguerite-day",
+      "name": {
+        "given": "Claudia",
+        "middle": "Marguerite",
+        "surname": "Day",
+        "display": "Claudia Marguerite Day",
+        "aliases": [
+          "Claudia M. Day"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1935-07-26",
+        "precision": "day",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2023-09-19",
+        "precision": "day",
+        "place": "Bolivar/Preston, Polk Co., MO",
+        "confidence": "CONFIRMED",
+        "disposition": "Missouri Veterans Cemetery, Springfield MO (FG index 261600863)"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1935-2023",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-fs-obit-index-claudia",
+        "src-bhfp-death-notice-2023",
+        "src-legacy-claudia-2023"
+      ]
+    },
+    {
+      "id": "ella-strode",
+      "name": {
+        "given": "Ella",
+        "surname": "Strode",
+        "display": "Ella Strode",
+        "aliases": []
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1955–1975 estimated (daughter of Leo b. 1930 / Claudia b. 1935)",
+        "confidence": "CANDIDATE"
+      },
+      "confidence": "CANDIDATE",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-obit-hickory-2004"
+      ]
+    },
+    {
+      "id": "ella-witherell-strode",
+      "name": {
+        "given": "Ella",
+        "middle": "Witherell",
+        "surname": "Strode",
+        "display": "Ella Witherell Strode (RULED OUT — different woman)"
+      },
+      "sex": "F",
+      "status": "ruled-out",
+      "ruledOutReason": "b. 2 May 1920 Craig CO, d. 2012 Victorville CA, m. Clyde Clayton Strode 1939, maiden name WITHERELL (parents Otis E. + Parna Dudley). Wrong generation (10 yrs older than Leo), wrong maiden name, zero Day/Missouri content. Same first name + married surname only. CONFIRMED-RULEOUT per Legacy.com obit 2012-10-23.",
+      "birth": {
+        "date": "1920-05-02",
+        "precision": "day",
+        "place": "Craig, CO",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2012-10-23",
+        "precision": "day",
+        "place": "Victorville, CA (obit published Daily Press 2012-10-23)",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "RULED-OUT",
+      "lifeSpan": "1920-2012",
+      "tags": [
+        "ruled-out"
+      ],
+      "sources": [
+        "src-legacy-ella-witherell-2012"
+      ]
+    },
+    {
+      "id": "leo-day-sr",
+      "name": {
+        "given": "Leo",
+        "middle": "Charles (tree-only, not on draft card/death index/census)",
+        "surname": "Day",
+        "display": "Leo Day Sr."
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1910-04-23",
+        "precision": "day",
+        "place": "Holden, Johnson Co., MO (draft card + death index; tree says Centerview — prefer Holden, man's own card)",
+        "confidence": "CONFIRMED",
+        "conflict": {
+          "status": "resolved",
+          "variants": [
+            "Missouri (own WWII draft card + Oregon death index)",
+            "Minnesota (Larry's 1952 marriage license)"
+          ],
+          "resolution": "prefer MO — man's own draft card + death record"
+        }
+      },
+      "death": {
+        "date": "1950-09-11",
+        "precision": "day",
+        "place": "Coos Bay, Coos Co., OR",
+        "confidence": "CONFIRMED",
+        "cause": "cerebral hemorrhage due to skull fracture from auto accident (OR cert 9403, SSAD transcription via WikiTree Day-20107)",
+        "disposition": "Sunset Memorial Park, Coos Bay, buried 1950-09-14 (FG 119059210) — tree-only, likely confirmed"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1910-1950",
+      "occupation": "auto mechanic, own garage, self-employed (1950 census, 72 hrs/wk); vineyard farm owner 1940 (Napa Co.)",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-or-death-index-leosr",
+        "src-ssad-transcription-9403",
+        "src-census-1950-oregon",
+        "src-draft-card-1940-leosr",
+        "src-census-1940-napa",
+        "src-wikitree-day-20107"
+      ]
+    },
+    {
+      "id": "thelma-myra-thompson",
+      "name": {
+        "given": "Thelma",
+        "middle": "Myra",
+        "surname": "Thompson",
+        "display": "Thelma Myra Thompson (Day, later Zimmerman)",
+        "aliases": [
+          "Thelma M. Day",
+          "Thelma Myra Zimmerman",
+          "Thelma M. Zimmerman (SSDI)"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1913-02-01",
+        "precision": "day",
+        "place": "Colorado (SSA app birthplace garbled 'Kurzy, Colorado'; tree says Kersey, Weld Co. — tree only)",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": "2004-04-20",
+        "precision": "day",
+        "confidence": "CONFLICT",
+        "conflict": {
+          "status": "unresolved",
+          "variants": [
+            "Kersey, Weld Co., CO (WikiTree Thompson-80923, tree-only)",
+            "King Co., WA — last residence (SSDI 73659270, confirmed)",
+            "marker at Lodi Memorial Cemetery, CA (with husband Ewald)"
+          ],
+          "resolution": null
+        },
+        "disposition": "cremated, ashes location unknown (FG 45478881)"
+      },
+      "confidence": "CONFLICT",
+      "lifeSpan": "1913-2004",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-ssdi-73659270",
+        "src-wikitree-thompson-80923",
+        "src-ssa-app-thelma",
+        "src-census-1920-ukiah",
+        "src-census-1950-oregon"
+      ]
+    },
+    {
+      "id": "joseph-w-day",
+      "name": {
+        "given": "Joseph",
+        "middle": "Wesley (tree-only)",
+        "surname": "Day",
+        "display": "Joseph W. Day"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "1871 (tree-only)",
+        "place": "Missouri (1930 census: born Missouri, father born Alabama, mother born Missouri)",
+        "confidence": "TREE-ONLY"
+      },
+      "death": {
+        "date": "1938-06-03",
+        "precision": "day",
+        "place": "Napa, CA (tree, unopened)",
+        "confidence": "TREE-ONLY",
+        "disposition": "Tulocay Cemetery, Napa CA (tree-only, unopened)"
+      },
+      "confidence": "PROBABLE",
+      "lifeSpan": "1871-1938",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-wikitree-day-20107",
+        "src-census-1930-centerview",
+        "src-tx-marriage-1905",
+        "src-or-death-index-leosr"
+      ]
+    },
+    {
+      "id": "minnie-bell-long",
+      "name": {
+        "given": "Minnie",
+        "middle": "Bell",
+        "surname": "Long",
+        "display": "Minnie Bell Long (Mrs. J. W. Day)",
+        "aliases": [
+          "Minnie B. Day (1930 census)",
+          "Maryniebelle Long (OR death index)",
+          "Minnie Long Rader (WikiTree — implies unverified later marriage)"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1891-06-07",
+        "precision": "day",
+        "place": "Pearl, Coryell Co., TX (TX birth index; father James Cicero Long, mother Frances Minerva Ballard)",
+        "confidence": "PROBABLE",
+        "conflict": {
+          "status": "unresolved",
+          "variants": [
+            "TX birth index: Minnie Bell Long b. 1891-06-07 Pearl TX",
+            "1930 census: born Missouri",
+            "1940 census (Leo Sr. line): mother born Alabama",
+            "OR death index given name: Maryniebelle"
+          ],
+          "resolution": null
+        }
+      },
+      "death": {
+        "date": "1978",
+        "precision": "year",
+        "confidence": "TREE-ONLY"
+      },
+      "confidence": "PROBABLE",
+      "lifeSpan": "1891-1978",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-tx-birth-index-minnie",
+        "src-tx-marriage-1905",
+        "src-census-1930-centerview",
+        "src-or-death-index-leosr",
+        "src-wikitree-day-20107"
+      ]
+    },
+    {
+      "id": "edgar-tate-thompson",
+      "name": {
+        "given": "Edgar",
+        "middle": "Tate",
+        "surname": "Thompson",
+        "display": "Edgar Tate Thompson",
+        "aliases": [
+          "Edgar T Thompson (SSA app)",
+          "Edgar Thompson (1920 census)"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1892-05-28",
+        "precision": "day",
+        "place": "Tennessee",
+        "confidence": "TREE-ONLY"
+      },
+      "death": {
+        "date": "1986-07-22",
+        "precision": "day",
+        "confidence": "TREE-ONLY"
+      },
+      "confidence": "TREE-ONLY",
+      "lifeSpan": "1892-1986",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-wikitree-thompson-80913",
+        "src-census-1920-ukiah",
+        "src-ssa-app-thelma"
+      ]
+    },
+    {
+      "id": "louella-dennie-wilson-ennis",
+      "name": {
+        "given": "Louella",
+        "middle": "Dennie",
+        "surname": "Wilson",
+        "display": "Louella Dennie Wilson (Ennis?)",
+        "aliases": [
+          "Dennie Thompson (1920 census)",
+          "Luella D Ennis (SSA app — 'Ennis' may be maiden name or another marriage, unverified)",
+          "Louella Denna Wilson Ennis (our tree)"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1895-09-25",
+        "precision": "day",
+        "place": "Arkansas (1920 census: age 24, b. Arkansas; tree: Yellville, Marion Co. AR)",
+        "confidence": "TREE-ONLY"
+      },
+      "death": {
+        "date": "1982-07-28",
+        "precision": "day",
+        "place": "Yellville, Marion Co., AR (tree)",
+        "confidence": "TREE-ONLY"
+      },
+      "confidence": "TREE-ONLY",
+      "lifeSpan": "1895-1982",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-wikitree-wilson-102088",
+        "src-census-1920-ukiah",
+        "src-ssa-app-thelma"
+      ]
+    },
+    {
+      "id": "raymond-thompson",
+      "name": {
+        "given": "Raymond",
+        "surname": "Thompson",
+        "display": "Raymond Thompson"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1917 (1920 census age 3)",
+        "place": "California (1920 census, Ukiah)",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CANDIDATE",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-census-1920-ukiah"
+      ]
+    },
+    {
+      "id": "ewald-otto-zimmerman",
+      "name": {
+        "given": "Ewald",
+        "middle": "Otto",
+        "surname": "Zimmerman",
+        "display": "Ewald Otto Zimmerman"
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1905",
+        "precision": "year",
+        "confidence": "TREE-ONLY"
+      },
+      "death": {
+        "date": "1986",
+        "precision": "year",
+        "confidence": "TREE-ONLY",
+        "disposition": "Lodi Memorial Cemetery, CA (marker with Thelma)"
+      },
+      "confidence": "TREE-ONLY",
+      "lifeSpan": "1905-1986",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-wikitree-thompson-80923",
+        "src-ssdi-73659270"
+      ]
+    },
+    {
+      "id": "patrick-day",
+      "name": {
+        "given": "Patrick",
+        "surname": "Day",
+        "display": "Patrick Day"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1938 (1940 census age 2, 1950 census age 12)",
+        "place": "California (1940/1950 censuses); CA birth index rec 2208659 Patrick Day mother Thompson b. Sonoma Co. (date masked) — PROBABLE his",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": null,
+        "precision": "year",
+        "confidence": "CONFLICT",
+        "conflict": {
+          "status": "unresolved",
+          "variants": [
+            "SSDI 85686247: d. 2009, Washington Co., ME",
+            "SSDI 88121345: d. 2010, Sangamon Co., IL"
+          ],
+          "resolution": null
+        }
+      },
+      "confidence": "CONFLICT",
+      "lifeSpan": "~1938-2009/2010",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-obit-1950-leosr",
+        "src-census-1950-oregon",
+        "src-census-1940-napa",
+        "src-ca-birth-index-patrick",
+        "src-ssdi-85686247",
+        "src-ssdi-88121345"
+      ]
+    },
+    {
+      "id": "kitty-lou-day",
+      "name": {
+        "given": "Kitty",
+        "middle": "Lou",
+        "surname": "Day",
+        "display": "Kitty Lou Day ( Marks? / Felton? → Selby)",
+        "aliases": [
+          "Mrs. Kitty Lou Day Marks (Leo Sr.'s 1950 obit)",
+          "Kitty L. Felton (WA marriage index, surname just before Selby)",
+          "Kitty Selby (Leo Edgar's 2004 obit; Puyallup WA)",
+          "Kitty L. Selby (WA death index)"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1934 (1940 census age 6)",
+        "place": "Missouri (1940 census)",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2012-03-15",
+        "precision": "day",
+        "place": "Pierce Co., WA",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFLICT",
+      "lifeSpan": "~1934-2012",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-census-1940-napa",
+        "src-obit-1950-leosr",
+        "src-wa-death-index-kitty",
+        "src-wa-marriage-index-selby",
+        "src-obit-hickory-2004"
+      ]
+    },
+    {
+      "id": "michael-a-selby",
+      "name": {
+        "given": "Michael",
+        "middle": "A.",
+        "surname": "Selby",
+        "display": "Michael A. Selby"
+      },
+      "sex": "M",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-wa-marriage-index-selby"
+      ]
+    },
+    {
+      "id": "peggy-lee-day",
+      "name": {
+        "given": "Peggy",
+        "middle": "Lee",
+        "surname": "Day",
+        "display": "Peggy Lee Day (Forslund)",
+        "aliases": [
+          "Peggy L. Harrison (prior married name, PROBABLE)",
+          "Peggy Lee Forslund"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1944-01-16",
+        "precision": "day",
+        "place": "Colusa Co., CA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2001-07-27",
+        "precision": "day",
+        "confidence": "TREE-ONLY"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1944-2001",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-ca-birth-index-peggy",
+        "src-census-1950-oregon",
+        "src-ca-marriage-1974-forslund"
+      ]
+    },
+    {
+      "id": "laurence-s-forslund",
+      "name": {
+        "given": "Laurence",
+        "middle": "S.",
+        "surname": "Forslund",
+        "display": "Laurence S. Forslund (CANDIDATE — Peggy's husband)"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1953 (age 21 at 1974 marriage)",
+        "confidence": "CANDIDATE"
+      },
+      "confidence": "CANDIDATE",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "status": "active",
+      "sources": [
+        "src-ca-marriage-1974-forslund"
+      ]
+    },
+    {
+      "id": "michael-joseph-day",
+      "name": {
+        "given": "Michael",
+        "middle": "Joseph",
+        "surname": "Day",
+        "display": "Michael Joseph Day",
+        "aliases": [
+          "Joseph Day (Leo Sr.'s 1950 obit — CONFLICT: middle name? or another child?)",
+          "Donald Wayne Smith (alternate name, 0 sources)"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1948-04-20",
+        "precision": "day",
+        "place": "Merced Co., CA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "1977-04-09",
+        "precision": "day",
+        "place": "Bartlesville, OK",
+        "confidence": "TREE-ONLY",
+        "disposition": "Floral Haven Cemetery (tree, 0 sources)"
+      },
+      "confidence": "CONFLICT",
+      "lifeSpan": "1948-1977",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-ca-birth-index-michael",
+        "src-census-1950-oregon",
+        "src-nv-marriage-1969-cline",
+        "src-obit-1950-leosr"
+      ]
+    },
+    {
+      "id": "helen-l-cline",
+      "name": {
+        "given": "Helen",
+        "middle": "L.",
+        "surname": "Cline",
+        "display": "Helen L. Cline (Day by marriage)"
+      },
+      "sex": "F",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:paternal-day"
+      ],
+      "sources": [
+        "src-nv-marriage-1969-cline"
+      ]
+    },
+    {
+      "id": "george-f-scott",
+      "name": {
+        "given": "George",
+        "middle": "Frank",
+        "surname": "Scott",
+        "display": "George Frank Scott",
+        "aliases": [
+          "George F. Scott"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1912-01-19",
+        "precision": "day",
+        "place": "Rowland, Nevada (his own WWII draft card; obit says 'Rowland, Nev.')",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2004-03-09",
+        "precision": "day",
+        "place": "Grass Valley, CA",
+        "confidence": "CONFIRMED",
+        "disposition": "New Elm Ridge Cemetery, Grass Valley — tree-only"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1912-2004",
+      "occupation": "Grass Valley Steam Laundry (draft card ~1940); GV Dry Cleaners (obit); USS California 1944-45 (obit)",
+      "tags": [
+        "line:scott-wearne"
+      ],
+      "sources": [
+        "src-draft-card-georgef-scott",
+        "src-obit-union-georgef-2004",
+        "src-ssdi-georgef-scott"
+      ]
+    },
+    {
+      "id": "melly-toman-wearne",
+      "name": {
+        "given": "Melly",
+        "middle": "Toman",
+        "surname": "Wearne",
+        "display": "Melly Toman Wearne (Hollow, then Scott)",
+        "aliases": [
+          "Melly T. Wearne",
+          "Melly T. Scott (1950 census)",
+          "Melly Toman Wearne Scott (FG index)",
+          "Melley (Wearne) Scott (Joyce obit + Leo Edgar 1952 license spelling 'Melley')"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1912-08-19",
+        "precision": "day",
+        "place": "England (FG index; Penzance per Hollow one-name study context — town tree-only)",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "1980-11-19",
+        "precision": "day",
+        "place": "Grass Valley, CA (burial New Elm Ridge Cemetery)",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1912-1980",
+      "tags": [
+        "line:scott-wearne"
+      ],
+      "sources": [
+        "src-fg-index-melly",
+        "src-union-obit-joyce-2006",
+        "src-hollow-study-p426",
+        "src-marriage-hollow-wearne-1932"
+      ]
+    },
+    {
+      "id": "garfield-hollow",
+      "name": {
+        "given": "Garfield",
+        "surname": "Hollow",
+        "display": "Garfield Hollow"
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1912-06-25",
+        "precision": "day",
+        "place": "Penzance, CON, England",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "1989-04",
+        "precision": "month",
+        "place": "Sefton South, Lancashire (Merseyside), England",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1912-1989",
+      "tags": [
+        "line:scott-wearne"
+      ],
+      "sources": [
+        "src-ew-death-index-garfield",
+        "src-hollow-study-p337",
+        "src-marriage-hollow-wearne-1932"
+      ]
+    },
+    {
+      "id": "vera-scott",
+      "name": {
+        "given": "Vera",
+        "surname": "Scott",
+        "display": "Vera Scott (Hollow by marriage)"
+      },
+      "sex": "F",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:scott-wearne"
+      ],
+      "sources": [
+        "src-hollow-study-p337"
+      ]
+    },
+    {
+      "id": "henry-wearne",
+      "name": {
+        "given": "Henry",
+        "surname": "Wearne",
+        "display": "Henry Wearne"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1890",
+        "place": "Cornwall, England (line)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "lifeSpan": "~1890-",
+      "tags": [
+        "line:scott-wearne"
+      ],
+      "sources": [
+        "src-hollow-study-p426"
+      ]
+    },
+    {
+      "id": "nellie-toman-nankervis",
+      "name": {
+        "given": "Nellie",
+        "middle": "Toman",
+        "surname": "Nankervis",
+        "display": "Nellie Toman Nankervis"
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1894",
+        "place": "Cornwall, England",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "lifeSpan": "~1894-",
+      "tags": [
+        "line:scott-wearne"
+      ],
+      "sources": [
+        "src-hollow-study-p426"
+      ]
+    },
+    {
+      "id": "lily-locatelli",
+      "name": {
+        "given": "Lily",
+        "surname": "Locatelli",
+        "display": "Lily Locatelli"
+      },
+      "sex": "F",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:scott-wearne"
+      ],
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ]
+    },
+    {
+      "id": "edith-scott",
+      "name": {
+        "given": "Edith",
+        "surname": "Scott",
+        "display": "Edith Scott"
+      },
+      "sex": "F",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:scott-wearne"
+      ],
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ]
+    },
+    {
+      "id": "terry-mcmahan",
+      "name": {
+        "given": "Terry",
+        "surname": "McMahan",
+        "display": "Terry McMahan"
+      },
+      "sex": "U",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:scott-wearne"
+      ],
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ]
+    },
+    {
+      "id": "wesley-n-day",
+      "name": {
+        "given": "Wesley",
+        "middle": "N.",
+        "surname": "Day",
+        "display": "Wesley N. Day",
+        "aliases": [
+          "Wesley Day"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": "1930-12-16",
+        "precision": "day",
+        "place": "Quincy, CA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2004-01-27",
+        "precision": "day",
+        "place": "Escalon, CA",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1930-2004",
+      "occupation": "propane business 45+ years; last manager Campora Propane, Stockton; retired Nov 1999; GVHS class of 1949",
+      "tags": [
+        "line:wesley-day",
+        "unreconciled-root"
+      ],
+      "sources": [
+        "src-union-obit-wesley-2004",
+        "src-census-1950-hancock"
+      ]
+    },
+    {
+      "id": "george-day-wesley-father",
+      "name": {
+        "given": "George",
+        "surname": "Day",
+        "display": "George Day (Wesley's father)"
+      },
+      "sex": "M",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:wesley-day",
+        "unreconciled-root"
+      ],
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ]
+    },
+    {
+      "id": "nellie-may-thompkins",
+      "name": {
+        "given": "Nellie",
+        "middle": "May",
+        "surname": "Thompkins",
+        "display": "Nellie May Thompkins (Hancock)",
+        "aliases": [
+          "Nellie Hancock",
+          "Nellie M. Hancock",
+          "Melbie/Nellie M. (1950 census handwriting)"
+        ],
+        "surnameCurrent": "Hancock",
+        "formerSurnames": [
+          "Day",
+          "Thompkins"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1910-05-23",
+        "precision": "day",
+        "place": "\"Sloate\" (obit spelling; likely Sloat, Placer Co., CA — transcription uncertain)",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2006-06-27",
+        "precision": "day",
+        "place": "Grass Valley, CA",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1910-2006",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-union-obit-nellie-hancock-2006",
+        "src-union-obit-wesley-2004",
+        "src-census-1950-hancock"
+      ]
+    },
+    {
+      "id": "john-thompkins",
+      "name": {
+        "given": "John",
+        "surname": "Thompkins",
+        "display": "John Thompkins"
+      },
+      "sex": "M",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-union-obit-nellie-hancock-2006"
+      ]
+    },
+    {
+      "id": "amanda-thompkins",
+      "name": {
+        "given": "Amanda",
+        "surname": "Thompkins",
+        "display": "Amanda Thompkins"
+      },
+      "sex": "F",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-union-obit-nellie-hancock-2006"
+      ]
+    },
+    {
+      "id": "leslie-h-hancock",
+      "name": {
+        "given": "Leslie",
+        "middle": "H.",
+        "surname": "Hancock",
+        "display": "Leslie H. Hancock"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1913",
+        "place": "California (1950 census)",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": "1982",
+        "precision": "year",
+        "place": null,
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "~1913-1982",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-census-1950-hancock",
+        "src-union-obit-nellie-hancock-2006"
+      ]
+    },
+    {
+      "id": "melford-r-hancock",
+      "name": {
+        "given": "Melford",
+        "middle": "R.",
+        "surname": "Hancock",
+        "display": "Melford R. Hancock",
+        "aliases": [
+          "Mel Hancock"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1935",
+        "place": "California (1950 census)",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": "1993",
+        "precision": "year",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "~1935-1993",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-census-1950-hancock",
+        "src-union-obit-nellie-hancock-2006",
+        "src-union-obit-wesley-2004"
+      ]
+    },
+    {
+      "id": "sharon-l-hancock",
+      "name": {
+        "given": "Sharon",
+        "middle": "L.",
+        "surname": "Hancock",
+        "display": "Sharon L. Hancock (Linhart)",
+        "aliases": [
+          "Sharon Linhart",
+          "Sharon Linhardt"
+        ],
+        "surnameCurrent": "Linhart",
+        "formerSurnames": [
+          "Hancock"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1942",
+        "place": "California (1950 census)",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": "1991",
+        "precision": "year",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "~1942-1991",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-census-1950-hancock",
+        "src-union-obit-nellie-hancock-2006",
+        "src-union-obit-wesley-2004"
+      ]
+    },
+    {
+      "id": "jimzy-ann-barry",
+      "name": {
+        "given": "Jimzy",
+        "middle": "Ann",
+        "surname": "Barry",
+        "display": "Jimzy Ann Barry (Day)",
+        "aliases": [
+          "Jimzy Day",
+          "Jimzy Ann Barry Day"
+        ],
+        "surnameCurrent": "Day",
+        "surnameMaiden": "Barry"
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1936-02-19",
+        "precision": "day",
+        "place": "Nevada City, CA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2009-03-06",
+        "precision": "day",
+        "place": "Escalon, CA",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1936-2009",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-union-obit-jimzy-2009",
+        "src-union-obit-wesley-2004"
+      ]
+    },
+    {
+      "id": "james-barry",
+      "name": {
+        "given": "James",
+        "surname": "Barry",
+        "display": "James Barry"
+      },
+      "sex": "M",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-union-obit-jimzy-2009"
+      ]
+    },
+    {
+      "id": "marguerite-gebhardt",
+      "name": {
+        "given": "Marguerite",
+        "surname": "Gebhardt",
+        "display": "Marguerite Gebhardt (Barry)",
+        "aliases": [
+          "Marguerite Gebhardt Barry"
+        ],
+        "surnameCurrent": "Barry",
+        "surnameMaiden": "Gebhardt"
+      },
+      "sex": "F",
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-union-obit-jimzy-2009"
+      ]
+    },
+    {
+      "id": "larry-day-wesley-line",
+      "name": {
+        "given": "Larry",
+        "surname": "Day",
+        "display": "Larry Day (son of Wesley — NOT Larry Alan Day)"
+      },
+      "sex": "M",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:wesley-day",
+        "namesake-collision"
+      ],
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ]
+    },
+    {
+      "id": "leslie-day-corbin",
+      "name": {
+        "given": "Leslie",
+        "surname": "Day",
+        "display": "Leslie Day (Corbin)",
+        "aliases": [
+          "Leslie Corbin"
+        ],
+        "surnameCurrent": "Corbin",
+        "surnameMaiden": "Day"
+      },
+      "sex": "F",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ]
+    },
+    {
+      "id": "jimzy-day-johnson",
+      "name": {
+        "given": "Jimzy",
+        "surname": "Day",
+        "display": "Jimzy Day (Johnson)",
+        "aliases": [
+          "Jimzy Johnson"
+        ],
+        "surnameCurrent": "Johnson",
+        "surnameMaiden": "Day"
+      },
+      "sex": "F",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ]
+    },
+    {
+      "id": "john-day-westfir",
+      "name": {
+        "given": "John",
+        "surname": "Day",
+        "display": "John Day (Westfir, OR)"
+      },
+      "sex": "M",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ]
+    },
+    {
+      "id": "guy-day-roseville",
+      "name": {
+        "given": "Guy",
+        "surname": "Day",
+        "display": "Guy Day (Roseville)"
+      },
+      "sex": "M",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:wesley-day"
+      ],
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ]
+    },
+    {
+      "id": "byron-martin",
+      "name": {
+        "given": "Byron",
+        "surname": "Martin",
+        "display": "Byron Martin"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1929-1932",
+        "place": "likely Kings Co., CA area (not proven)",
+        "confidence": "PROBABLE"
+      },
+      "death": {
+        "date": "2019",
+        "precision": "year",
+        "place": "Lemoore, CA area (obit not found; place from family residence, not a death record)",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "~1930-2019",
+      "occupation": "farming / mail-route partner per Phyllis obit; Lemoore scoutmaster (Sentinel 'Looking Back', era of the clipping not recovered)",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026",
+        "src-hanford-sentinel-byron-scout"
+      ]
+    },
+    {
+      "id": "phyllis-eleanor-zink",
+      "name": {
+        "given": "Phyllis",
+        "middle": "Eleanor",
+        "surname": "Zink",
+        "display": "Phyllis Eleanor Zink (Martin)",
+        "aliases": [
+          "Phyllis Martin",
+          "Phillis Martin (Steven's spelling; records say Phyllis)"
+        ],
+        "surnameCurrent": "Martin",
+        "surnameMaiden": "Zink"
+      },
+      "sex": "F",
+      "birth": {
+        "date": "1933-03-06",
+        "precision": "day",
+        "place": "Hanford, Kings Co., CA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2026-03-25",
+        "precision": "day",
+        "place": "Lemoore, CA area (early morning; county not restated in the obit)",
+        "confidence": "CONFIRMED",
+        "disposition": "graveside Lemoore Cemetery, 2 Apr 2026, 10:00; reception Masonic Lodge 255, 647 W Bush St, Lemoore"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1933-2026",
+      "living": false,
+      "occupation": "USPS rural mail carrier 30+ years, Island District, Kings Co.",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "joan-martin-fee",
+      "name": {
+        "given": "Joan",
+        "surname": "Martin",
+        "display": "Joan Martin (Fee)",
+        "aliases": [
+          "Joan Fee"
+        ],
+        "surnameCurrent": "Fee",
+        "surnameMaiden": "Martin"
+      },
+      "sex": "F",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "david-martin",
+      "name": {
+        "given": "David",
+        "surname": "Martin",
+        "display": "David Martin"
+      },
+      "sex": "M",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "nicki-martin",
+      "name": {
+        "given": "Nicki",
+        "surname": "Martin",
+        "display": "Nicki Martin",
+        "aliases": [
+          "Nicki (maiden name NOT-FOUND)"
+        ]
+      },
+      "sex": "F",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "justin-martin",
+      "name": {
+        "given": "Justin",
+        "surname": "Martin",
+        "display": "Justin Martin"
+      },
+      "sex": "M",
+      "living": true,
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "brandon-martin",
+      "name": {
+        "given": "Brandon",
+        "surname": "Martin",
+        "display": "Brandon Martin"
+      },
+      "sex": "M",
+      "living": true,
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "zink-great-grandfather-hanford",
+      "name": {
+        "given": null,
+        "surname": null,
+        "display": "Great-grandfather (Hanford first city council — name NOT-FOUND)"
+      },
+      "sex": "M",
+      "confidence": "CANDIDATE",
+      "tags": [
+        "line:martin-zink",
+        "stub"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "edward-martin-lemoore",
+      "name": {
+        "given": "Edward",
+        "surname": "Martin",
+        "display": "Edward Martin (Lemoore 1950 — RULED OUT as Nancy's father)"
+      },
+      "sex": "M",
+      "status": "ruled-out",
+      "ruledOutReason": "1950 Lemoore ED 16-45 household (Edward ~41 b. Colorado, wife Virginia ~31 b. California, children Julieth, Nancy, Timothy). Steven confirmed Nancy's parents are Byron Martin and Phyllis Zink. No Byron in this household. Grandparent hypothesis (Byron as an absent older son) is unsupported. The child 'Nancy' here is a namesake, not Nancy Joyce Martin.",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1909",
+        "place": "Colorado",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "RULED-OUT",
+      "tags": [
+        "line:martin-zink",
+        "ruled-out"
+      ],
+      "sources": [
+        "src-census-1950-edward-martin"
+      ]
+    },
+    {
+      "id": "virginia-martin-lemoore",
+      "name": {
+        "given": "Virginia",
+        "surname": "Martin",
+        "display": "Virginia Martin (Lemoore 1950 — RULED OUT as Nancy's mother)"
+      },
+      "sex": "F",
+      "status": "ruled-out",
+      "ruledOutReason": "Wife in the Edward Martin 1950 Lemoore household. Not Phyllis Eleanor Zink. Ruled out as Nancy Joyce Martin's mother.",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1919",
+        "place": "California",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "RULED-OUT",
+      "tags": [
+        "line:martin-zink",
+        "ruled-out"
+      ],
+      "sources": [
+        "src-census-1950-edward-martin"
+      ]
+    },
+    {
+      "id": "lawrence-alma-day",
+      "name": {
+        "given": "Lawrence",
+        "middle": "Alma",
+        "surname": "Day",
+        "display": "Lawrence Alma Day (RULED OUT — not Larry Alan Day)"
+      },
+      "sex": "M",
+      "status": "ruled-out",
+      "ruledOutReason": "CA Death Index candidate (b. 18 Sep 1951 Salt Lake City, d. 8 Oct 1981 Los Angeles) once tested as Larry Alan Day. FamilySearch KW87-9VW gives different parents (Legrand Ernest Day + Ulla-Britt Duvander, PROBABLE/tree-only), no spouse Nancy, no sons. Middle name Alma ≠ Alan. Killed as a working identification. Not linked to this tree.",
+      "birth": {
+        "date": "1951-09-18",
+        "precision": "day",
+        "place": "Salt Lake City, Salt Lake Co., UT",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "1981-10-08",
+        "precision": "day",
+        "place": "Los Angeles, CA",
+        "confidence": "CONFIRMED",
+        "disposition": "buried Los Angeles (cemetery not named on the FamilySearch page)"
+      },
+      "confidence": "RULED-OUT",
+      "lifeSpan": "1951-1981",
+      "tags": [
+        "ruled-out"
+      ],
+      "sources": [
+        "src-ca-death-index-lawrence-alma",
+        "src-fs-lawrence-alma-kw87"
+      ]
+    },
+    {
+      "id": "bel-marie-day",
+      "name": {
+        "display": "Bel Marie Day",
+        "given": "Bel",
+        "middle": "Marie",
+        "surnameCurrent": "Day",
+        "surnameLegal": "StJohn",
+        "surnameMaiden": "StJohn",
+        "formerSurnames": [
+          "StJohn"
+        ],
+        "aliases": [
+          "Bel St. John Day",
+          "Bel St. John",
+          "Bel M Stjohn",
+          "Bel S Day (broker error)",
+          "Bel Marie StJohn (birth name)"
+        ]
+      },
+      "sex": "F",
+      "living": true,
+      "birth": {
+        "date": "1984",
+        "precision": "year",
+        "place": "likely Sikeston, MO area (unverified)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "~1984-",
+      "occupation": "Landscape architect, RLA/PLA, ASLA, AICP, LEED AP; Purdue BSLA 2008; Bradley Site Design associate principal; Potomac ASLA president 2026-27",
+      "tags": [
+        "line:stjohn",
+        "living"
+      ],
+      "sources": [
+        "src-mcmikle-obit-sandy-2026",
+        "src-interview-steven-2026-12-22",
+        "src-bel-dossier"
+      ]
+    },
+    {
+      "id": "leonard-kent-stjohn",
+      "name": {
+        "given": "Leonard",
+        "middle": "Kent",
+        "surname": "St. John",
+        "display": "Leonard Kent \"Sandy\" St. John",
+        "aliases": [
+          "Sandy St. John",
+          "Leonard StJohn"
+        ]
+      },
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1952-10-10",
+        "precision": "day",
+        "place": "Weymouth, MA",
+        "confidence": "CONFIRMED"
+      },
+      "death": {
+        "date": "2026-02-07",
+        "precision": "day",
+        "place": "Charleston, MO (at home)",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "1952-2026",
+      "occupation": "agricultural tire representative, Raben Tire, 34 years; retired 2019. Malden High School.",
+      "tags": [
+        "line:stjohn"
+      ],
+      "sources": [
+        "src-mcmikle-obit-sandy-2026"
+      ]
+    },
+    {
+      "id": "elizabeth-freebairn",
+      "name": {
+        "given": "Elizabeth",
+        "surname": "Freebairn",
+        "display": "Dr. Elizabeth Freebairn (St. John)",
+        "aliases": [
+          "Elizabeth St. John",
+          "Dr. Elizabeth St. John"
+        ],
+        "surnameCurrent": "St. John",
+        "surnameMaiden": "Freebairn"
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "PROBABLE",
+      "tags": [
+        "line:stjohn"
+      ],
+      "occupation": "DVM (veterinarian, not an MD — Steven correction). PetMedicus lists an Elizabeth St John among Sikeston, MO vets.",
+      "sources": [
+        "src-mcmikle-obit-sandy-2026",
+        "src-interview-steven-2026-12-22",
+        "src-petmedicus-elizabeth"
+      ]
+    },
+    {
+      "id": "floyd-stjohn",
+      "name": {
+        "given": "Floyd",
+        "surname": "St. John",
+        "display": "Floyd St. John"
+      },
+      "sex": "M",
+      "living": false,
+      "death": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:stjohn"
+      ],
+      "sources": [
+        "src-mcmikle-obit-sandy-2026"
+      ]
+    },
+    {
+      "id": "mary-stjohn",
+      "name": {
+        "given": "Mary",
+        "surname": "St. John",
+        "display": "Mary St. John"
+      },
+      "sex": "F",
+      "living": false,
+      "death": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:stjohn"
+      ],
+      "sources": [
+        "src-mcmikle-obit-sandy-2026"
+      ]
+    },
+    {
+      "id": "leonard-stjohn-brother",
+      "name": {
+        "display": "Brother of Leonard Kent St. John (name NOT-FOUND)"
+      },
+      "sex": "M",
+      "living": false,
+      "death": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:stjohn",
+        "stub"
+      ],
+      "sources": [
+        "src-mcmikle-obit-sandy-2026"
+      ]
+    },
+    {
+      "id": "emmaline-grace-day",
+      "name": {
+        "given": "Emmaline",
+        "middle": "Grace",
+        "surname": "Day",
+        "display": "Emmaline Grace Day"
+      },
+      "sex": "F",
+      "living": true,
+      "birth": {
+        "date": "2015",
+        "precision": "year",
+        "place": null,
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "lifeSpan": "2015-",
+      "tags": [
+        "line:stjohn",
+        "living",
+        "minor"
+      ],
+      "sources": [
+        "src-interview-steven-2026-12-22",
+        "src-mcmikle-obit-sandy-2026",
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "elizabeth-ggc",
+      "name": {
+        "given": "Elizabeth",
+        "display": "Elizabeth (great-grandchild of Phyllis; surname NOT-FOUND)"
+      },
+      "sex": "F",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink",
+        "living",
+        "stub",
+        "unmapped-parent"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "jonathan-ggc",
+      "name": {
+        "given": "Jonathan",
+        "display": "Jonathan (great-grandchild of Phyllis; surname NOT-FOUND)"
+      },
+      "sex": "M",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink",
+        "living",
+        "stub",
+        "unmapped-parent"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "naomi-ggc",
+      "name": {
+        "given": "Naomi",
+        "display": "Naomi (great-grandchild of Phyllis; surname NOT-FOUND)"
+      },
+      "sex": "F",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink",
+        "living",
+        "stub",
+        "unmapped-parent"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "samuel-ggc",
+      "name": {
+        "given": "Samuel",
+        "display": "Samuel (great-grandchild of Phyllis; surname NOT-FOUND)"
+      },
+      "sex": "M",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink",
+        "living",
+        "stub",
+        "unmapped-parent"
+      ],
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    }
+  ]
+}

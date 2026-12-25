@@ -1,0 +1,1398 @@
+{
+  "_meta": {
+    "privacy": "public",
+    "generated": "2026-12-25",
+    "note": "Living birth dates are year only. Open questions and research notes are omitted."
+  },
+  "relationships": [
+    {
+      "id": "rel-larry-nancy-spouse",
+      "type": "spouse",
+      "from": "larry-alan-day",
+      "to": "nancy-joyce-martin",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1975",
+        "precision": "year",
+        "place": "Kings Co., CA",
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-fs-ks-marriage-1975",
+        "src-or-death-index"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-larry-christopher-pc",
+      "type": "parent-child",
+      "from": "larry-alan-day",
+      "to": "christopher-alan-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-larry-nathan-pc",
+      "type": "parent-child",
+      "from": "larry-alan-day",
+      "to": "nathan-john-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-larry-steven-pc",
+      "type": "parent-child",
+      "from": "larry-alan-day",
+      "to": "steven-patrick-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-steven-jenny-spouse",
+      "type": "spouse",
+      "from": "steven-patrick-day",
+      "to": "jenny-day",
+      "confidence": "PROBABLE",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "ended-unknown",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "pre-Sept-2006 per Joyce obit",
+          "~2014 per Steven's initial note (later attributed to Bel's marriage)"
+        ],
+        "resolution": "Steven's note was Bel's marriage; Jenny edge is the ex-wife per Steven decision 2026-12-24, date carried as openQuestion."
+      }
+    },
+    {
+      "id": "rel-leoedgar-joyce-spouse",
+      "type": "spouse",
+      "from": "leo-edgar-day",
+      "to": "ellen-joyce-scott",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1952-08-02",
+        "precision": "day",
+        "place": "Grass Valley, Nevada Co., CA",
+        "status": "divorced",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-ks-marriage-1952"
+      ],
+      "conflict": {
+        "status": "resolved",
+        "variants": [
+          "1950 Navy census index says 'Divorced' (actually numeral 5 misread)",
+          "license says Never Married"
+        ],
+        "resolution": "prefer license for 1952 status; divorce between 1953 and 2004 per Steven + obit silence"
+      }
+    },
+    {
+      "id": "rel-leoedgar-claudia-spouse",
+      "type": "spouse",
+      "from": "leo-edgar-day",
+      "to": "claudia-marguerite-day",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-obit-hickory-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leoedgar-larry-father",
+      "type": "parent-child",
+      "from": "leo-edgar-day",
+      "to": "larry-alan-day",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-fs-birth-index-larry",
+        "src-ks-marriage-1952",
+        "src-union-obit-joyce-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-joyce-larry-mother",
+      "type": "parent-child",
+      "from": "ellen-joyce-scott",
+      "to": "larry-alan-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leoedgar-ella-pc",
+      "type": "parent-child",
+      "from": "leo-edgar-day",
+      "to": "ella-strode",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "weak",
+      "sources": [
+        "src-obit-hickory-2004"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "daughter of Leo+Claudia (Steven's elimination logic)",
+          "Claudia's child from another relationship"
+        ],
+        "resolution": null
+      }
+    },
+    {
+      "id": "rel-claudia-ella-pc",
+      "type": "parent-child",
+      "from": "claudia-marguerite-day",
+      "to": "ella-strode",
+      "role": "mother",
+      "confidence": "CANDIDATE",
+      "sources": [
+        "src-obit-hickory-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leosr-thelma-spouse",
+      "type": "spouse",
+      "from": "leo-day-sr",
+      "to": "thelma-myra-thompson",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "marriage": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1929-1930 (tree 'about 1929'; 1930 census age-at-first-marriage 17 + already married in April → early 1930)",
+        "place": "California",
+        "status": "married",
+        "confidence": "PROBABLE"
+      },
+      "sources": [
+        "src-census-1930-sonoma",
+        "src-census-1950-oregon",
+        "src-or-death-index-leosr",
+        "src-wikitree-day-20107"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-thelma-ewald-spouse",
+      "type": "spouse",
+      "from": "thelma-myra-thompson",
+      "to": "ewald-otto-zimmerman",
+      "confidence": "PROBABLE",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-ssdi-73659270",
+        "src-wikitree-thompson-80923"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "married Ewald (SSDI surname + marker)",
+          "published person: m. 1940 Vernus L. Hoskins (0 sources)"
+        ],
+        "resolution": null
+      }
+    },
+    {
+      "id": "rel-joseph-minnie-spouse",
+      "type": "spouse",
+      "from": "joseph-w-day",
+      "to": "minnie-bell-long",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1905-12-23",
+        "precision": "day",
+        "place": "Hood Co., TX",
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-tx-marriage-1905"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-joseph-leosr-pc",
+      "type": "parent-child",
+      "from": "joseph-w-day",
+      "to": "leo-day-sr",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-or-death-index-leosr",
+        "src-census-1930-centerview",
+        "src-census-1920-johnson"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-minnie-leosr-pc",
+      "type": "parent-child",
+      "from": "minnie-bell-long",
+      "to": "leo-day-sr",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-or-death-index-leosr",
+        "src-tx-birth-index-minnie",
+        "src-census-1930-centerview"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "Minnie Bell Long (TX birth index)",
+          "Maryniebelle (OR death index)"
+        ],
+        "resolution": null
+      }
+    },
+    {
+      "id": "rel-edgar-thelma-pc",
+      "type": "parent-child",
+      "from": "edgar-tate-thompson",
+      "to": "thelma-myra-thompson",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "weak",
+      "sources": [
+        "src-ssa-app-thelma",
+        "src-census-1920-ukiah",
+        "src-wikitree-thompson-80913"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-louella-thelma-pc",
+      "type": "parent-child",
+      "from": "louella-dennie-wilson-ennis",
+      "to": "thelma-myra-thompson",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "weak",
+      "sources": [
+        "src-ssa-app-thelma",
+        "src-census-1920-ukiah",
+        "src-wikitree-wilson-102088"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "Wilson (tree)",
+          "Ennis (SSA app)"
+        ],
+        "resolution": null
+      }
+    },
+    {
+      "id": "rel-edgar-louella-spouse",
+      "type": "spouse",
+      "from": "edgar-tate-thompson",
+      "to": "louella-dennie-wilson-ennis",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1920-ukiah"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-thelma-raymond-sibling",
+      "type": "sibling",
+      "from": "thelma-myra-thompson",
+      "to": "raymond-thompson",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1920-ukiah"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leosr-patrick-pc",
+      "type": "parent-child",
+      "from": "leo-day-sr",
+      "to": "patrick-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-obit-1950-leosr",
+        "src-census-1940-napa",
+        "src-census-1950-oregon"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leosr-kittylou-pc",
+      "type": "parent-child",
+      "from": "leo-day-sr",
+      "to": "kitty-lou-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1940-napa",
+        "src-obit-1950-leosr",
+        "src-obit-hickory-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leosr-peggylee-pc",
+      "type": "parent-child",
+      "from": "leo-day-sr",
+      "to": "peggy-lee-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-obit-1950-leosr",
+        "src-census-1950-oregon",
+        "src-ca-birth-index-peggy"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leosr-michaelj-pc",
+      "type": "parent-child",
+      "from": "leo-day-sr",
+      "to": "michael-joseph-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-oregon",
+        "src-obit-1950-leosr",
+        "src-ca-birth-index-michael"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "obit 'Joseph Day'",
+          "censuses/birth index 'Michael Joseph Day'"
+        ],
+        "resolution": null
+      }
+    },
+    {
+      "id": "rel-thelma-patrick-pc",
+      "type": "parent-child",
+      "from": "thelma-myra-thompson",
+      "to": "patrick-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1940-napa",
+        "src-census-1950-oregon",
+        "src-ca-birth-index-patrick"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-thelma-kittylou-pc",
+      "type": "parent-child",
+      "from": "thelma-myra-thompson",
+      "to": "kitty-lou-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1940-napa"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-thelma-peggylee-pc",
+      "type": "parent-child",
+      "from": "thelma-myra-thompson",
+      "to": "peggy-lee-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-oregon",
+        "src-ca-birth-index-peggy"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-thelma-michaelj-pc",
+      "type": "parent-child",
+      "from": "thelma-myra-thompson",
+      "to": "michael-joseph-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-oregon",
+        "src-ca-birth-index-michael"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-patrick-kittylou-sibling",
+      "type": "sibling",
+      "from": "patrick-day",
+      "to": "kitty-lou-day",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1940-napa",
+        "src-obit-1950-leosr"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-kittylou-peggylee-sibling",
+      "type": "sibling",
+      "from": "kitty-lou-day",
+      "to": "peggy-lee-day",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-obit-1950-leosr"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-peggylee-michaelj-sibling",
+      "type": "sibling",
+      "from": "peggy-lee-day",
+      "to": "michael-joseph-day",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-oregon",
+        "src-obit-1950-leosr"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-kittylou-selby-spouse",
+      "type": "spouse",
+      "from": "kitty-lou-day",
+      "to": "michael-a-selby",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1978",
+        "precision": "year",
+        "place": "Washington (WA DOH Marriage Index)",
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-wa-marriage-index-selby"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "1950 obit: 'Mrs. Kitty Lou Day Marks' (→ surname Marks)",
+          "1978 marriage index: Kitty L Felton (→ surname Felton)"
+        ],
+        "resolution": "chain Day→Marks→?→Felton→Selby possible, or obit error; unresolved"
+      }
+    },
+    {
+      "id": "rel-peggylee-forslund-spouse",
+      "type": "spouse",
+      "from": "peggy-lee-day",
+      "to": "laurence-s-forslund",
+      "confidence": "CANDIDATE",
+      "marriage": {
+        "date": "1974",
+        "precision": "year",
+        "place": "Sacramento, CA",
+        "status": "married",
+        "confidence": "CANDIDATE"
+      },
+      "sources": [
+        "src-ca-marriage-1974-forslund"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-michaelj-cline-spouse",
+      "type": "spouse",
+      "from": "michael-joseph-day",
+      "to": "helen-l-cline",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1969-08-07",
+        "precision": "day",
+        "place": "Reno, Washoe Co., NV",
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-nv-marriage-1969-cline"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-melly-georgef-spouse",
+      "type": "spouse",
+      "from": "melly-toman-wearne",
+      "to": "george-f-scott",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1939-01",
+        "precision": "month",
+        "place": "Reno, NV",
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-obit-union-georgef-2004",
+        "src-census-1950-scott-household"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-melly-garfield-spouse",
+      "type": "spouse",
+      "from": "melly-toman-wearne",
+      "to": "garfield-hollow",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1932-09-11",
+        "precision": "day",
+        "place": "Grass Valley, NV Co., CA",
+        "status": "ended-unknown",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-marriage-hollow-wearne-1932",
+        "src-census-1950-scott-household",
+        "src-hollow-study-p337"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-garfield-vera-spouse",
+      "type": "spouse",
+      "from": "garfield-hollow",
+      "to": "vera-scott",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1940-09-28",
+        "precision": "day",
+        "place": "Ormskirk, Lancashire, England",
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-hollow-study-p337"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-henry-nellie-spouse",
+      "type": "spouse",
+      "from": "henry-wearne",
+      "to": "nellie-toman-nankervis",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-hollow-study-p426",
+        "src-fg-index-melly"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-henry-melly-pc",
+      "type": "parent-child",
+      "from": "henry-wearne",
+      "to": "melly-toman-wearne",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-hollow-study-p426",
+        "src-fg-index-melly"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-nellie-melly-pc",
+      "type": "parent-child",
+      "from": "nellie-toman-nankervis",
+      "to": "melly-toman-wearne",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-hollow-study-p426",
+        "src-fg-index-melly"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-georgef-joyce-pc",
+      "type": "parent-child",
+      "from": "george-f-scott",
+      "to": "ellen-joyce-scott",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-joyce-2006",
+        "src-ks-marriage-1952",
+        "src-census-1950-scott-household"
+      ],
+      "conflict": {
+        "status": "resolved",
+        "variants": [
+          "SUMMARY called George 'stepfather' (married Melly 1939, Joyce b. 1933)",
+          "Joyce's obit + 1952 license name George as her father"
+        ],
+        "resolution": "modeled per obit/license with stepfather-dynamic note (INVENTORY §C decision)"
+      }
+    },
+    {
+      "id": "rel-melly-joyce-pc",
+      "type": "parent-child",
+      "from": "melly-toman-wearne",
+      "to": "ellen-joyce-scott",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-fs-birth-index-joyce-hollow",
+        "src-union-obit-joyce-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-georgef-lily-sibling-candidate",
+      "type": "sibling",
+      "from": "lily-locatelli",
+      "to": "george-f-scott",
+      "confidence": "CANDIDATE",
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "sibling of George F. Scott",
+          "sibling of Melly Wearne (e.g. via a Wearne sibling)"
+        ],
+        "resolution": null
+      }
+    },
+    {
+      "id": "rel-edith-joyce-aunt",
+      "type": "sibling",
+      "from": "edith-scott",
+      "to": "george-f-scott",
+      "confidence": "CANDIDATE",
+      "sources": [
+        "src-union-obit-joyce-2006"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "sibling of George F. Scott",
+          "sibling of Melly Wearne"
+        ],
+        "resolution": null
+      }
+    },
+    {
+      "id": "rel-melly-garfield-joyce-pc-note",
+      "type": "parent-child",
+      "from": "garfield-hollow",
+      "to": "ellen-joyce-scott",
+      "role": "father",
+      "confidence": "CANDIDATE",
+      "sources": [
+        "src-fs-birth-index-joyce-hollow",
+        "src-marriage-hollow-wearne-1932",
+        "src-union-obit-joyce-2006"
+      ],
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "biological father = Garfield Hollow (mother married to Garfield at birth; birth surname Hollow)",
+          "legal/social father = George F. Scott (obit + 1952 license + 1950 census)"
+        ],
+        "resolution": "unresolved — no adoption/court record found"
+      }
+    },
+    {
+      "id": "rel-george-nellie-spouse",
+      "type": "spouse",
+      "from": "george-day-wesley-father",
+      "to": "nellie-may-thompkins",
+      "confidence": "PROBABLE",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "ended-unknown",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-nellie-leslie-spouse",
+      "type": "spouse",
+      "from": "nellie-may-thompkins",
+      "to": "leslie-h-hancock",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN",
+        "place": "unknown; he d. 1982"
+      },
+      "sources": [
+        "src-union-obit-nellie-hancock-2006",
+        "src-census-1950-hancock"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-george-wesley-pc",
+      "type": "parent-child",
+      "from": "george-day-wesley-father",
+      "to": "wesley-n-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-nellie-wesley-pc",
+      "type": "parent-child",
+      "from": "nellie-may-thompkins",
+      "to": "wesley-n-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004",
+        "src-union-obit-nellie-hancock-2006",
+        "src-census-1950-hancock"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leslie-wesley-step",
+      "type": "step-parent-child",
+      "from": "leslie-h-hancock",
+      "to": "wesley-n-day",
+      "role": "stepfather",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-hancock",
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-john-nellie-pc",
+      "type": "parent-child",
+      "from": "john-thompkins",
+      "to": "nellie-may-thompkins",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-nellie-hancock-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-amanda-nellie-pc",
+      "type": "parent-child",
+      "from": "amanda-thompkins",
+      "to": "nellie-may-thompkins",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-nellie-hancock-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-john-amanda-spouse",
+      "type": "spouse",
+      "from": "john-thompkins",
+      "to": "amanda-thompkins",
+      "confidence": "PROBABLE",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-union-obit-nellie-hancock-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leslie-melford-pc",
+      "type": "parent-child",
+      "from": "leslie-h-hancock",
+      "to": "melford-r-hancock",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-hancock",
+        "src-union-obit-nellie-hancock-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-nellie-melford-pc",
+      "type": "parent-child",
+      "from": "nellie-may-thompkins",
+      "to": "melford-r-hancock",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-nellie-hancock-2006",
+        "src-census-1950-hancock"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leslie-sharon-pc",
+      "type": "parent-child",
+      "from": "leslie-h-hancock",
+      "to": "sharon-l-hancock",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-hancock",
+        "src-union-obit-nellie-hancock-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-nellie-sharon-pc",
+      "type": "parent-child",
+      "from": "nellie-may-thompkins",
+      "to": "sharon-l-hancock",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-nellie-hancock-2006"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-wesley-jimzy-spouse",
+      "type": "spouse",
+      "from": "wesley-n-day",
+      "to": "jimzy-ann-barry",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1951-03-03",
+        "precision": "day",
+        "place": "Nevada City, CA",
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-union-obit-wesley-2004",
+        "src-union-obit-jimzy-2009"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-james-jimzy-pc",
+      "type": "parent-child",
+      "from": "james-barry",
+      "to": "jimzy-ann-barry",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-jimzy-2009"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-marguerite-jimzy-pc",
+      "type": "parent-child",
+      "from": "marguerite-gebhardt",
+      "to": "jimzy-ann-barry",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-jimzy-2009"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-james-marguerite-spouse",
+      "type": "spouse",
+      "from": "james-barry",
+      "to": "marguerite-gebhardt",
+      "confidence": "PROBABLE",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-union-obit-jimzy-2009"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-wesley-larry-day-wesley-line-pc",
+      "type": "parent-child",
+      "from": "wesley-n-day",
+      "to": "larry-day-wesley-line",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-jimzy-larry-day-wesley-line-pc",
+      "type": "parent-child",
+      "from": "jimzy-ann-barry",
+      "to": "larry-day-wesley-line",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-wesley-leslie-day-corbin-pc",
+      "type": "parent-child",
+      "from": "wesley-n-day",
+      "to": "leslie-day-corbin",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-jimzy-leslie-day-corbin-pc",
+      "type": "parent-child",
+      "from": "jimzy-ann-barry",
+      "to": "leslie-day-corbin",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-wesley-jimzy-day-johnson-pc",
+      "type": "parent-child",
+      "from": "wesley-n-day",
+      "to": "jimzy-day-johnson",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-jimzy-jimzy-day-johnson-pc",
+      "type": "parent-child",
+      "from": "jimzy-ann-barry",
+      "to": "jimzy-day-johnson",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-wesley-john-day-westfir-pc",
+      "type": "parent-child",
+      "from": "wesley-n-day",
+      "to": "john-day-westfir",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-jimzy-john-day-westfir-pc",
+      "type": "parent-child",
+      "from": "jimzy-ann-barry",
+      "to": "john-day-westfir",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-wesley-guy-day-roseville-pc",
+      "type": "parent-child",
+      "from": "wesley-n-day",
+      "to": "guy-day-roseville",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-jimzy-guy-day-roseville-pc",
+      "type": "parent-child",
+      "from": "jimzy-ann-barry",
+      "to": "guy-day-roseville",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-byron-phyllis-spouse",
+      "type": "spouse",
+      "from": "byron-martin",
+      "to": "phyllis-eleanor-zink",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "1951-06-06",
+        "precision": "day",
+        "place": "First Baptist Church, D Street (Hanford or Lemoore — which town unresolved)",
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-phyllis-obit-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-byron-nancy-pc",
+      "type": "parent-child",
+      "from": "byron-martin",
+      "to": "nancy-joyce-martin",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-phyllis-obit-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-phyllis-nancy-pc",
+      "type": "parent-child",
+      "from": "phyllis-eleanor-zink",
+      "to": "nancy-joyce-martin",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-phyllis-obit-2026",
+        "src-ancestry-5247-5619909"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-byron-joan-pc",
+      "type": "parent-child",
+      "from": "byron-martin",
+      "to": "joan-martin-fee",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-phyllis-obit-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-phyllis-joan-pc",
+      "type": "parent-child",
+      "from": "phyllis-eleanor-zink",
+      "to": "joan-martin-fee",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-phyllis-obit-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-byron-david-pc",
+      "type": "parent-child",
+      "from": "byron-martin",
+      "to": "david-martin",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-phyllis-obit-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-phyllis-david-pc",
+      "type": "parent-child",
+      "from": "phyllis-eleanor-zink",
+      "to": "david-martin",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-phyllis-obit-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-david-nicki-spouse",
+      "type": "spouse",
+      "from": "david-martin",
+      "to": "nicki-martin",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-phyllis-obit-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-david-justin-pc",
+      "type": "parent-child",
+      "from": "david-martin",
+      "to": "justin-martin",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-phyllis-obit-2026"
+      ],
+      "conflict": null,
+      "strength": "weak"
+    },
+    {
+      "id": "rel-david-brandon-pc",
+      "type": "parent-child",
+      "from": "david-martin",
+      "to": "brandon-martin",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-phyllis-obit-2026"
+      ],
+      "conflict": null,
+      "strength": "weak"
+    },
+    {
+      "id": "rel-edward-virginia-spouse",
+      "type": "spouse",
+      "from": "edward-martin-lemoore",
+      "to": "virginia-martin-lemoore",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-census-1950-edward-martin"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-steven-bel-spouse",
+      "type": "spouse",
+      "from": "steven-patrick-day",
+      "to": "bel-marie-day",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": "2014-04-04",
+        "precision": "day",
+        "place": null,
+        "status": "married",
+        "confidence": "CONFIRMED"
+      },
+      "sources": [
+        "src-interview-steven-2026-12-22",
+        "src-mcmikle-obit-sandy-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leonard-bel-pc",
+      "type": "parent-child",
+      "from": "leonard-kent-stjohn",
+      "to": "bel-marie-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-mcmikle-obit-sandy-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-elizabeth-bel-pc",
+      "type": "parent-child",
+      "from": "elizabeth-freebairn",
+      "to": "bel-marie-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-mcmikle-obit-sandy-2026",
+        "src-interview-steven-2026-12-22"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-floyd-leonard-pc",
+      "type": "parent-child",
+      "from": "floyd-stjohn",
+      "to": "leonard-kent-stjohn",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-mcmikle-obit-sandy-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-mary-leonard-pc",
+      "type": "parent-child",
+      "from": "mary-stjohn",
+      "to": "leonard-kent-stjohn",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-mcmikle-obit-sandy-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-floyd-mary-spouse",
+      "type": "spouse",
+      "from": "floyd-stjohn",
+      "to": "mary-stjohn",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-mcmikle-obit-sandy-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leonard-elizabeth-spouse",
+      "type": "spouse",
+      "from": "leonard-kent-stjohn",
+      "to": "elizabeth-freebairn",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1982-1985",
+        "place": "met in Sikeston, MO (obit); marriage place NOT-FOUND",
+        "status": "divorced",
+        "confidence": "PROBABLE"
+      },
+      "sources": [
+        "src-mcmikle-obit-sandy-2026"
+      ],
+      "conflict": {
+        "variants": [
+          "Obit math (naive): 'wife of 38 years' in Feb 2026 read as marriage start ~1987-88.",
+          "RESOLVED (Steven, 2026-12-24): 38 years = marriage LENGTH ending at the divorce; divorce came a few years before the Feb 2026 death, so the marriage started ~1982-85. No conflict with Bel (married 2014)."
+        ],
+        "status": "resolved"
+      }
+    },
+    {
+      "id": "rel-leonard-brother-sibling",
+      "type": "sibling",
+      "from": "leonard-kent-stjohn",
+      "to": "leonard-stjohn-brother",
+      "role": "brother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-mcmikle-obit-sandy-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-steven-emmaline-pc",
+      "type": "parent-child",
+      "from": "steven-patrick-day",
+      "to": "emmaline-grace-day",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-interview-steven-2026-12-22",
+        "src-mcmikle-obit-sandy-2026"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-bel-emmaline-pc",
+      "type": "parent-child",
+      "from": "bel-marie-day",
+      "to": "emmaline-grace-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-interview-steven-2026-12-22",
+        "src-mcmikle-obit-sandy-2026",
+        "src-phyllis-obit-2026"
+      ],
+      "conflict": null
+    }
+  ]
+}

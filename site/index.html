@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day family tree</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="view-graph">
+  <header>
+    <h1>Day / StJohn family tree</h1>
+    <p>Click a person for the full record. Conflicts stay visible. Serve the repository root so <code>../data</code> and <code>../vendor</code> resolve.</p>
+  </header>
+  <div class="layout">
+    <aside>
+      <div class="search-wrap">
+        <label for="q">Search</label>
+        <input id="q" type="search" placeholder="Jump to a name" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="suggest" aria-expanded="false">
+        <ul id="suggest" hidden></ul>
+      </div>
+      <label for="branch">Branch</label>
+      <select id="branch">
+        <option value="all">All linked people</option>
+      </select>
+      <fieldset>
+        <legend>Relationships</legend>
+        <label><input class="relf" type="checkbox" value="marriage" checked> Marriage</label>
+        <label><input class="relf" type="checkbox" value="divorced" checked> Divorced</label>
+        <label><input class="relf" type="checkbox" value="parent" checked> Parent–child</label>
+        <label><input class="relf" type="checkbox" value="sibling" checked> Sibling</label>
+      </fieldset>
+      <div class="checks">
+        <label><input id="ruled" type="checkbox"> Show ruled-out candidates</label>
+        <label><input id="privacy" type="checkbox"> Public mode (living: year only)</label>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="swatch" style="border-top-style:solid"></i>confirmed</span>
+        <span><i class="swatch" style="border-top-style:dashed;border-top-color:#b8860b"></i>probable</span>
+        <span><i class="swatch" style="border-top-style:dotted"></i>candidate / tree-only</span>
+        <span><i class="swatch" style="border-top-style:solid;border-top-color:#a32020"></i>conflict</span>
+      </div>
+      <p id="status"></p>
+      <p id="error" hidden></p>
+      <div id="conflict-list"></div>
+      <div id="detail"><p class="muted">Select a person.</p></div>
+    </aside>
+    <div class="stage">
+      <div class="stage-bar">
+        <div class="views" role="group" aria-label="View">
+          <button type="button" id="view-graph" aria-pressed="true">Graph</button>
+          <button type="button" id="view-both" aria-pressed="false">Both</button>
+          <button type="button" id="view-timeline" aria-pressed="false">Timeline</button>
+        </div>
+        <label class="inline"><input id="tl-scope" type="checkbox"> Selected person only</label>
+      </div>
+      <main id="cy" role="img" aria-label="Family graph"></main>
+      <section id="timeline" hidden aria-live="polite"></section>
+    </div>
+  </div>
+  <script src="../vendor/cytoscape.min.js"></script>
+  <script src="../vendor/cytoscape-dagre.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

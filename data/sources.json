@@ -1,0 +1,445 @@
+{
+  "_meta": {
+    "privacy": "public",
+    "generated": "2026-12-25",
+    "note": "Living birth dates are year only. Open questions and research notes are omitted."
+  },
+  "sources": [
+    {
+      "id": "src-fs-vl6f-2tx",
+      "kind": "vital-index",
+      "citation": "FamilySearch birth index, Larry Alan Day, ARK VL6F-2TX",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-or-death-index",
+      "kind": "vital-index",
+      "citation": "Oregon death index — Larry Ala Day, 1984, Washington Co; cert 84-00583; '34'=county code not age; spouse Nancy",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-larry-professional",
+      "kind": "compiled-research",
+      "citation": "WS/larry-professional.md — USDA SCS SLO Co survey 1984 (fieldwork 1969–76); CalPoly senior project 75-0214",
+      "reliability": "compiled-research"
+    },
+    {
+      "id": "src-wikitree-day-20108",
+      "kind": "tree-only",
+      "citation": "WikiTree Day-20108 (obit transcription + burial Sec F Site 111 + FG 13974495)",
+      "reliability": "tree-only"
+    },
+    {
+      "id": "src-fs-ks-marriage-1975",
+      "kind": "vital-index",
+      "citation": "Kings Co CA marriage index 1975 — Larry A Day × Nancy J Martin; ARK V6F4-78C/Z",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-phyllis-obit-2026",
+      "kind": "obituary",
+      "citation": "Phyllis Eleanor Zink Martin obit, Phipps-Dale Funeral Chapel, Lemoore CA, 2026; daughter Nancy Day + grandsons Chris/Steve/Nathan",
+      "url": "https://www.phippsdale.com/memorials/phyllis-martin/5700579/",
+      "accessed": "2026-12-24",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-ancestry-5247-5619909",
+      "kind": "vital-index",
+      "citation": "Ancestry CA birth index 5247 rec 5619909 — Nancy Joyce Martin, Kings Co; date+mother masked; maiden name mask closed = ZINK (2026-12-22)",
+      "reliability": "index"
+    },
+    {
+      "id": "src-union-obit-joyce-2006",
+      "kind": "obituary",
+      "citation": "The Union (Grass Valley), 'Joyce Day', 14 Sep 2006",
+      "url": "https://www.theunion.com/news/joyce-day/article_9f75402a-7c89-5707-a06b-64f959a54958.html",
+      "accessed": "2026-12-24",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-ancestry-5247-14145650",
+      "kind": "vital-index",
+      "citation": "Ancestry CA birth index 5247 rec 14145650 — Christopher Alan Day, Tehama Co; date+mother masked (6 letters = Martin)",
+      "reliability": "index"
+    },
+    {
+      "id": "src-ancestry-5247-15404673",
+      "kind": "vital-index",
+      "citation": "Ancestry CA birth index 5247 rec 15404673 — Steven Patrick Day, Tehama Co; date masked; mother PRINTED as 'Martin' via filter",
+      "reliability": "index"
+    },
+    {
+      "id": "src-ancestry-5247-16838516",
+      "kind": "vital-index",
+      "citation": "Ancestry CA birth index 5247 rec 16838516 — Nathan John Day, Kings Co; date+mother masked (6 letters)",
+      "reliability": "index"
+    },
+    {
+      "id": "src-fs-birth-index-larry",
+      "kind": "vital-index",
+      "citation": "Larry Day birth index — mother's maiden name printed 'Scott'",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-ks-marriage-1952",
+      "kind": "certificate",
+      "citation": "Nevada Co. CA marriage license 6184 (issued 1952-07-31, m. 1952-08-02 Grass Valley) — Leo Edgar Day x Ellen Joyce Scott; ARK K86G-X4R (earlier prep note said Kings Co — wrong county, corrected 2026-12-24 per WS/leo-day.md)",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-obit-hickory-2004",
+      "kind": "obituary",
+      "citation": "Leo E. Day obit, Hickory County MOGenWeb obits-2004-2005.txt; independent WikiTree transcription matches; full text also at looktothepast.com/hickoryobits2.html",
+      "url": "https://hickory.mogenweb.org/records/files/obits-2004-2005.txt",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-ssdi-74047118",
+      "kind": "ssdi",
+      "citation": "SSDI Ancestry collection 3693, record 74047118 — Leo E. Day b. 1 Jul 1930 d. 4 Oct 2004, last res. Hermitage, Hickory Co. MO",
+      "reliability": "index"
+    },
+    {
+      "id": "src-fs-birth-index-leoedgar",
+      "kind": "vital-index",
+      "citation": "FS birth index — Leo Edgar Day, 1 Jul 1930, Sonoma Co. CA, mother Thompson; ARK VL6X-CCG",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-census-1940-napa",
+      "kind": "census",
+      "citation": "1940 US census, St. Helena Twp, Napa Co. CA, ED 28-24 sheet 1B lines 68-72 — Leo Day 29 b.MO vineyard owner, Thelma M. 27 b.CO, Leo E. 9, Kitty Lou 6 b.MO, Patrick 2 b.CA; ARK K944-31F",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-fs-birth-index-joyce-hollow",
+      "kind": "vital-index",
+      "citation": "FS birth index — Ellen Joyce Hollow, 12 Jan 1933, Nevada Co. CA, mother Wearne; ARK V2Q3-1L2",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-ssdi-78344667",
+      "kind": "ssdi",
+      "citation": "SSDI record 78344667 — Joyce Day (walled; corroborating row per leo-day.md Phase 9)",
+      "reliability": "index"
+    },
+    {
+      "id": "src-fs-obit-index-claudia",
+      "kind": "obituary",
+      "citation": "FS obituary index — Claudia Marguerite Day b. 26 Jul 1935 d. 19 Sep 2023, Bolivar Polk Co. MO, obit 2024-03-21; ARK XMP8-Z2VN (full text walled — DGS 117569067 img 797 unlock)",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-bhfp-death-notice-2023",
+      "kind": "other",
+      "citation": "Bolivar Herald-Free Press death notice 2023-09-26 — 'Claudia M. Day / Preston / Born: July 26, 1935 / Died: Sept. 19, 2023'",
+      "url": "https://bolivarmonews.com/2023-09-26/deaths-210/",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-legacy-claudia-2023",
+      "kind": "obituary",
+      "citation": "Legacy.com Bolivar stub — Claudia Day, BORN 1935 DIED 2023, Hathaway-Peterman Wheatland MO",
+      "url": "https://www.legacy.com/us/obituaries/bolivarmonews/name/claudia-day-obituary?id=53200501",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-legacy-ella-witherell-2012",
+      "kind": "obituary",
+      "citation": "Ella Witherell Strode obit, Daily Press (Victorville CA) 2012-10-23, via Legacy.com — b. 2 May 1920 Craig CO, parents Otis E. + Parna Dudley Witherell, m. Clyde Clayton Strode 1939, d. 2012 age 92",
+      "url": "https://www.legacy.com/us/obituaries/vvdailypress/name/ella-strode-obituary?id=19103248",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-or-death-index-leosr",
+      "kind": "vital-index",
+      "citation": "Oregon death index/cert 9403 — Leo Day, d. 11 Sep 1950 Coos Bay age 40; spouse Thelma; father Joseph W. Day; mother Maryniebelle Long",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-ssad-transcription-9403",
+      "kind": "record-transcription",
+      "citation": "OR SSAD death-record transcription via WikiTree Day-20107 — cause: cerebral hemorrhage/skull fracture auto accident; informant Earl Day; burial Sunset Memorial Park 1950-09-14 (FG 119059210)",
+      "reliability": "record-transcription"
+    },
+    {
+      "id": "src-draft-card-1940-leosr",
+      "kind": "certificate",
+      "citation": "WWII draft card 1940-10-16, serial 2837 — Leo Day, North San Juan Nevada Co. CA; always-known contact Mrs. Thelma Myra Day; b. Holden MO implied",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-wikitree-day-20107",
+      "kind": "tree-only",
+      "citation": "WikiTree Day-20107 — Leo Sr. profile: parents Joseph Wesley Day 1871-1938 + Minnie Long Rader 1891-1978; marriage 'about 1929 CA' (unsourced)",
+      "reliability": "tree-only"
+    },
+    {
+      "id": "src-census-1930-centerview",
+      "kind": "census",
+      "citation": "1930 census Centerview Johnson Co. MO rec 93351044/ household 84 — Joseph W. Day 58 + Minnie B. 38 + 7 children (David F., Anna B., Katie I., Earl H., Dorothy F., Pearl J., Everett W.)",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-census-1930-sonoma",
+      "kind": "census",
+      "citation": "1930 census Sonoma Co. CA rec 93351044 — Leo Day ~1910 + Thelma M.; age at first marriage 17, married by April",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-census-1920-johnson",
+      "kind": "census",
+      "citation": "1920 census Johnson Co. MO cards — Joe W. Day rec 103046989 (b. ~1872, spouse Minnie) + Leo Day rec 103046992 (b. ~1911, son-mask fits); town 11-letter mask PROBABLE Warrensburg",
+      "reliability": "index"
+    },
+    {
+      "id": "src-tx-marriage-1905",
+      "kind": "vital-index",
+      "citation": "TX marriage index — Minnie Long × J. W. Day, 23 Dec 1905, Hood Co. TX; ARK QK8Y-3FPY",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-tx-birth-index-minnie",
+      "kind": "vital-index",
+      "citation": "TX birth index — Minnie Bell Long b. 7 Jun 1891 Pearl Coryell Co. TX; father James Cicero Long, mother Frances Minerva Ballard",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-ssdi-73659270",
+      "kind": "ssdi",
+      "citation": "SSDI 73659270 — Thelma M. Zimmerman, b. 1 Feb 1913, d. 20 Apr 2004, last res. King Co. WA (walled; mask-length fit)",
+      "reliability": "index"
+    },
+    {
+      "id": "src-wikitree-thompson-80923",
+      "kind": "tree-only",
+      "citation": "WikiTree Thompson-80923 — Thelma Myra Zimmerman tree-only: d. 20 Apr 2004 Kersey Weld Co. CO; parents Edgar Tate Thompson + Louella Dennie Wilson; Ewald Otto Zimmerman 1905-1986",
+      "reliability": "tree-only"
+    },
+    {
+      "id": "src-ssa-app-thelma",
+      "kind": "certificate",
+      "citation": "SSA application SS-5 transcription (WikiTree) — Thelma Myra Zimmerman aka Thompson; b. 1 Feb 1913 'Kurzy, Colorado' (garbled); father Edgar T Thompson; mother Luella D Ennis; claim 1974-11-09",
+      "reliability": "record-transcription"
+    },
+    {
+      "id": "src-census-1920-ukiah",
+      "kind": "census",
+      "citation": "1920 census Ukiah Mendocino Co. CA (WikiTree transcription) — Edgar Thompson 27 b.Tennessee, Dennie 24 b.Arkansas, Thelma 7 b.CO, Raymond 3",
+      "reliability": "record-transcription"
+    },
+    {
+      "id": "src-wikitree-thompson-80913",
+      "kind": "tree-only",
+      "citation": "WikiTree Thompson-80913 — Edgar Tate Thompson 28 May 1892 - 22 Jul 1986 Tennessee (unsourced)",
+      "reliability": "tree-only"
+    },
+    {
+      "id": "src-wikitree-wilson-102088",
+      "kind": "tree-only",
+      "citation": "WikiTree Wilson-102088 — Louella Dennie Wilson 25 Sep 1895 - 28 Jul 1982 Yellville Marion Co. AR (unsourced)",
+      "reliability": "tree-only"
+    },
+    {
+      "id": "src-census-1950-oregon",
+      "kind": "census",
+      "citation": "1950 US census Bunker Hill ED 6-36 Coos Co. OR (NARA API + IIIF image 43290879-Oregon-205307-0010)",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-obit-1950-leosr",
+      "kind": "obituary",
+      "citation": "Leo Day Sr. 1950 obituary (Coos Bay), via WikiTree Day-20107 — 'five children Leo Edgar Day, Patrick Day, Peggy Lee Day, Joseph Day, Mrs. Kitty Lou Day Marks all of Bunker Hill'",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-ca-birth-index-patrick",
+      "kind": "vital-index",
+      "citation": "CA birth index rec 2208659 — Patrick Day, mother Thompson, Sonoma Co. (date masked)",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-wa-death-index-kitty",
+      "kind": "vital-index",
+      "citation": "WA DOH Death Index — SELBY, KITTY L, d. 2012, Pierce Co. (sourced 2026-12-24, Phase 11)",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-wa-marriage-index-selby",
+      "kind": "vital-index",
+      "citation": "WA DOH Marriage Index 1969-2022 — MICHAEL A SELBY × KITTY L FELTON, m. 1978",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-ca-birth-index-peggy",
+      "kind": "vital-index",
+      "citation": "CA birth index — Peggy Lee Day b. 16 Jan 1944, Colusa Co., mother Thompson",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-ca-marriage-1974-forslund",
+      "kind": "vital-index",
+      "citation": "CA marriage index 1974 Sacramento — Peggy L. Harrison (30) × Laurence S. Forslund (21); index title also shows 'Peggy L Day'",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-ca-birth-index-michael",
+      "kind": "vital-index",
+      "citation": "CA birth index — Michael Joseph Day b. 20 Apr 1948, Merced Co., mother Thompson",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-nv-marriage-1969-cline",
+      "kind": "vital-index",
+      "citation": "NV marriage index — Michael J. Day × Helen L. Cline, 7 Aug 1969, Reno",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-ssdi-85686247",
+      "kind": "ssdi",
+      "citation": "SSDI 85686247 — Patrick Day, d. 2009, Washington Co., ME (dates masked)",
+      "reliability": "index"
+    },
+    {
+      "id": "src-ssdi-88121345",
+      "kind": "ssdi",
+      "citation": "SSDI 88121345 — Patrick Day, d. 2010, Sangamon Co., IL (dates masked)",
+      "reliability": "index"
+    },
+    {
+      "id": "src-draft-card-georgef-scott",
+      "kind": "certificate",
+      "citation": "WWII draft card, George Frank Scott, serial 9670, Nevada Co. Local Board 22 — b. 19 Jan 1912 Rowland NV; 125 Empire St Grass Valley; GV Steam Laundry; nearest relative Mrs. Mary Dora Barton (sister)",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-obit-union-georgef-2004",
+      "kind": "obituary",
+      "citation": "The Union (Grass Valley) obit — George F. Scott, d. 9 Mar 2004; b. 19 Jan 1912 Rowland Nev.; USS California 1944-45; GV Dry Cleaners; m. Melly Wearne Reno 1939; survived by Joyce + grandsons Chris/Steven/Nathan",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-ssdi-georgef-scott",
+      "kind": "ssdi",
+      "citation": "SSDI via FamilySearch ARK V356-N3Y — George F. Scott (sign-in-walled)",
+      "reliability": "index"
+    },
+    {
+      "id": "src-fg-index-melly",
+      "kind": "tree-only",
+      "citation": "Find a Grave index (FS ARK QL25-QPWY, ext. id 182772708) — Melly Toman Wearne Scott, b. 19 Aug 1912, d. 19 Nov 1980, bur. New Elm Ridge Cemetery, Grass Valley (memorial page/biography not opened)",
+      "reliability": "tree-only"
+    },
+    {
+      "id": "src-hollow-study-p426",
+      "kind": "record-transcription",
+      "citation": "Hollow one-name study p426 (fetched+verified 2026-12-24) — Melly's parents: Henry Wearne (b. c1890) + Nellie Toman Nankervis (b. 1894)",
+      "reliability": "record-transcription"
+    },
+    {
+      "id": "src-hollow-study-p337",
+      "kind": "record-transcription",
+      "citation": "Hollow one-name study p337 (fetched+verified 2026-12-24) — Garfield Hollow b. 25 Jun 1912 Penzance CON; parents John Thomas Hollow + Nanny Warren Trembath; migrated via Empress of Scotland; m2 Vera Scott 28 Sep 1940 Ormskirk LAN; d. 1989 Sefton South",
+      "reliability": "record-transcription"
+    },
+    {
+      "id": "src-ew-death-index-garfield",
+      "kind": "vital-index",
+      "citation": "England & Wales Death Registration Index — Garfield Hollow, reg. Apr 1989 Sefton South; b. 25 Jun 1912; ARK QVZ4-FHTY",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-marriage-hollow-wearne-1932",
+      "kind": "certificate",
+      "citation": "Marriage 11 Sep 1932 Grass Valley — Garfield Hollow (20, b. England) × Melly T. Wearne; one-name study + GRO (Phase 2)",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-census-1950-scott-household",
+      "kind": "census",
+      "citation": "1950 US census, Grass Valley Nevada Co. CA — George F. Scott, Melly T. Scott (b. England), daughter Joyce; 125 Empire St",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-union-obit-wesley-2004",
+      "kind": "obituary",
+      "citation": "The Union (Grass Valley), 'Wesley Day', 29 Jan 2004",
+      "url": "https://www.theunion.com/news/wesley-day/article_ebaec9e1-4ccb-5505-98af-cf8ae030a043.html",
+      "accessed": "2026-12-24",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-union-obit-nellie-hancock-2006",
+      "kind": "obituary",
+      "citation": "The Union (Grass Valley), 'Nellie Hancock', 27 Jun 2006",
+      "url": "https://www.theunion.com/news/nellie-hancock/article_137d2208-0409-54aa-a255-cacd6bc13604.html",
+      "accessed": "2026-12-24",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-union-obit-jimzy-2009",
+      "kind": "obituary",
+      "citation": "The Union (Grass Valley), 'Lives Lived: Jimzy Day', 13 Mar 2009",
+      "url": "https://www.theunion.com/news/lives-lived-jimzy-day/article_2657007c-ba58-5416-92d1-b60ab6cda8ba.html",
+      "accessed": "2026-12-24",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-census-1950-hancock",
+      "kind": "census",
+      "citation": "1950 US Census, Nevada Co CA, ED 29-2, lines 10-15; NARA image 43290879-California-140548-0023. Leslie H. Hancock household incl. step-son Wesley Day.",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-hanford-sentinel-byron-scout",
+      "kind": "compiled-research",
+      "citation": "Hanford Sentinel 'Looking Back' (2023 reprint) — Byron Martin, scoutmaster, Lemoore Boy Scout troop sponsored by Lemoore Baptist Church. Clipping year of the original item not recovered.",
+      "reliability": "secondary"
+    },
+    {
+      "id": "src-census-1950-edward-martin",
+      "kind": "census",
+      "citation": "1950 US Census, Kings Co CA, Lemoore, ED 16-45, schedule 305798: Edward Martin (41, b. Colorado) + wife Virginia (31, b. California) + children Julieth, Nancy, Timothy. NOT Byron and Phyllis.",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-ca-death-index-lawrence-alma",
+      "kind": "vital-index",
+      "citation": "California Death Index 1940-1997, Ancestry collection 5180 record 1743226: Lawrence Alma Day, b. 18 Sep 1951 Utah, d. 8 Oct 1981 Los Angeles.",
+      "reliability": "primary-index"
+    },
+    {
+      "id": "src-fs-lawrence-alma-kw87",
+      "kind": "tree-only",
+      "citation": "FamilySearch KW87-9VW Lawrence Alma Day — public page gives Salt Lake City birth and parents Legrand Ernest Day + Ulla-Britt Duvander (PROBABLE, not certificate-proven). Not Leo Edgar + Joyce.",
+      "reliability": "tree-only"
+    },
+    {
+      "id": "src-mcmikle-obit-sandy-2026",
+      "kind": "obituary",
+      "citation": "McMikle Funeral Home, Leonard Kent 'Sandy' St. John obituary, d. 7 Feb 2026, Charleston, MO.",
+      "url": "https://www.mcmiklefuneralhome.com/obituaries/sandy-st-john",
+      "accessed": "2026-12-22",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-interview-steven-2026-12-22",
+      "kind": "interview",
+      "citation": "Steven Patrick Day, oral, 2026-12-22: Bel born StJohn; marriage 4 Apr 2014; Emmaline Grace Day b. 2015; Elizabeth Freebairn is a DVM not an MD; Sikeston MO hometown (uncertain).",
+      "reliability": "interview"
+    },
+    {
+      "id": "src-bel-dossier",
+      "kind": "compiled-research",
+      "citation": "Bel St.John Day dossier + researcher identity.md / FINDINGS.md. Professional bio (RLA/PLA, Purdue BSLA 2008, BSD) is public-web; vital dates below the obit and Steven's statements are not.",
+      "reliability": "compiled-research"
+    },
+    {
+      "id": "src-petmedicus-elizabeth",
+      "kind": "other",
+      "citation": "PetMedicus Sikeston MO vet directory lists Elizabeth St John / Elizbeth St. John. Not an obituary and not a license lookup.",
+      "reliability": "directory"
+    }
+  ]
+}

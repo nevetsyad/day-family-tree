@@ -1,0 +1,363 @@
+{
+  "_meta": {
+    "privacy": "public",
+    "generated": "2026-12-25",
+    "note": "Living birth dates are year only. Open questions and research notes are omitted."
+  },
+  "events": [
+    {
+      "id": "evt-marriage-larry-nancy",
+      "type": "marriage",
+      "date": "1975",
+      "precision": "year",
+      "place": "Kings Co., CA",
+      "participants": [
+        {
+          "person": "larry-alan-day",
+          "role": "groom, age 21"
+        },
+        {
+          "person": "nancy-joyce-martin",
+          "role": "bride, age 21"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-fs-ks-marriage-1975"
+      ]
+    },
+    {
+      "id": "evt-marriage-leoedgar-joyce",
+      "type": "marriage",
+      "date": "1952-08-02",
+      "precision": "day",
+      "place": "Grass Valley, Nevada Co., CA",
+      "participants": [
+        {
+          "person": "leo-edgar-day",
+          "role": "groom, 22, never married, 122 Murphy Street"
+        },
+        {
+          "person": "ellen-joyce-scott",
+          "role": "bride, never married"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-ks-marriage-1952"
+      ]
+    },
+    {
+      "id": "evt-census-1930-centerview",
+      "type": "census",
+      "date": "1930-04-01",
+      "precision": "day",
+      "place": "Centerview, Johnson Co., MO (household 84, line 9)",
+      "participants": [
+        {
+          "person": "joseph-w-day",
+          "role": "head, 58, b. Missouri, father b. Alabama, mother b. Missouri"
+        },
+        {
+          "person": "minnie-bell-long",
+          "role": "wife, 38 (Minnie B.)"
+        },
+        {
+          "person": "leo-day-sr",
+          "role": "NOT in household — already in California (~19)"
+        },
+        {
+          "person": "raymond-thompson",
+          "role": "(not present; listed for context only — see 1920 Ukiah event)"
+        }
+      ],
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1930-centerview",
+        "src-census-1930-sonoma"
+      ]
+    },
+    {
+      "id": "evt-census-1920-ukiah",
+      "type": "census",
+      "date": "1920-01-01",
+      "precision": "year",
+      "place": "Ukiah, Mendocino Co., CA",
+      "participants": [
+        {
+          "person": "edgar-tate-thompson",
+          "role": "head, 27, b. Tennessee"
+        },
+        {
+          "person": "louella-dennie-wilson-ennis",
+          "role": "wife, 24 ('Dennie'), b. Arkansas"
+        },
+        {
+          "person": "thelma-myra-thompson",
+          "role": "daughter, 7, b. Colorado"
+        },
+        {
+          "person": "raymond-thompson",
+          "role": "son, 3"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1920-ukiah"
+      ]
+    },
+    {
+      "id": "evt-census-1950-leo-sr-household",
+      "type": "census",
+      "date": "1950-04-05",
+      "precision": "day",
+      "place": "Bunker Hill, Coos Co., OR (ED 6-36, sheet 9, household 90, line 13, apt 8 — RENTED)",
+      "participants": [
+        {
+          "person": "leo-day-sr",
+          "role": "head, 39, b. Missouri, auto mechanic — garage, self-employed, 72 hrs/wk"
+        },
+        {
+          "person": "thelma-myra-thompson",
+          "role": "wife, 37, b. Colorado"
+        },
+        {
+          "person": "patrick-day",
+          "role": "son, 12, b. California"
+        },
+        {
+          "person": "peggy-lee-day",
+          "role": "daughter, 6, b. California"
+        },
+        {
+          "person": "michael-joseph-day",
+          "role": "son, 1, b. California"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-oregon"
+      ]
+    },
+    {
+      "id": "evt-census-1940-napa-household",
+      "type": "census",
+      "date": "1940-04-01",
+      "precision": "day",
+      "place": "Spring Mountain, St. Helena Judicial Twp, Napa Co., CA (ED 28-24, sheet 1B, lines 68-72)",
+      "participants": [
+        {
+          "person": "leo-day-sr",
+          "role": "head, 29, b. Missouri, vineyard farm owner"
+        },
+        {
+          "person": "thelma-myra-thompson",
+          "role": "wife, 27, b. Colorado"
+        },
+        {
+          "person": "leo-edgar-day",
+          "role": "son, 9, b. California"
+        },
+        {
+          "person": "kitty-lou-day",
+          "role": "daughter, 6, b. Missouri"
+        },
+        {
+          "person": "patrick-day",
+          "role": "son, 2, b. California"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1940-napa"
+      ]
+    },
+    {
+      "id": "evt-marriage-hollow-wearne-1932",
+      "type": "marriage",
+      "date": "1932-09-11",
+      "precision": "day",
+      "place": "Grass Valley, Nevada Co., CA",
+      "participants": [
+        {
+          "person": "garfield-hollow",
+          "role": "groom, 20, born England"
+        },
+        {
+          "person": "melly-toman-wearne",
+          "role": "bride"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-marriage-hollow-wearne-1932",
+        "src-hollow-study-p337"
+      ]
+    },
+    {
+      "id": "evt-marriage-scott-wearne-1939",
+      "type": "marriage",
+      "date": "1939-01",
+      "precision": "month",
+      "place": "Reno, NV",
+      "participants": [
+        {
+          "person": "george-f-scott",
+          "role": "groom"
+        },
+        {
+          "person": "melly-toman-wearne",
+          "role": "bride"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-obit-union-georgef-2004"
+      ]
+    },
+    {
+      "id": "evt-census-1950-scott-household",
+      "type": "census",
+      "date": "1950-04-01",
+      "precision": "day",
+      "place": "125 Empire Street, Grass Valley, Nevada Co., CA",
+      "participants": [
+        {
+          "person": "george-f-scott",
+          "role": "head"
+        },
+        {
+          "person": "melly-toman-wearne",
+          "role": "wife, Melly T. Scott, born England"
+        },
+        {
+          "person": "ellen-joyce-scott",
+          "role": "daughter"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-scott-household",
+        "src-draft-card-georgef-scott"
+      ]
+    },
+    {
+      "id": "evt-census-1950-hancock",
+      "type": "census",
+      "date": "1950-04-01",
+      "precision": "day",
+      "place": "Nevada Co., CA, ED 29-2, lines 10-15 (image 43290879-California-140548-0023)",
+      "participants": [
+        {
+          "person": "leslie-h-hancock",
+          "role": "head, W M 37, married, b. California"
+        },
+        {
+          "person": "nellie-may-thompkins",
+          "role": "wife Nellie/Melbie M., W F 39, married, b. California"
+        },
+        {
+          "person": "wesley-n-day",
+          "role": "step-son, W M 19, b. California"
+        },
+        {
+          "person": "melford-r-hancock",
+          "role": "son, W M 15, b. California"
+        },
+        {
+          "person": "sharon-l-hancock",
+          "role": "daughter, W F 8, b. California"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-hancock"
+      ]
+    },
+    {
+      "id": "evt-marriage-wesley-jimzy",
+      "type": "marriage",
+      "date": "1951-03-03",
+      "precision": "day",
+      "place": "Nevada City, CA",
+      "participants": [
+        {
+          "person": "wesley-n-day",
+          "role": "groom"
+        },
+        {
+          "person": "jimzy-ann-barry",
+          "role": "bride"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-wesley-2004",
+        "src-union-obit-jimzy-2009"
+      ]
+    },
+    {
+      "id": "evt-marriage-byron-phyllis",
+      "type": "marriage",
+      "date": "1951-06-06",
+      "precision": "day",
+      "place": "First Baptist Church, D Street (Hanford or Lemoore unresolved)",
+      "participants": [
+        {
+          "person": "byron-martin",
+          "role": "groom"
+        },
+        {
+          "person": "phyllis-eleanor-zink",
+          "role": "bride"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-phyllis-obit-2026"
+      ]
+    },
+    {
+      "id": "evt-census-1950-edward-martin",
+      "type": "census",
+      "date": "1950-04-01",
+      "precision": "day",
+      "place": "Lemoore, Kings Co., CA, ED 16-45, schedule 305798",
+      "participants": [
+        {
+          "person": "edward-martin-lemoore",
+          "role": "head, age 41, b. Colorado"
+        },
+        {
+          "person": "virginia-martin-lemoore",
+          "role": "wife, age 31, b. California"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-census-1950-edward-martin"
+      ]
+    },
+    {
+      "id": "evt-marriage-steven-bel",
+      "type": "marriage",
+      "date": "2014-04-04",
+      "precision": "day",
+      "place": null,
+      "participants": [
+        {
+          "person": "steven-patrick-day",
+          "role": "groom (oral)"
+        },
+        {
+          "person": "bel-marie-day",
+          "role": "bride (oral)"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-interview-steven-2026-12-22"
+      ]
+    }
+  ]
+}
