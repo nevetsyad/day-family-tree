@@ -534,6 +534,28 @@
       "url": "https://californiabirthindex.org/birth/donna_sue_weathers_born_1951_4534301",
       "accessed": "2026-12-25",
       "reliability": "primary-index"
+    },
+    {
+      "id": "src-byron-obit-2019",
+      "kind": "obituary",
+      "citation": "Byron John Martin obituary, 14 Jan 1927–30 Jan 2019. Full body supplied by Steven on 2026-12-25 (memorial page noted as updated 3 May 2021; graveside Tuesday 5 Feb 2019, 2:00 pm, Lemoore Cemetery). Previously indexed by the Hanford Sentinel lead sentence ('wife of sixty-seven years, Phyllis Zink Martin') and walled at Phipps-Dale / legacy.com. Brownlee spelling taken as supplied; OCR Brownlee-vs-Brownlie was not re-resolved from an image.",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-brownlee-cherry-ne",
+      "kind": "compiled-research",
+      "citation": "Brownlee is a real community in Cherry County, Nebraska (USGenNet Nebraska Place Names, 1925 reprint; brownlee.com.au local history; RoadsideThoughts Cherry County profile). This supports the obit spelling. It does not place the Martin household there. No free hit on Leon Martin + Mabel Smith Martin or the six children.",
+      "url": "https://usgennet.org/usa/ne/topic/resources/OLLibrary/Maps_Atlas/nebplacenames/placename2.html",
+      "accessed": "2026-12-25",
+      "reliability": "secondary"
+    },
+    {
+      "id": "src-steven-memory-morro-bay-aunt",
+      "kind": "interview",
+      "citation": "Steven Day memory note (MEMORY.md): Atascadero-area family includes brother Nathan, mother Nancy (Martin) Day in Atascadero, an aunt in Morro Bay (not named), plus another aunt/uncle and nephews. Not a new interview.",
+      "accessed": "2026-12-25",
+      "reliability": "interview"
     }
   ]
 }

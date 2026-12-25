@@ -32,7 +32,8 @@
       "role": "father",
       "confidence": "CONFIRMED",
       "sources": [
-        "src-union-obit-joyce-2006"
+        "src-union-obit-joyce-2006",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -44,7 +45,8 @@
       "role": "father",
       "confidence": "CONFIRMED",
       "sources": [
-        "src-union-obit-joyce-2006"
+        "src-union-obit-joyce-2006",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -56,7 +58,8 @@
       "role": "father",
       "confidence": "CONFIRMED",
       "sources": [
-        "src-union-obit-joyce-2006"
+        "src-union-obit-joyce-2006",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -1076,16 +1079,24 @@
       "to": "phyllis-eleanor-zink",
       "confidence": "CONFIRMED",
       "marriage": {
-        "date": "1951-06-06",
-        "precision": "day",
-        "place": "First Baptist Church, D Street (Hanford or Lemoore — which town unresolved)",
+        "date": "1951-06",
+        "precision": "month",
+        "place": "First Baptist Church, D Street (town unresolved: Hanford vs Lemoore). Officiant Reverend Fletcher is from Byron's obit only.",
         "status": "married",
-        "confidence": "CONFIRMED"
+        "confidence": "CONFLICT"
       },
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ],
-      "conflict": null
+      "conflict": {
+        "status": "unresolved",
+        "variants": [
+          "Phyllis Eleanor Zink Martin obit (Phipps-Dale, 2026): married 6 Jun 1951; '68 years' until Byron's death in 2019",
+          "Byron John Martin obit (body supplied 2026-12-25; graveside 5 Feb 2019): married June 9th, 1951, by Reverend Fletcher; 'wife of sixty-seven years'"
+        ],
+        "resolution": null
+      }
     },
     {
       "id": "rel-byron-nancy-pc",
@@ -1095,7 +1106,8 @@
       "role": "father",
       "confidence": "CONFIRMED",
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -1108,7 +1120,8 @@
       "confidence": "CONFIRMED",
       "sources": [
         "src-phyllis-obit-2026",
-        "src-ancestry-5247-5619909"
+        "src-ancestry-5247-5619909",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -1120,7 +1133,8 @@
       "role": "father",
       "confidence": "CONFIRMED",
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -1132,7 +1146,8 @@
       "role": "mother",
       "confidence": "CONFIRMED",
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -1144,7 +1159,8 @@
       "role": "father",
       "confidence": "CONFIRMED",
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -1156,7 +1172,8 @@
       "role": "mother",
       "confidence": "CONFIRMED",
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -1173,7 +1190,8 @@
         "confidence": "UNKNOWN"
       },
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -1185,7 +1203,8 @@
       "role": "father",
       "confidence": "PROBABLE",
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ],
       "conflict": null,
       "strength": "weak"
@@ -1198,7 +1217,8 @@
       "role": "father",
       "confidence": "PROBABLE",
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ],
       "conflict": null,
       "strength": "weak"
@@ -1235,7 +1255,8 @@
       },
       "sources": [
         "src-interview-steven-2026-12-22",
-        "src-mcmikle-obit-sandy-2026"
+        "src-mcmikle-obit-sandy-2026",
+        "src-byron-obit-2019"
       ],
       "conflict": null
     },
@@ -1677,6 +1698,316 @@
       },
       "sources": [
         "src-slt-engagement-cain-1952"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-nancy-christopher-pc",
+      "type": "parent-child",
+      "from": "nancy-joyce-martin",
+      "to": "christopher-alan-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-joyce-2006",
+        "src-ancestry-5247-14145650",
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-nancy-steven-pc",
+      "type": "parent-child",
+      "from": "nancy-joyce-martin",
+      "to": "steven-patrick-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-joyce-2006",
+        "src-ancestry-5247-15404673",
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-nancy-nathan-pc",
+      "type": "parent-child",
+      "from": "nancy-joyce-martin",
+      "to": "nathan-john-day",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-union-obit-joyce-2006",
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-christopher-amy-spouse",
+      "type": "spouse",
+      "from": "christopher-alan-day",
+      "to": "amy-christopher-day",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-nancy-joan-sibling",
+      "type": "sibling",
+      "from": "nancy-joyce-martin",
+      "to": "joan-martin-fee",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-joan-david-sibling",
+      "type": "sibling",
+      "from": "joan-martin-fee",
+      "to": "david-martin",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-nancy-david-sibling",
+      "type": "sibling",
+      "from": "nancy-joyce-martin",
+      "to": "david-martin",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leon-mabel-spouse",
+      "type": "spouse",
+      "from": "leon-martin",
+      "to": "mabel-smith-martin",
+      "confidence": "CONFIRMED",
+      "marriage": {
+        "date": null,
+        "precision": "unknown",
+        "status": "married",
+        "confidence": "UNKNOWN"
+      },
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leon-byron-pc",
+      "type": "parent-child",
+      "from": "leon-martin",
+      "to": "byron-martin",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-mabel-byron-pc",
+      "type": "parent-child",
+      "from": "mabel-smith-martin",
+      "to": "byron-martin",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leon-charles-pc",
+      "type": "parent-child",
+      "from": "leon-martin",
+      "to": "charles-martin",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-mabel-charles-pc",
+      "type": "parent-child",
+      "from": "mabel-smith-martin",
+      "to": "charles-martin",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leon-patricia-pc",
+      "type": "parent-child",
+      "from": "leon-martin",
+      "to": "patricia-martin-gray",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-mabel-patricia-pc",
+      "type": "parent-child",
+      "from": "mabel-smith-martin",
+      "to": "patricia-martin-gray",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leon-frances-pc",
+      "type": "parent-child",
+      "from": "leon-martin",
+      "to": "frances-ummel-boltz",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-mabel-frances-pc",
+      "type": "parent-child",
+      "from": "mabel-smith-martin",
+      "to": "frances-ummel-boltz",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leon-jean-pc",
+      "type": "parent-child",
+      "from": "leon-martin",
+      "to": "jean-martin",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-mabel-jean-pc",
+      "type": "parent-child",
+      "from": "mabel-smith-martin",
+      "to": "jean-martin",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-leon-warren-pc",
+      "type": "parent-child",
+      "from": "leon-martin",
+      "to": "warren-martin",
+      "role": "father",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-mabel-warren-pc",
+      "type": "parent-child",
+      "from": "mabel-smith-martin",
+      "to": "warren-martin",
+      "role": "mother",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-byron-charles-sibling",
+      "type": "sibling",
+      "from": "byron-martin",
+      "to": "charles-martin",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-byron-patricia-sibling",
+      "type": "sibling",
+      "from": "byron-martin",
+      "to": "patricia-martin-gray",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-byron-frances-sibling",
+      "type": "sibling",
+      "from": "byron-martin",
+      "to": "frances-ummel-boltz",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-byron-jean-sibling",
+      "type": "sibling",
+      "from": "byron-martin",
+      "to": "jean-martin",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-byron-warren-sibling",
+      "type": "sibling",
+      "from": "byron-martin",
+      "to": "warren-martin",
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
       ],
       "conflict": null
     }

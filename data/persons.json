@@ -73,7 +73,8 @@
       "sources": [
         "src-fs-ks-marriage-1975",
         "src-phyllis-obit-2026",
-        "src-ancestry-5247-5619909"
+        "src-ancestry-5247-5619909",
+        "src-byron-obit-2019"
       ],
       "living": true
     },
@@ -98,7 +99,8 @@
       ],
       "sources": [
         "src-union-obit-joyce-2006",
-        "src-ancestry-5247-14145650"
+        "src-ancestry-5247-14145650",
+        "src-byron-obit-2019"
       ],
       "living": true
     },
@@ -124,7 +126,8 @@
       ],
       "sources": [
         "src-union-obit-joyce-2006",
-        "src-ancestry-5247-15404673"
+        "src-ancestry-5247-15404673",
+        "src-byron-obit-2019"
       ]
     },
     {
@@ -1465,33 +1468,38 @@
       "id": "byron-martin",
       "name": {
         "given": "Byron",
+        "middle": "John",
         "surname": "Martin",
-        "display": "Byron Martin"
+        "display": "Byron John Martin"
       },
       "sex": "M",
       "birth": {
-        "date": null,
-        "precision": "circa",
-        "range": "~1929-1932",
-        "place": "likely Kings Co., CA area (not proven)",
-        "confidence": "PROBABLE"
-      },
-      "death": {
-        "date": "2019",
-        "precision": "year",
-        "place": "Lemoore, CA area (obit not found; place from family residence, not a death record)",
+        "date": "1927-01-14",
+        "precision": "day",
+        "place": "Brownlee, Nebraska",
         "confidence": "CONFIRMED"
       },
+      "death": {
+        "date": "2019-01-30",
+        "precision": "day",
+        "place": "not stated (graveside at Lemoore Cemetery)",
+        "confidence": "CONFIRMED",
+        "disposition": "graveside service, Lemoore Cemetery, Tuesday 5 Feb 2019, 2:00 pm"
+      },
       "confidence": "CONFIRMED",
-      "lifeSpan": "~1930-2019",
-      "occupation": "farming / mail-route partner per Phyllis obit; Lemoore scoutmaster (Sentinel 'Looking Back', era of the clipping not recovered)",
+      "lifeSpan": "1927-2019",
+      "occupation": "Rural mail carrier, thirty accident-free years, out of the Lemoore and Stratford post offices; about 750,000 miles; at one point the longest rural route in California (his 2019 obit). Phyllis's obit had called the work a mail-route partnership / farming. Lemoore scoutmaster is a separate Hanford Sentinel 'Looking Back' item.",
       "tags": [
         "line:martin-zink"
       ],
       "sources": [
         "src-phyllis-obit-2026",
-        "src-hanford-sentinel-byron-scout"
-      ]
+        "src-hanford-sentinel-byron-scout",
+        "src-byron-obit-2019",
+        "src-brownlee-cherry-ne"
+      ],
+      "living": false,
+      "military": "U.S. Navy at the end of WWII; also worked at Naval Air Station San Diego. Rank, enlistment, and discharge are not in the obit."
     },
     {
       "id": "phyllis-eleanor-zink",
@@ -1530,7 +1538,8 @@
       ],
       "sources": [
         "src-phyllis-obit-2026",
-        "src-cabi-weathers-zink-1951"
+        "src-cabi-weathers-zink-1951",
+        "src-byron-obit-2019"
       ]
     },
     {
@@ -1552,7 +1561,9 @@
         "line:martin-zink"
       ],
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019",
+        "src-steven-memory-morro-bay-aunt"
       ]
     },
     {
@@ -1569,7 +1580,8 @@
         "line:martin-zink"
       ],
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ]
     },
     {
@@ -1589,7 +1601,8 @@
         "line:martin-zink"
       ],
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ]
     },
     {
@@ -1601,12 +1614,13 @@
       },
       "sex": "M",
       "living": true,
-      "confidence": "PROBABLE",
+      "confidence": "CONFIRMED",
       "tags": [
         "line:martin-zink"
       ],
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ]
     },
     {
@@ -1618,12 +1632,13 @@
       },
       "sex": "M",
       "living": true,
-      "confidence": "PROBABLE",
+      "confidence": "CONFIRMED",
       "tags": [
         "line:martin-zink"
       ],
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ]
     },
     {
@@ -1949,7 +1964,8 @@
         "unmapped-parent"
       ],
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ]
     },
     {
@@ -2417,6 +2433,210 @@
       ],
       "tags": [
         "line:stjohn"
+      ]
+    },
+    {
+      "id": "leon-martin",
+      "name": {
+        "given": "Leon",
+        "surname": "Martin",
+        "display": "Leon Martin"
+      },
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "death": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "mabel-smith-martin",
+      "name": {
+        "given": "Mabel",
+        "surname": "Smith",
+        "surnameMaiden": "Smith",
+        "surnameCurrent": "Martin",
+        "display": "Mabel Smith Martin",
+        "aliases": [
+          "Mabel Martin",
+          "Mabel Smith"
+        ]
+      },
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "death": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "charles-martin",
+      "name": {
+        "given": "Charles",
+        "surname": "Martin",
+        "display": "Dr. Charles Martin",
+        "aliases": [
+          "Charles Martin",
+          "Dr. Charles Martin"
+        ]
+      },
+      "sex": "M",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink",
+        "living"
+      ],
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "patricia-martin-gray",
+      "name": {
+        "given": "Patricia",
+        "surname": "Martin",
+        "surnameMaiden": "Martin",
+        "surnameCurrent": "Gray",
+        "display": "Patricia Martin (Gray)",
+        "aliases": [
+          "Patricia Gray"
+        ]
+      },
+      "sex": "F",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink",
+        "living"
+      ],
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "frances-ummel-boltz",
+      "name": {
+        "given": "Frances",
+        "surname": "Martin",
+        "surnameMaiden": "Martin",
+        "display": "Frances Martin (printed Frances Ummel Boltz)",
+        "aliases": [
+          "Frances Ummel Boltz"
+        ]
+      },
+      "sex": "F",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink",
+        "living"
+      ],
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "jean-martin",
+      "name": {
+        "given": "Jean",
+        "surname": "Martin",
+        "display": "Jean Martin",
+        "aliases": [
+          "Jean Martin (Byron's brother)"
+        ]
+      },
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "death": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "warren-martin",
+      "name": {
+        "given": "Warren",
+        "surname": "Martin",
+        "display": "Warren Martin"
+      },
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "UNKNOWN"
+      },
+      "death": {
+        "date": null,
+        "precision": "unknown",
+        "confidence": "CONFIRMED"
+      },
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink"
+      ],
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "amy-christopher-day",
+      "name": {
+        "given": "Amy",
+        "display": "Amy (Christopher Day; surname NOT-FOUND)",
+        "aliases": [
+          "Amy"
+        ]
+      },
+      "sex": "F",
+      "living": true,
+      "confidence": "CONFIRMED",
+      "tags": [
+        "line:martin-zink",
+        "living"
+      ],
+      "sources": [
+        "src-byron-obit-2019"
       ]
     }
   ]

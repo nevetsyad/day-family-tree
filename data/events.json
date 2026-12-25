@@ -327,9 +327,9 @@
     {
       "id": "evt-marriage-byron-phyllis",
       "type": "marriage",
-      "date": "1951-06-06",
-      "precision": "day",
-      "place": "First Baptist Church, D Street (Hanford or Lemoore unresolved)",
+      "date": "1951-06",
+      "precision": "month",
+      "place": "First Baptist Church, D Street (town unresolved). Reverend Fletcher is named only in Byron's obit.",
       "participants": [
         {
           "person": "byron-martin",
@@ -340,9 +340,10 @@
           "role": "bride"
         }
       ],
-      "confidence": "CONFIRMED",
+      "confidence": "CONFLICT",
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-byron-obit-2019"
       ]
     },
     {
@@ -402,6 +403,126 @@
       "confidence": "PROBABLE",
       "sources": [
         "src-tributes-darwin-freebairn-2013"
+      ]
+    },
+    {
+      "id": "evt-military-byron-navy",
+      "type": "military",
+      "date": null,
+      "precision": "unknown",
+      "place": "Naval Air Station San Diego",
+      "participants": [
+        {
+          "person": "byron-martin",
+          "role": "U.S. Navy, end of WWII; also worked at NAS San Diego"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "evt-education-byron",
+      "type": "other",
+      "date": null,
+      "precision": "unknown",
+      "place": "Escondido high school; San Diego State (attended); Fresno State College, Industrial Arts",
+      "participants": [
+        {
+          "person": "byron-martin",
+          "role": "student; Fresno State graduate, Industrial Arts"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "evt-occupation-byron-mail",
+      "type": "occupation",
+      "date": null,
+      "precision": "unknown",
+      "place": "Lemoore and Stratford post offices, California",
+      "participants": [
+        {
+          "person": "byron-martin",
+          "role": "rural mail carrier, about 30 accident-free years"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "evt-burial-byron-2019",
+      "type": "burial",
+      "date": "2019-02-05",
+      "precision": "day",
+      "place": "Lemoore Cemetery",
+      "participants": [
+        {
+          "person": "byron-martin",
+          "role": "graveside service, 2:00 pm"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "evt-residence-nancy-atascadero",
+      "type": "residence",
+      "date": "2019",
+      "precision": "year",
+      "place": "Atascadero, CA",
+      "participants": [
+        {
+          "person": "nancy-joyce-martin",
+          "role": "of Atascadero, as of Byron's obituary"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
+      ]
+    },
+    {
+      "id": "evt-residence-joan-morro-bay",
+      "type": "residence",
+      "date": "2019",
+      "precision": "year",
+      "place": "Morro Bay, CA",
+      "participants": [
+        {
+          "person": "joan-martin-fee",
+          "role": "of Morro Bay, as of Byron's obituary"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019",
+        "src-steven-memory-morro-bay-aunt"
+      ]
+    },
+    {
+      "id": "evt-residence-david-lemoore",
+      "type": "residence",
+      "date": "2019",
+      "precision": "year",
+      "place": "Lemoore, CA",
+      "participants": [
+        {
+          "person": "david-martin",
+          "role": "of Lemoore, as of Byron's obituary"
+        }
+      ],
+      "confidence": "CONFIRMED",
+      "sources": [
+        "src-byron-obit-2019"
       ]
     }
   ]
