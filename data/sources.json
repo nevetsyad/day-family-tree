@@ -502,6 +502,38 @@
       "url": "https://www.legacy.com/ (Valdosta Daily Times, via prior research)",
       "accessed": "2026-12-25",
       "reliability": "primary-document"
+    },
+    {
+      "id": "src-wikitree-leo-siblings-treeonly",
+      "kind": "tree-only",
+      "citation": "WikiTree sibling list previously read onto Leo Day (Day-20107) and recorded in ~/.openclaw/workspace/research/larry-day/FINDINGS.md and great-grandparents-day.md: Anna Bell Day Duckett 1912–1986; Earl Houston Day 1917–1981; Dorothy Frances Day Smith 1919–1971; Wanita Pearl Day Smith 1925–1955; Everett Wesley Day 1929–1983. David F. and Katie I. from the 1930 census are absent from that list. This pass (2026-12-25) could not re-open the WikiTree page (empty extract).",
+      "url": "https://www.wikitree.com/wiki/Day-20107",
+      "accessed": "2026-12-25",
+      "reliability": "tree-only"
+    },
+    {
+      "id": "src-slt-engagement-cain-1952",
+      "kind": "other",
+      "citation": "Salt Lake Telegram, 30 Apr 1952, p. 19. Search snippet only: 'Margaret Woodward Cain Says Promises with Darwin LeGrande Freebairn Jr. Elko Setting for Nuptials.' Article body not read (newspapers.lib.utah.edu Anubis wall). Engagement announcement, not a marriage record.",
+      "url": "https://newspapers.lib.utah.edu/details?id=17702716",
+      "accessed": "2026-12-25",
+      "reliability": "primary-document"
+    },
+    {
+      "id": "src-hanford-city-history-1891",
+      "kind": "other",
+      "citation": "City of Hanford, 'History' page. Incorporation election 8 Aug 1891 (127 for, 47 against); articles filed so 12 Aug 1891 is the city's birth date. Governed by a Board of Trustees from incorporation; 'in the early 1930s' the Board of Trustees became the Hanford City Council. Page does not name the 1891 trustees.",
+      "url": "https://www.ci.hanford.ca.us/1290/History",
+      "accessed": "2026-12-25",
+      "reliability": "secondary-compiled"
+    },
+    {
+      "id": "src-cabi-weathers-zink-1951",
+      "kind": "vital-index",
+      "citation": "California Birth Index via californiabirthindex.org: Donna Sue Weathers, born 16 Aug 1951, Kings County; father's surname Weathers; mother's maiden name Zink. Page lists potential sibling Johnnie Ray Weathers, born 1952 (record johnnie_ray_weathers_born_1952_4811709). Mother's given name is not in the index. Same site returned 404 for /fullname/zink/phyllis and /fullname/zink/eleanor.",
+      "url": "https://californiabirthindex.org/birth/donna_sue_weathers_born_1951_4534301",
+      "accessed": "2026-12-25",
+      "reliability": "primary-index"
     }
   ]
 }

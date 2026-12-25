@@ -1477,6 +1477,208 @@
         "src-valdosta-pelstring-2001-gary"
       ],
       "conflict": null
+    },
+    {
+      "id": "rel-joseph-davidf-pc",
+      "type": "parent-child",
+      "from": "joseph-w-day",
+      "to": "david-f-day",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-minnie-davidf-pc",
+      "type": "parent-child",
+      "from": "minnie-bell-long",
+      "to": "david-f-day",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-joseph-annab-pc",
+      "type": "parent-child",
+      "from": "joseph-w-day",
+      "to": "anna-b-day",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-minnie-annab-pc",
+      "type": "parent-child",
+      "from": "minnie-bell-long",
+      "to": "anna-b-day",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-joseph-katiei-pc",
+      "type": "parent-child",
+      "from": "joseph-w-day",
+      "to": "katie-i-day",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-minnie-katiei-pc",
+      "type": "parent-child",
+      "from": "minnie-bell-long",
+      "to": "katie-i-day",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-joseph-earlh-pc",
+      "type": "parent-child",
+      "from": "joseph-w-day",
+      "to": "earl-h-day",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-minnie-earlh-pc",
+      "type": "parent-child",
+      "from": "minnie-bell-long",
+      "to": "earl-h-day",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-joseph-dorothyf-pc",
+      "type": "parent-child",
+      "from": "joseph-w-day",
+      "to": "dorothy-f-day",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-minnie-dorothyf-pc",
+      "type": "parent-child",
+      "from": "minnie-bell-long",
+      "to": "dorothy-f-day",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-joseph-pearlj-pc",
+      "type": "parent-child",
+      "from": "joseph-w-day",
+      "to": "pearl-j-day",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-minnie-pearlj-pc",
+      "type": "parent-child",
+      "from": "minnie-bell-long",
+      "to": "pearl-j-day",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-joseph-everettw-pc",
+      "type": "parent-child",
+      "from": "joseph-w-day",
+      "to": "everett-w-day",
+      "role": "father",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-minnie-everettw-pc",
+      "type": "parent-child",
+      "from": "minnie-bell-long",
+      "to": "everett-w-day",
+      "role": "mother",
+      "confidence": "PROBABLE",
+      "strength": "strong",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "conflict": null
+    },
+    {
+      "id": "rel-darwin-margaretcain-spouse",
+      "type": "spouse",
+      "from": "darwin-freebairn",
+      "to": "margaret-woodward-cain",
+      "confidence": "CANDIDATE",
+      "strength": "weak",
+      "marriage": {
+        "precision": "day",
+        "date": null,
+        "range": "engagement announced 1952-04-30, Salt Lake Telegram; ceremony not confirmed",
+        "place": "Elko named as the setting; county index has no matching license",
+        "confidence": "CANDIDATE",
+        "status": "ended-unknown"
+      },
+      "sources": [
+        "src-slt-engagement-cain-1952"
+      ],
+      "conflict": null
     }
   ]
 }

@@ -1529,7 +1529,8 @@
         "line:martin-zink"
       ],
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-cabi-weathers-zink-1951"
       ]
     },
     {
@@ -1639,7 +1640,8 @@
         "stub"
       ],
       "sources": [
-        "src-phyllis-obit-2026"
+        "src-phyllis-obit-2026",
+        "src-hanford-city-history-1891"
       ]
     },
     {
@@ -2204,6 +2206,217 @@
       ],
       "sources": [
         "src-valdosta-pelstring-2001-gary"
+      ]
+    },
+    {
+      "id": "david-f-day",
+      "name": {
+        "given": "David",
+        "middle": "F.",
+        "surname": "Day",
+        "display": "David F. Day"
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1906–1907 (age 23 on 1 Apr 1930)",
+        "place": "likely Johnson Co., MO (1930 household is Centerview; birthplace column not re-read)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "tags": [
+        "line:paternal-day"
+      ]
+    },
+    {
+      "id": "anna-b-day",
+      "name": {
+        "given": "Anna",
+        "middle": "B.",
+        "surname": "Day",
+        "display": "Anna B. Day",
+        "aliases": [
+          "Anna Bell Day Duckett (WikiTree, tree-only, 1912–1986)"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1912–1913 (age 17 on 1 Apr 1930)",
+        "place": "likely Johnson Co., MO (1930 household is Centerview; birthplace column not re-read)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1930-centerview",
+        "src-wikitree-leo-siblings-treeonly"
+      ],
+      "tags": [
+        "line:paternal-day"
+      ]
+    },
+    {
+      "id": "katie-i-day",
+      "name": {
+        "given": "Katie",
+        "middle": "I.",
+        "surname": "Day",
+        "display": "Katie I. Day"
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1913–1914 (age 16 on 1 Apr 1930)",
+        "place": "likely Johnson Co., MO (1930 household is Centerview; birthplace column not re-read)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1930-centerview"
+      ],
+      "tags": [
+        "line:paternal-day"
+      ]
+    },
+    {
+      "id": "earl-h-day",
+      "name": {
+        "given": "Earl",
+        "middle": "H.",
+        "surname": "Day",
+        "display": "Earl H. Day",
+        "aliases": [
+          "Earl Houston Day (WikiTree, tree-only, 1917–1981)",
+          "Earl Day (informant on Leo Sr.'s 1950 Oregon death transcription)"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1916–1917 (age 13 on 1 Apr 1930)",
+        "place": "likely Johnson Co., MO (1930 household is Centerview; birthplace column not re-read)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1930-centerview",
+        "src-wikitree-leo-siblings-treeonly"
+      ],
+      "tags": [
+        "line:paternal-day"
+      ]
+    },
+    {
+      "id": "dorothy-f-day",
+      "name": {
+        "given": "Dorothy",
+        "middle": "F.",
+        "surname": "Day",
+        "display": "Dorothy F. Day",
+        "aliases": [
+          "Dorothy Frances Day Smith (WikiTree, tree-only, 1919–1971)"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1918–1919 (age 11 on 1 Apr 1930)",
+        "place": "likely Johnson Co., MO (1930 household is Centerview; birthplace column not re-read)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1930-centerview",
+        "src-wikitree-leo-siblings-treeonly"
+      ],
+      "tags": [
+        "line:paternal-day"
+      ]
+    },
+    {
+      "id": "pearl-j-day",
+      "name": {
+        "given": "Pearl",
+        "middle": "J.",
+        "surname": "Day",
+        "display": "Pearl J. Day",
+        "aliases": [
+          "Wanita Pearl Day Smith (WikiTree, tree-only, 1925–1955)"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1925–1926 (age 4 on 1 Apr 1930)",
+        "place": "likely Johnson Co., MO (1930 household is Centerview; birthplace column not re-read)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1930-centerview",
+        "src-wikitree-leo-siblings-treeonly"
+      ],
+      "tags": [
+        "line:paternal-day"
+      ]
+    },
+    {
+      "id": "everett-w-day",
+      "name": {
+        "given": "Everett",
+        "middle": "W.",
+        "surname": "Day",
+        "display": "Everett W. Day",
+        "aliases": [
+          "Everett Wesley Day (WikiTree, tree-only, 1929–1983)"
+        ]
+      },
+      "sex": "M",
+      "birth": {
+        "date": null,
+        "precision": "circa",
+        "range": "~1929–1930 (age 0 on 1 Apr 1930; under 1 year)",
+        "place": "likely Johnson Co., MO (1930 household is Centerview; birthplace column not re-read)",
+        "confidence": "PROBABLE"
+      },
+      "confidence": "PROBABLE",
+      "sources": [
+        "src-census-1930-centerview",
+        "src-wikitree-leo-siblings-treeonly"
+      ],
+      "tags": [
+        "line:paternal-day"
+      ]
+    },
+    {
+      "id": "margaret-woodward-cain",
+      "name": {
+        "given": "Margaret",
+        "surname": "Cain",
+        "display": "Margaret Woodward Cain",
+        "aliases": [
+          "Margaret Woodward Cain (Salt Lake Telegram engagement snippet, 1952)"
+        ]
+      },
+      "sex": "F",
+      "birth": {
+        "confidence": "UNKNOWN"
+      },
+      "confidence": "CANDIDATE",
+      "sources": [
+        "src-slt-engagement-cain-1952"
+      ],
+      "tags": [
+        "line:stjohn"
       ]
     }
   ]
